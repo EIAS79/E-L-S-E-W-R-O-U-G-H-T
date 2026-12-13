@@ -14,6 +14,7 @@ Pre-production. No playable game or source implementation exists yet. The select
 - [Game Design Document](docs/GDD.md) — updated creative foundation and design decisions.
 - [Expanded game systems](docs/GAME_SYSTEMS.md) — long-term Director requirements, proposed mechanics and scope boundaries.
 - [Class Ascension](docs/CLASS_ASCENSION.md) — branching class evolution and advanced skills.
+- [Character Progression](docs/CHARACTER_PROGRESSION.md) — attributes, point allocation, resources and evolution requirements.
 
 ## Proposed technology
 
