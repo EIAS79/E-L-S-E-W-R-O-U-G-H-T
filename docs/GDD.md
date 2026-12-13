@@ -21,7 +21,7 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 | Topic | Director direction | Still to define |
 |---|---|---|
 | Origin | Isekai arrival/rebirth/summoning and celestial guide | Exact premise, lore and guide identity |
-| Class system | Select a class at arrival; class weapons and skills; personal abilities | Specializations, switching/respec and acquisition |
+| Class system | Select foundational class at arrival; every class branches into evolved classes and advanced skills; personal abilities | Evolution prerequisites, branch balance, switching/respec |
 | Combat | Real-time action, aim, attack, dodge, defense; cooldowns and cast times | Input bindings, hit rules, resources and balance |
 | Dragons | Rare mythical creatures; quests, tameable young companions, support and combat variants | Acquisition, growth, first asset/encounter |
 | World | Multiple dimensions, open-world regions, towns, empire, wilderness, gates | Geography, lore, travel and streaming |
@@ -32,7 +32,7 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 | Camera | First-person and third-person switch, rotation | First-slice view and controls; camera fairness |
 | PvP and law | Friendly interaction, friendly fire, player/NPC combat, legal solo/squad tournaments, illegal PK | Safe zones, consent, consequences, retaliation and moderation |
 
-Assistant proposal: use reincarnation through a dimensional threshold with a celestial guide and gradually reveal the cause of the crossing. Use discovery-driven advanced class paths, transparent prerequisites, balanced personal skills, distinct worlds and player conduct as potential differentiators. These are not approved lore or demonstrated market uniqueness. The repository is public; detailed unpublished plot and final names should remain private until the owner sets a visibility policy.
+Assistant proposal: use reincarnation through a dimensional threshold with a celestial guide and gradually reveal the cause of the crossing. Use discovery-driven evolution trials, transparent prerequisites, balanced personal skills, distinct worlds and player conduct as potential differentiators. These are not approved lore or demonstrated market uniqueness. The repository is public; detailed unpublished plot and final names should remain private until the owner sets a visibility policy.
 
 ## 3. Design pillars
 
@@ -60,6 +60,8 @@ Proposed 10–15 minute first-adventure test, subject to playtesting. Full onboa
 ## 5. Systems index
 
 See [GAME_SYSTEMS.md](GAME_SYSTEMS.md) for the expanded specification: origin, realms, classes (Warrior, Tank, Healer, Summoner, Mage, Knight, Assassin, Archer), ability taxonomy, real-time combat, camera, adventurer rank and credentials, quests and proof, squads, dragons, social/PvP law, progression and release boundaries.
+
+The Director requires branching evolution of each foundational class, not standalone advanced class selection. See [Class Ascension](CLASS_ASCENSION.md) for the dedicated specification.
 
 ## 6. Vertical slice acceptance
 
