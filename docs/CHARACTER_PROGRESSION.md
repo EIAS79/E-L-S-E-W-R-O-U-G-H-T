@@ -32,7 +32,7 @@ Names and effects are provisional. Luck, charisma, perception or other attribute
 
 ## 4. Resource model
 
-[Magic System](MAGIC_SYSTEM.md) distinguishes power sources from spent resources and proposes bounded resistance and casting costs. Natural mana, divine and dimensional power do not imply three separate universal meters.
+[Magic System](MAGIC_SYSTEM.md) distinguishes power sources from spent resources and proposes bounded resistance and casting costs. Natural mana, aetheric energy and dimensional power do not imply three separate universal meters.
 HP: health, damage and survival. MP: mana, magical skills. SP: stamina, dodge, sprint, block and physical abilities. Class-specific resources may be added later. Maximum values derive from class/level/base attributes and equipment/effects; current values change during play. Regeneration, death, respawn, healing, resource costs and recovery rules TBD. Do not require a player's current HP/MP to stay high to retain evolution or eligibility; use permanent maximum capacity for progression checks. Temporary buffs/equipment swapping cannot satisfy permanent ascension thresholds unless explicitly designed. Distinguish permanent eligible maxima from displayed effective maxima including temporary modifiers.
 
 Illustrative formulas, not balanced: maxHP = classBaseHP + levelGrowthHP + VIT contribution; maxMP = classBaseMP + levelGrowthMP + WIS contribution; maxSP = classBaseSP + END contribution. Damage, armor, magic resistance, critical chance, cooldown modifiers and movement speed are derived stats. Exact coefficients, caps, rounding, regeneration and damage formulas require combat specification and playtesting.
@@ -50,7 +50,7 @@ All requirements in a branch must pass, unless an explicit alternative route is 
 | Required skill | Guarded Strike mastery 3 | Guarded Strike mastery 3 | Guarded Strike mastery 4 |
 | Attribute focus | DEF, WIS, VIT | STR, INT, VIT | STR, END, VIT |
 | Permanent resource capacity | HP + MP thresholds | HP + MP thresholds | HP + SP thresholds; MP if relevant |
-| Trial | Sacred oath | Death magic trial | Draconic recognition |
+| Trial | Protection mastery trial | Death magic trial | Draconic recognition |
 
 Numerical attribute/resource thresholds are TBD. No implication that one branch is strictly stronger. Rare requirements should have reliable achievable routes and no permanent luck/pay gate. Show unmet requirements, preserve personal identity/story/inventory/guild rank, and apply advancement only after explicit player confirmation. Acquired class should not disappear from temporary stat changes. Retraining rules must account for permanent prerequisites; propose maintaining earned unlocks and validating current equip/skill access separately.
 
