@@ -20,16 +20,20 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 
 | Topic | Director direction | Still to define |
 |---|---|---|
-| Origin | Multiple selectable Isekai origins with different backstories; ancient celestial entities beyond ordinary gods | Specific origins, guide identity and tutorial |
+| Origin | Multiple selectable Isekai origins with different backstories; ancient finite celestial entities, not gods or divine characters | Specific origins, guide identity and tutorial |
 | Class system | Select foundational class at arrival; every class branches into evolved classes and advanced skills; personal abilities | Evolution thresholds, branch balance, switching/respec |
 | Combat | Real-time action, aim, attack, dodge, defense; cooldowns and cast times | Input bindings, hit rules, resources and balance |
-| Dragons | Multiple species from animal-like drakes to primordial divine beings; rare quests, companions, support and combat variants | Taxonomy details, acquisition, growth, first asset/encounter |
+| Dragons | Multiple species from animal-like drakes to powerful primordial dragons; rare quests, companions, support and combat variants | Taxonomy details, acquisition, growth, first asset/encounter |
 | World | Central world connected to numerous dimensions; empires, kingdoms, independent cities and guilds | Specific geography, travel and streaming |
 | Races | Selectable races with unique abilities, attributes and evolution paths | Roster, traits, branches, asset feasibility |
-| Character creation | Extensive customization, advisory class assessment with free choice, one personal skill, chosen blessing, optional class-specific tutorial | Five-slot cap provisional; exact starter kit, assessment and customization rules open |
+| Character creation | Extensive customization, advisory class assessment with free choice, one personal skill, chosen starting enhancement, optional class-specific tutorial | Five-slot cap provisional; exact starter kit, assessment and customization rules open |
 | Defeat | Context-dependent balanced respawn penalties | Checkpoints, recovery and penalties open |
-| Magic | Natural mana, divine power and dimensional energy | [Magic system](MAGIC_SYSTEM.md) drafted; exact costs, combat rules and balance open |
+| Magic | Natural mana, aetheric energy and dimensional energy | [Magic system](MAGIC_SYSTEM.md) drafted; exact costs, combat rules and balance open |
 | Narrative | Investigate truth behind reincarnation and escalating dimensional catastrophe | Chapters, characters and private revelations |
+| Civilization | Populated towns/cities/empires, NPC adventurers, shops, forges, healing and advancement facilities | Detailed service economy and NPC behavior open |
+| Dungeons | Multi-floor dungeons with difficulty, objectives and checkpoints | Floor layouts, scaling, rewards and replay open |
+| Clans | Persistent player organizations distinct from NPC guild and six-member squad | Cap, governance and permissions open |
+| Creative boundary | No gods/divine characters or buildings/symbols representing religion; fantasy magic including life/death remains | Neutral aesthetics and terminology review |
 | Story | Play solo or with invited squad only, no unrelated players in story | Checkpoints, branch decisions, replay credit |
 | Squads | Maximum six; leader, strategist, supporter, attacker, defender roles | Role overlap, permissions, membership and loot |
 | Guild | Ranks H through SSS with subgrades, proof, symbols, tags and medals | Exact subgrade coverage and promotion rules |
@@ -40,6 +44,8 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 The Director approved eight universe foundations; see [Worldbuilding & Mythology](WORLD_LORE.md). Assistant proposal: multiple origins converge at a dimensional threshold with a celestial guide; gradually reveal the cause of the crossings. Use discovery-driven evolution trials, transparent prerequisites, balanced personal skills, distinct worlds and player conduct as potential differentiators. These are not approved lore or demonstrated market uniqueness. The repository is public; detailed unpublished plot and final names should remain private until the owner sets a visibility policy.
 
 Character progression must include earned, player-allocated attribute points (including strength, intelligence, agility and defense) and class evolution linked to level, guild rank, skills, attributes and HP/MP capacity. See [Character Progression](CHARACTER_PROGRESSION.md) for proposed resource and stat rules.
+
+See [Civilization Systems](CIVILIZATION_SYSTEMS.md) for the new world systems and clarified boundary, which supersedes conflicting earlier lore.
 
 ## 3. Design pillars
 
@@ -55,7 +61,7 @@ Core loop: arrive/learn -> discover quest -> explore -> encounter -> obtain proo
 
 ## 4. Proposed first-player journey
 
-1. Player chooses origin, race and appearance at the Threshold; advisory assessment recommends a class but player chooses freely, allocates points, receives a personal skill, chooses a blessing and can take class-specific training (slice uses a limited kit). See [CHARACTER_CREATION.md](CHARACTER_CREATION.md).
+1. Player chooses origin, race and appearance at the Threshold; advisory assessment recommends a class but player chooses freely, allocates points, receives a personal skill, chooses a starting enhancement and can take class-specific training (slice uses a limited kit). See [CHARACTER_CREATION.md](CHARACTER_CREATION.md).
 2. Enter a shared starting town; register with adventurer guild and receive initial rank/quest.
 3. Travel to forest, learn real-time combat, obtain evidence of completed objective.
 4. Cooperate with one other player when desired; private story encounters admit only solo player or invited squad.
