@@ -19,6 +19,7 @@ Pre-production. No playable game or source implementation exists yet. The select
 - [Character Creation](docs/CHARACTER_CREATION.md) — origin, race evolution, customization, advisory class assessment, starting powers and class-specific tutorials.
 - [Magic System](docs/MAGIC_SYSTEM.md) — power sources, schools, learning, mastery, casting, resistance and skill interactions.
 - [Civilization Systems](docs/CIVILIZATION_SYSTEMS.md) — NPC settlements, services, multi-floor dungeons, clans and the no-deity/religious-symbolism design boundary.
+- [Combat System](docs/COMBAT_SYSTEM.md) — class identities, first Knight kit, controls, action resolution and encounter tests.
 
 ## Proposed technology
 
