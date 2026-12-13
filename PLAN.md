@@ -41,6 +41,7 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns | Director direction; detailed rules open |
 | D-007 | Controls | First/third-person switching and rotation long-term; elevated third-person slice proposed | Director camera direction; input and slice view open |
 | D-008 | Classes | Eight foundational classes with branching class evolution and advanced skills; [Class Ascension](docs/CLASS_ASCENSION.md) | Director direction; slice subset, branches and balance open |
+| D-018 | Character progression | Earn and distribute attribute points; evolution linked to level, guild rank, skills, attributes and resource capacity; [Character Progression](docs/CHARACTER_PROGRESSION.md) | Director direction; stat roster, formulas and thresholds open |
 | D-009 | Dragons | Rare mythic quests, tameable young companions, support and combat; one encounter OR companion in slice | Director direction; first creature open |
 | D-010 | Devices | Desktop first for slice; mobile support after profiling | Proposed |
 | D-011 | Business model | No monetization in slice; commercial model later | Proposed |
@@ -133,6 +134,7 @@ E-L-S-E-W-R-O-U-G-H-T/
     GDD.md
     GAME_SYSTEMS.md
     CLASS_ASCENSION.md
+    CHARACTER_PROGRESSION.md
     TDD.md
     ART_DIRECTION.md
     ASSET_REGISTER.md
