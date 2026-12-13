@@ -13,6 +13,7 @@ Pre-production. No playable game or source implementation exists yet. The select
 - [Master development plan](PLAN.md) — project scope, decisions, pre-production gates, technical direction, milestones, quality and risks.
 - [Game Design Document](docs/GDD.md) — updated creative foundation and design decisions.
 - [Expanded game systems](docs/GAME_SYSTEMS.md) — long-term Director requirements, proposed mechanics and scope boundaries.
+- [Class Ascension](docs/CLASS_ASCENSION.md) — branching class evolution and advanced skills.
 
 ## Proposed technology
 
