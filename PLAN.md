@@ -1,6 +1,6 @@
 # Elsewrought — Master Development Plan
 
-**Version:** 0.1.0-draft | **Date:** 2026-12-13 | **Status:** Pre-production (no game code)
+**Version:** 0.2.0-draft | **Date:** 2026-12-13 | **Status:** Pre-production (no game code)
 
 **Working tagline:** Another world. Another you.
 
@@ -27,6 +27,8 @@ Elsewrought is a browser-first, persistent multiplayer fantasy adventure RPG ins
 
 Town/guild → select adventure → explore zone → fight or solve encounter → collect rewards → improve character → return to guild or explore further. The Director must approve this loop and the combat model before implementation.
 
+The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and [GAME_SYSTEMS](docs/GAME_SYSTEMS.md): dimensional worlds, celestial onboarding and class selection, action combat, six-player squads, private story instances, proof-based guild ranks, dragons and legal/illegal PvP. These requirements do not expand the vertical slice automatically.
+
 ## 2. Decisions register
 
 | ID | Topic | Current direction | State |
@@ -35,16 +37,19 @@ Town/guild → select adventure → explore zone → fight or solve encounter �
 | D-002 | Platform | Browser-first | Agreed direction |
 | D-003 | Art | Serious stylized fantasy; optimized 3D; elevated/isometric camera | Proposed baseline; visual approval pending |
 | D-004 | Technology | TypeScript, React, Babylon.js, Colyseus, PostgreSQL | Proposed baseline; validate versions and compatibility |
-| D-005 | World topology | Shared towns and bounded interconnected zones, instanced encounters as needed | Proposed |
-| D-006 | Combat | Real-time vs tactical/turn-based | Open; must decide before movement/combat specification |
-| D-007 | Controls | Click-to-move vs WASD; camera lock, zoom and rotation | Open |
-| D-008 | Classes | Warrior, Mage, Assassin as initial candidates | Proposed |
-| D-009 | Dragons | Companion or boss in slice; long-term taming/bonding | Open |
+| D-005 | World topology | Multiple dimensions, shared zones, private solo/invited-squad story instances | Director direction; topology details open |
+| D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns | Director direction; detailed rules open |
+| D-007 | Controls | First/third-person switching and rotation long-term; elevated third-person slice proposed | Director camera direction; input and slice view open |
+| D-008 | Classes | Warrior, Tank, Healer, Summoner, Mage, Knight, Assassin, Archer; more later | Director roster; slice subset and balance open |
+| D-009 | Dragons | Rare mythic quests, tameable young companions, support and combat; one encounter OR companion in slice | Director direction; first creature open |
 | D-010 | Devices | Desktop first for slice; mobile support after profiling | Proposed |
 | D-011 | Business model | No monetization in slice; commercial model later | Proposed |
 | D-012 | Repository | EIAS79; main branch; documentation first | Created; currently public, private recommended |
 | D-013 | Budget | Asset, hosting and tool spending ceilings | Open; no paid purchase without owner approval |
 | D-014 | Audience | Age rating, regions, languages and accessibility | Open |
+| D-015 | Squad | Six members maximum; coordination roles | Director direction; permissions and roles open |
+| D-016 | Guild and quests | H–SSS with subgrades, proof, rewards, penalties; story, daily and limited quests | Director direction; detailed rules open |
+| D-017 | PvP/law | Legal solo/squad tournaments; illegal player killing and friendly fire | Director direction; zone and law rules open; deferred beyond slice |
 
 Document alternatives, rationale, consequences and status in architecture decision records (ADRs). Decisions requiring owner approval remain open until recorded.
 
@@ -62,12 +67,15 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [ ] Record decisions in docs; keep secrets and personal data out of repository.
 
 ### P1 — Product identity and GDD
-- [x] Create and verify initial [GDD draft](docs/GDD.md); creative decisions remain open pending Director review.
+- [x] Create and verify initial [GDD draft](docs/GDD.md).
+- [x] Record Director's expanded vision in [GAME_SYSTEMS.md](docs/GAME_SYSTEMS.md); reconcile core design decisions. Detailed rules and proposed lore remain open.
 - [ ] Decide player fantasy, intended audience, primary gameplay loop and distinguishing feature.
 - [ ] Define Isekai entry premise, one kingdom, first town, one forest and guild purpose.
 - [ ] Define initial classes, ability roles, progression/rank and equipment principles.
-- [ ] Choose combat style, movement and camera controls; map death, respawn and failure behavior.
-- [ ] Decide party size, zone rules, trading boundaries and first dragon role.
+- [x] Select real-time action combat and long-term switchable camera direction.
+- [ ] Specify movement/aim, initial camera, death, respawn and failure behavior.
+- [x] Establish six-member squad cap and private solo/squad story boundary.
+- [ ] Define zone rules, story eligibility/replay, trading boundaries and first dragon role.
 - [ ] Write the first quest from acceptance through encounter, reward and persistence.
 - [ ] Record non-goals and measurable success criteria; obtain Director approval.
 
@@ -123,6 +131,7 @@ E-L-S-E-W-R-O-U-G-H-T/
   PLAN.md
   docs/
     GDD.md
+    GAME_SYSTEMS.md
     TDD.md
     ART_DIRECTION.md
     ASSET_REGISTER.md
@@ -139,7 +148,7 @@ E-L-S-E-W-R-O-U-G-H-T/
   .github/workflows/   # CI (after G0)
 ```
 
-This layout is proposed; only README and PLAN belong to the initial documentation package. Restricted purchased source assets should stay in approved private storage when their licenses prohibit repository redistribution. Git LFS or object storage may be introduced based on file size and license terms.
+This layout is proposed; README, PLAN, GDD and GAME_SYSTEMS are the current documentation package. Restricted purchased source assets should stay in approved private storage when their licenses prohibit repository redistribution. Git LFS or object storage may be introduced based on file size and license terms.
 
 ## 5. Vertical slice (first playable target)
 
@@ -149,12 +158,12 @@ This layout is proposed; only README and PLAN belong to the initial documentatio
 |---|---|
 | World | One town, one forest; no seamless continent |
 | Characters | One compatible humanoid rig; three starter class candidates |
-| Combat | One basic attack and one distinctive skill per implemented class |
+| Combat | Real-time aiming, one basic attack and one distinctive skill per implemented class; dodge/block feasibility |
 | Creatures | One initial enemy; up to three types only after core is stable |
 | Dragon | One licensed animated creature, boss or companion as approved |
 | NPCs | One guild quest giver; merchant only if necessary |
-| Quest | One complete repeat-testable adventure |
-| Social | Two simultaneous players and one small party; no public chat initially |
+| Quest | One complete repeat-testable adventure with verified proof and guild hand-in |
+| Social | Two simultaneous players and one small party (long-term cap six); no public chat initially |
 | Progression | Minimal XP, level and one loot reward; basic inventory |
 | Persistence | Save character, quest and inventory; reconnect safely |
 | UI | HUD, quest panel, inventory, party status, loading/disconnect feedback |
@@ -221,7 +230,7 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 
 - README and PLAN verified on the default branch (complete).
 - Review repository visibility; confirm budget and target devices.
-- Review the initial [GDD](docs/GDD.md) and approve or revise the creative foundation decisions G01–G10.
+- Review the revised [GDD](docs/GDD.md) and [expanded game systems](docs/GAME_SYSTEMS.md); approve or revise origin and detailed design proposals.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
 
