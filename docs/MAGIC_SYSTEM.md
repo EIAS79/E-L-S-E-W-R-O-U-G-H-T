@@ -5,27 +5,29 @@ Version 0.1.0-draft | 2026-12-13 | P1 — Magic and abilities
 
 ## 1. Authority, purpose and scope
 
-Director-approved foundations: natural mana, divine power and dimensional energy; real-time action combat with aim, attack, dodge, defense, casting and cooldowns; class weapons and skills; personal skills; one balanced starter personal skill and chosen celestial blessing; racial abilities and independent racial evolution; class evolution connected to level, guild rank, skills, attributes and permanent resource capacity; rare branches hidden until discovery; solo/squad play and future lawful/unlawful PvP.
+Director-approved foundations: natural mana, aetheric energy and dimensional energy; real-time action combat with aim, attack, dodge, defense, casting and cooldowns; class weapons and skills; personal skills; one balanced starter personal skill and chosen starting enhancement; racial abilities and independent racial evolution; class evolution connected to level, guild rank, skills, attributes and permanent resource capacity; rare branches hidden until discovery; solo/squad play and future lawful/unlawful PvP.
 
 Aetheric Arts is the proposed umbrella term for magical techniques. All names, schools, mechanics, formulas, rarity labels, sample spells and numeric values in this document are delegated assistant design proposals, not playtested balance or final canon. No code, assets or gameplay tests have been produced. Public repository: no secret branch requirements, unreleased plot revelations, credentials or restricted assets. PLAN's first playable scope and G0 remain controlling.
+
+The Director clarified that gods, divine characters and religiously identified symbols/buildings are excluded, but magic, including life/death, spirits and summoning, remains intact. Aetheric Energy replaces the former divine source label; all ordinary fantasy mechanics remain. See [Civilization Systems](CIVILIZATION_SYSTEMS.md).
 
 ## 2. Separate five concepts
 
 - Source: where magical energy originates (natural mana, divine power, dimensional energy).
 - School: what the technique manipulates (fire, life, spatial, etc.).
 - Damage type: how a particular damage component is mitigated (physical, elemental/magical or explicitly defined special type). Healing, movement, buffs and control need not deal damage.
-- Skill ownership/category: weapon/class, racial, personal, companion, blessing-derived or encounter/NPC ability.
+- Skill ownership/category: weapon/class, racial, personal, companion, enhancement-derived or encounter/NPC ability.
 - Resource: what is spent or required at cast time (HP, MP, SP or a later explicitly approved class resource).
 
-Source is not a damage type, school is not a resource bar, rarity is not power, and class/race does not grant every spell in a school. A physical weapon may carry magical damage; a divine ability may be a physical shield; a dimensional skill may be utility rather than damage. Use stable IDs and explicit tags, not inference from spell names.
+Source is not a damage type, school is not a resource bar, rarity is not power, and class/race does not grant every spell in a school. A physical weapon may carry magical damage; an aetheric ability may be a physical shield; a dimensional skill may be utility rather than damage. Use stable IDs and explicit tags, not inference from spell names.
 
 ## 3. Three power sources
 
 Natural Mana: life/environment energy; common magical foundation, weapon enhancement, elemental spells, healing and enchantment.
-Divine Power: accessed through sacred entities, vows, relics, rites or approved class paths; protection, restoration, purification and other effects. It is not intrinsically morally good.
+Aetheric Energy: fictional natural energy channeled through techniques, resonant materials, crystals and artifacts; supports protection, restoration, purification and other effects. It is not sourced from gods or divine characters.
 Dimensional Energy: boundary/rift energy; spatial movement, anomalies, unusual personal skills and rare techniques. It is not automatically more powerful, and requires authored access/cost/constraints.
 
-Most abilities consume existing MP or SP; divine/dimensional access can be a prerequisite, passive condition or specific skill effect rather than an extra meter. Class-specific gauges may be added only if they materially improve gameplay and are tested. Do not require all players to manage three magic pools. Natural, divine and dimensional sources may coexist in one technique, but each cost and effect must be explicitly defined. Primordial/celestial beings and dragons can possess powers beyond playable limits; lore scale does not authorize unlimited player abilities.
+Most abilities consume existing MP or SP; aetheric/dimensional access can be a prerequisite, passive condition or specific skill effect rather than an extra meter. Class-specific gauges may be added only if they materially improve gameplay and are tested. Do not require all players to manage three magic pools. Natural, aetheric and dimensional sources may coexist in one technique, but each cost and effect must be explicitly defined. Primordial/celestial beings and dragons can possess powers beyond playable limits; lore scale does not authorize unlimited player abilities.
 
 ## 4. Schools and affinities (proposed)
 
@@ -54,7 +56,7 @@ Affinity represents learned aptitude or a bounded modifier to compatible techniq
 | Class skill | Class progression, trainer, skill points or ascension; class eligibility |
 | Racial ability | Race or racial evolution; independent of class |
 | Personal skill | One balanced starter; later discoveries, quests, training and scrolls |
-| Celestial blessing | One chosen balanced gift at creation; passive/situational proposed |
+| Starting enhancement | One chosen balanced gift at creation; passive/situational proposed |
 | Companion/summon skill | Owned or granted entity; explicit command/autonomy rules |
 | Encounter ability | Authored NPC/boss/environment; not automatically player learnable |
 
@@ -66,7 +68,7 @@ Skill progression: use a small bounded mastery ladder (illustrative I–V) and/o
 
 ## 6. Loadout and skill presentation
 
-Proposed long-term active loadout: basic attack, defense/dodge, four class ability slots, two personal ability slots, one racial slot, one ultimate slot (when unlocked), plus separate companion controls where needed. These are maximum candidate categories, not required hotkeys or a final UI. Blessings generally passive; avoid activating too many buttons. First slice: basic attack, one distinctive class skill and defensive movement/action as feasible; one fixed personal skill only if within capacity. No ultimate, full loadout, summoning or elemental combo requirement.
+Proposed long-term active loadout: basic attack, defense/dodge, four class ability slots, two personal ability slots, one racial slot, one ultimate slot (when unlocked), plus separate companion controls where needed. These are maximum candidate categories, not required hotkeys or a final UI. Enhancements generally passive; avoid activating too many buttons. First slice: basic attack, one distinctive class skill and defensive movement/action as feasible; one fixed personal skill only if within capacity. No ultimate, full loadout, summoning or elemental combo requirement.
 
 Each learned skill card shows name, ownership/category, source/school, target shape, resource cost, cast time, cooldown, duration, range, effect, mastery/requirements, PvE/PvP restrictions and compatibility. Use plain-language tooltips plus exact stats on expansion. Show actual configured controls, accessibility options and clear unavailable reasons. Active loadout changes at safe locations/out of combat under proposed rules; cooldowns cannot be reset by unequipping/re-equipping.
 
@@ -78,7 +80,7 @@ Validate ownership, loadout, eligibility, resource, cooldown, control state, tar
 
 ## 8. Resources and attributes
 
-Keep HP/MP/SP under CHARACTER_PROGRESSION.md. INT primarily influences offensive spell power; WIS primarily influences mana capacity, healing and efficiency; STR physical output; VIT health; DEF physical defense; AGI mobility/attack responsiveness; DEX precision/critical mechanics; END stamina. Exact mapping and caps are proposed. Magic resistance is a derived stat (gear/passives/approved attribute contributions), distinct from DEF physical mitigation; do not make every stat scale everything. Costs, cooldown modifiers, regeneration and resistances bounded. HP-cost abilities require explicit safety/kill policy and cannot farm mastery by self-harm or friendly abuse. No new universal faith or dimensional attribute.
+Keep HP/MP/SP under CHARACTER_PROGRESSION.md. INT primarily influences offensive spell power; WIS primarily influences mana capacity, healing and efficiency; STR physical output; VIT health; DEF physical defense; AGI mobility/attack responsiveness; DEX precision/critical mechanics; END stamina. Exact mapping and caps are proposed. Magic resistance is a derived stat (gear/passives/approved attribute contributions), distinct from DEF physical mitigation; do not make every stat scale everything. Costs, cooldown modifiers, regeneration and resistances bounded. HP-cost abilities require explicit safety/kill policy and cannot farm mastery by self-harm or friendly abuse. No new universal aetheric or dimensional attribute.
 
 Permanent maximum HP/MP (and relevant SP), not current resource or temporary gear/buffs, are proposed for evolution eligibility. Resource changes clamp to maxima without granting free refill through swapping; state recovery rules are explicit. No formula is final until tested.
 
