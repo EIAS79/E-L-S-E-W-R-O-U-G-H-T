@@ -51,6 +51,8 @@ Differentiate Knight (balanced frontline/support) from Tank (dedicated protectio
 - Ultimate/signature skills: high-impact actions with longer cooldown/charge, if approved.
 - Squad synergies: voluntary combinations (e.g. control + area attack, barrier + heal) with windows, clear consent and no mandatory class combination for story completion. Avoid forcing six fixed roles.
 
+See [Magic System](MAGIC_SYSTEM.md) for the proposed Aetheric Arts taxonomy, acquisition, mastery, loadout, cast lifecycle, resistance and squad synergy. The three approved power sources do not require three new resource meters.
+
 ## 4. Real-time action combat
 
 Direct movement, aim, attack, dodge, block/defense, skill use, cast times, cooldowns and health/resource costs. Proposed desktop baseline WASD + mouse, camera rotation, hotkeys and adjustable bindings. Aim can use crosshair or ground-target preview; optional soft lock-on if tested. Attack telegraphs, hit feedback, range, line of sight, interrupt and damage rules are explicit. Dodge invulnerability/ stamina, block direction, friendly-fire settings, death/respawn, combat logging and penalties are unresolved.
