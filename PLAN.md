@@ -51,9 +51,10 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-015 | Squad | Six members maximum; coordination roles | Director direction; permissions and roles open |
 | D-016 | Guild and quests | H–SSS with subgrades, proof, rewards, penalties; story, daily and limited quests | Director direction; detailed rules open |
 | D-017 | PvP/law | Legal solo/squad tournaments; illegal player killing and friendly fire | Director direction; zone and law rules open; deferred beyond slice |
+| D-022 | Civilization and creative boundary | NPC-populated settlements, shops/forge/healing/advancement, multi-floor dungeons, clans distinct from guild/squad; no gods/divine characters or religiously identified buildings/symbols; fantasy magic remains | Director direction; [Civilization Systems](docs/CIVILIZATION_SYSTEMS.md), detailed rules open |
 | D-021 | Magic and abilities | Three approved sources; proposed schools, affinities, acquisition/mastery, cast lifecycle and bounded resistance; [Magic System](docs/MAGIC_SYSTEM.md) | Draft design; numerical balance and combat rules open |
-| D-020 | Character creation | Advisory assessment/free class choice, race abilities and evolution, extensive customization, starter personal skill, chosen blessing, race/class base attributes + points, hidden rare class branches, optional class-specific training, contextual respawn; [Character Creation](docs/CHARACTER_CREATION.md) | Director direction; five slots provisional; detailed rules open |
-| D-019 | Universe foundation | Multiple origins, ancient celestial entities, selectable races, three magic sources, diverse political entities, reincarnation/catastrophe story and dragon species from animals to primordial divine beings; [World lore](docs/WORLD_LORE.md) | Director approved eight foundations; specific lore and mechanics draft |
+| D-020 | Character creation | Advisory assessment/free class choice, race abilities and evolution, extensive customization, starter personal skill, chosen starting enhancement, race/class base attributes + points, hidden rare class branches, optional class-specific training, contextual respawn; [Character Creation](docs/CHARACTER_CREATION.md) | Director direction; five slots provisional; detailed rules open |
+| D-019 | Universe foundation | Multiple origins, ancient finite celestial entities (no gods), selectable races, three magic sources, diverse political entities, reincarnation/catastrophe story and dragon species from animals to powerful primordial dragons; [World lore](docs/WORLD_LORE.md) | Director approved eight foundations; specific lore and mechanics draft |
 
 Document alternatives, rationale, consequences and status in architecture decision records (ADRs). Decisions requiring owner approval remain open until recorded.
 
@@ -76,6 +77,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [ ] Decide player fantasy, intended audience, primary gameplay loop and distinguishing feature.
 - [x] Record eight approved worldbuilding foundations in [WORLD_LORE.md](docs/WORLD_LORE.md).
 - [x] Record character creation decisions and tutorial design in [CHARACTER_CREATION.md](docs/CHARACTER_CREATION.md); slot count provisional, detailed rules pending.
+- [x] Draft [CIVILIZATION_SYSTEMS.md](docs/CIVILIZATION_SYSTEMS.md); record populated settlements, dungeons, clans and clarified creative boundary.
 - [x] Draft [MAGIC_SYSTEM.md](docs/MAGIC_SYSTEM.md) with power sources, spell schools, ability lifecycle, mastery and scope gates; numerical combat rules pending.
 - [ ] Approve specific entry backstories, guide, first town, forest, guild role and initial quest from the lore draft.
 - [ ] Define initial classes, ability roles, progression/rank and equipment principles.
@@ -144,6 +146,7 @@ E-L-S-E-W-R-O-U-G-H-T/
     WORLD_LORE.md
     CHARACTER_CREATION.md
     MAGIC_SYSTEM.md
+    CIVILIZATION_SYSTEMS.md
     TDD.md
     ART_DIRECTION.md
     ASSET_REGISTER.md
