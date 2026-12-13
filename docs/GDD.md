@@ -1,9 +1,9 @@
 # Elsewrought — Game Design Document
 
-Version 0.2.0-draft | 2026-12-13 | P1 — Product identity and GDD
+Version 0.3.0-draft | 2026-12-13 | P1 — Product identity and GDD
 Status: Director's expanded vision recorded; detailed rules and creative proposals awaiting approval. No gameplay implemented.
 
-[Master plan](../PLAN.md) · [Expanded game systems](GAME_SYSTEMS.md) · [Project overview](../README.md)
+[Master plan](../PLAN.md) · [Expanded game systems](GAME_SYSTEMS.md) · [World lore](WORLD_LORE.md) · [Project overview](../README.md)
 
 ## 1. Product identity
 
@@ -20,11 +20,14 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 
 | Topic | Director direction | Still to define |
 |---|---|---|
-| Origin | Isekai arrival/rebirth/summoning and celestial guide | Exact premise, lore and guide identity |
+| Origin | Multiple selectable Isekai origins with different backstories; ancient celestial entities beyond ordinary gods | Specific origins, guide identity and tutorial |
 | Class system | Select foundational class at arrival; every class branches into evolved classes and advanced skills; personal abilities | Evolution thresholds, branch balance, switching/respec |
 | Combat | Real-time action, aim, attack, dodge, defense; cooldowns and cast times | Input bindings, hit rules, resources and balance |
-| Dragons | Rare mythical creatures; quests, tameable young companions, support and combat variants | Acquisition, growth, first asset/encounter |
-| World | Multiple dimensions, open-world regions, towns, empire, wilderness, gates | Geography, lore, travel and streaming |
+| Dragons | Multiple species from animal-like drakes to primordial divine beings; rare quests, companions, support and combat variants | Taxonomy details, acquisition, growth, first asset/encounter |
+| World | Central world connected to numerous dimensions; empires, kingdoms, independent cities and guilds | Specific geography, travel and streaming |
+| Races | Numerous races, selectable at creation | Roster, appearance, traits, asset feasibility |
+| Magic | Natural mana, divine power and dimensional energy | Schools, costs, rules and balancing |
+| Narrative | Investigate truth behind reincarnation and escalating dimensional catastrophe | Chapters, characters and private revelations |
 | Story | Play solo or with invited squad only, no unrelated players in story | Checkpoints, branch decisions, replay credit |
 | Squads | Maximum six; leader, strategist, supporter, attacker, defender roles | Role overlap, permissions, membership and loot |
 | Guild | Ranks H through SSS with subgrades, proof, symbols, tags and medals | Exact subgrade coverage and promotion rules |
@@ -32,7 +35,7 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 | Camera | First-person and third-person switch, rotation | First-slice view and controls; camera fairness |
 | PvP and law | Friendly interaction, friendly fire, player/NPC combat, legal solo/squad tournaments, illegal PK | Safe zones, consent, consequences, retaliation and moderation |
 
-Assistant proposal: use reincarnation through a dimensional threshold with a celestial guide and gradually reveal the cause of the crossing. Use discovery-driven evolution trials, transparent prerequisites, balanced personal skills, distinct worlds and player conduct as potential differentiators. These are not approved lore or demonstrated market uniqueness. The repository is public; detailed unpublished plot and final names should remain private until the owner sets a visibility policy.
+The Director approved eight universe foundations; see [Worldbuilding & Mythology](WORLD_LORE.md). Assistant proposal: multiple origins converge at a dimensional threshold with a celestial guide; gradually reveal the cause of the crossings. Use discovery-driven evolution trials, transparent prerequisites, balanced personal skills, distinct worlds and player conduct as potential differentiators. These are not approved lore or demonstrated market uniqueness. The repository is public; detailed unpublished plot and final names should remain private until the owner sets a visibility policy.
 
 Character progression must include earned, player-allocated attribute points (including strength, intelligence, agility and defense) and class evolution linked to level, guild rank, skills, attributes and HP/MP capacity. See [Character Progression](CHARACTER_PROGRESSION.md) for proposed resource and stat rules.
 
@@ -50,7 +53,7 @@ Core loop: arrive/learn -> discover quest -> explore -> encounter -> obtain proo
 
 ## 4. Proposed first-player journey
 
-1. Player crosses a dimensional threshold; guide introduces world, class selection and controls.
+1. Player chooses origin and race at a dimensional threshold; guide introduces world, class selection and controls (slice may use one rig and limited choices).
 2. Enter a shared starting town; register with adventurer guild and receive initial rank/quest.
 3. Travel to forest, learn real-time combat, obtain evidence of completed objective.
 4. Cooperate with one other player when desired; private story encounters admit only solo player or invited squad.
@@ -82,8 +85,8 @@ Keep PLAN scope ceiling: one town/forest, one initial enemy, one quest, two play
 
 ## 7. Next deliverables and open questions
 
-- Approve origin/guide concept, tone, differentiator and core loop.
-- Workshop B: world structure, starting town, first quest, class abilities and rank promotion rules.
+- Eight universe foundations approved; review proposed lore, guide concept, tone, differentiator and core loop.
+- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; next draft character creation, class abilities and rank promotion rules.
 - Specify combat input/aim/camera, story instance lifecycle, proof/reward and penalty rules.
 - Establish visual direction, asset compatibility and UI wireframes.
 - Technical design and test plan, budget, target hardware, audience and release boundary.
