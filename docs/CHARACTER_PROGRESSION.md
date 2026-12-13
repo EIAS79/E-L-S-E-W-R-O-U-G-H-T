@@ -4,7 +4,7 @@ Version 0.1.0-draft | 2026-12-13 | Pre-production
 [Class Ascension](CLASS_ASCENSION.md) · [Game systems](GAME_SYSTEMS.md) · [GDD](GDD.md) · [Master plan](../PLAN.md)
 
 ## 1. Director requirements
-Class evolution is connected to character level, guild rank, learned/mastered skills, attributes and health/mana capacity. Players earn points and distribute them among attributes, including strength, intelligence, agility and defense. Exact attribute roster, point economy, formulas, eligibility values and balance remain proposals. No application code exists.
+Class evolution is connected to character level, guild rank, learned/mastered skills, attributes and health/mana capacity. Players earn points and distribute them among attributes, including strength, intelligence, agility and defense. Starting attributes are determined by class and race plus freely distributable starting points; racial evolution and racial abilities are separate from class ascension. See [Character Creation](CHARACTER_CREATION.md). Exact attribute roster, point economy, formulas, eligibility values and balance remain proposals. No application code exists.
 
 ## 2. Connected progression
 - Character XP/level represents overall growth; leveling grants distributable attribute points (proposed).
