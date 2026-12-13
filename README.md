@@ -18,6 +18,7 @@ Pre-production. No playable game or source implementation exists yet. The select
 - [Worldbuilding & Mythology](docs/WORLD_LORE.md) — eight approved universe foundations and draft setting, history, races, magic, politics and story.
 - [Character Creation](docs/CHARACTER_CREATION.md) — origin, race evolution, customization, advisory class assessment, starting powers and class-specific tutorials.
 - [Magic System](docs/MAGIC_SYSTEM.md) — power sources, schools, learning, mastery, casting, resistance and skill interactions.
+- [Civilization Systems](docs/CIVILIZATION_SYSTEMS.md) — NPC settlements, services, multi-floor dungeons, clans and the no-deity/religious-symbolism design boundary.
 
 ## Proposed technology
 
