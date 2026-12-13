@@ -36,6 +36,8 @@ Candidate higher ascensions for Knight: Paladin -> Celestial Sentinel; Death Kni
 
 ## 4. Evolution and skill rules (proposed)
 
+[Magic System](MAGIC_SYSTEM.md) defines draft skill ownership, affinities, learning, mastery and transformation; power-source or school affinity is not automatic eligibility for a class branch.
+
 - Each evolution has a stable class lineage identifier, parent, prerequisites, granted/transformed abilities, permitted equipment, resource rules and trial definition.
 - Skill evolution may change targeting, area, effects, cooldown, cast time or utility; balance trade-offs prevent strictly dominant branches.
 - Example: Knight's Guarded Strike may become Sacred Guard (Paladin; protection), Grave Strike (Death Knight; life-drain) or Wyrm Strike (Dragon Knight; draconic effect). Exact stats TBD.
