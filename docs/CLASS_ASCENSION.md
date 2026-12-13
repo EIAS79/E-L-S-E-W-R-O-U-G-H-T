@@ -9,6 +9,8 @@ Every foundational class has branching evolutions. The player chooses a foundati
 
 The Director also requires evolution eligibility to connect character level, guild rank, skills, attributes and health/mana capacity. See [Character Progression](CHARACTER_PROGRESSION.md) for the attribute-point model, resource rules and example prerequisites. Permanent maximum capacities, rather than current HP/MP or temporary buffs, are proposed as the eligibility basis.
 
+Paladin remains a magical protective knight, not a member of a religious order. Necromancer, Death Knight, spirit and life/death abilities remain ordinary fantasy. See [Civilization Systems](CIVILIZATION_SYSTEMS.md) for the narrow no-deity/religious-symbolism boundary.
+
 ## 2. Proposed evolution model
 
 Foundational class -> qualifying level, rank, skills, attributes, resources and discovery -> branch trial/quest -> explicit player choice -> evolved class -> advanced abilities and future higher ascensions.
@@ -23,10 +25,10 @@ Proposed progression layers: character level (general growth); class mastery (sk
 |---|---|---|
 | Warrior | Berserker; Swordmaster; Warlord | Risk/reward melee; precision counters; offensive squad support |
 | Tank | Guardian; Fortress; Rune Sentinel | Ally interception; stationary defense; magical barriers |
-| Healer | Saint; Spirit Mender; Necromancer | Holy healing; spiritual restoration; life/death magic and spectral support |
+| Healer | Lifewarden (proposed neutral name); Spirit Mender; Necromancer | Light-based healing; spiritual restoration; life/death magic and spectral support |
 | Summoner | Beastmaster; Elementalist; Spirit Binder | Beast commands; elemental entities; spirit control |
 | Mage | Archmage; Arcanist; Spellblade | Powerful spells; arcane control; close-range magical combat |
-| Knight | Paladin; Death Knight; Dragon Knight | Sacred protection; cursed melee; draconic bond |
+| Knight | Paladin; Death Knight; Dragon Knight | Light-based protection; cursed melee; draconic bond |
 | Assassin | Shadowblade; Phantom; Venomblade | Stealth strikes; evasion/illusions; damage over time |
 | Archer | Marksman; Arcane Archer; Ranger | Precision; enchanted projectiles; traps and wilderness utility |
 
@@ -40,7 +42,7 @@ Candidate higher ascensions for Knight: Paladin -> Celestial Sentinel; Death Kni
 
 - Each evolution has a stable class lineage identifier, parent, prerequisites, granted/transformed abilities, permitted equipment, resource rules and trial definition.
 - Skill evolution may change targeting, area, effects, cooldown, cast time or utility; balance trade-offs prevent strictly dominant branches.
-- Example: Knight's Guarded Strike may become Sacred Guard (Paladin; protection), Grave Strike (Death Knight; life-drain) or Wyrm Strike (Dragon Knight; draconic effect). Exact stats TBD.
+- Example: Knight's Guarded Strike may become Radiant Guard (Paladin; protection), Grave Strike (Death Knight; life-drain) or Wyrm Strike (Dragon Knight; draconic effect). Exact stats TBD.
 - Progress preview shows choices, role changes and requirements; hidden paths have discoverable clues and predictable eligibility.
 - Only one active evolved branch per character at a time initially. Confirm before evolution, no forced choice, no automatic branch based on accidental conduct. Respec or retraining policy is open; propose a recoverable path so players are not permanently trapped. No simultaneous cross-lineage class stacking by default.
 - All branches must be viable in solo story and cooperative play; support branches need an appropriate solo combat kit. Competitive balance, rare branch access and party synergy require separate testing.
