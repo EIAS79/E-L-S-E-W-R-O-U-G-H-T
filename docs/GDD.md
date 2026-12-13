@@ -22,7 +22,7 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 |---|---|---|
 | Origin | Multiple selectable Isekai origins with different backstories; ancient finite celestial entities, not gods or divine characters | Specific origins, guide identity and tutorial |
 | Class system | Select foundational class at arrival; every class branches into evolved classes and advanced skills; personal abilities | Evolution thresholds, branch balance, switching/respec |
-| Combat | Real-time action, aim, attack, dodge, defense; cooldowns and cast times | Input bindings, hit rules, resources and balance |
+| Combat | Real-time action, aim, attack, dodge, defense; cooldowns and cast times | [Combat system](COMBAT_SYSTEM.md) draft; initial Knight kit, controls and tuning pending approval/tests |
 | Dragons | Multiple species from animal-like drakes to powerful primordial dragons; rare quests, companions, support and combat variants | Taxonomy details, acquisition, growth, first asset/encounter |
 | World | Central world connected to numerous dimensions; empires, kingdoms, independent cities and guilds | Specific geography, travel and streaming |
 | Races | Selectable races with unique abilities, attributes and evolution paths | Roster, traits, branches, asset feasibility |
@@ -94,7 +94,7 @@ Keep PLAN scope ceiling: one town/forest, one initial enemy, one quest, two play
 ## 7. Next deliverables and open questions
 
 - Eight universe foundations approved; review proposed lore, guide concept, tone, differentiator and core loop.
-- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; review [character creation](CHARACTER_CREATION.md) draft; [Magic system](MAGIC_SYSTEM.md) drafted; next specify first class kit, combat and rank promotion rules.
+- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; review [character creation](CHARACTER_CREATION.md) draft; [Magic system](MAGIC_SYSTEM.md) drafted; [Combat system](COMBAT_SYSTEM.md) drafted; next specify first quest, proof and rank promotion rules.
 - Specify combat input/aim/camera, story instance lifecycle, proof/reward and penalty rules.
 - Establish visual direction, asset compatibility and UI wireframes.
 - Technical design and test plan, budget, target hardware, audience and release boundary.
