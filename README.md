@@ -11,6 +11,7 @@ Pre-production. No playable game or source implementation exists yet. The select
 ## Documentation
 
 - [Master development plan](PLAN.md) — project scope, decisions, pre-production gates, technical direction, milestones, quality and risks.
+- [Game Design Document](docs/GDD.md) — draft creative foundation and design decisions awaiting Director review.
 
 ## Proposed technology
 
