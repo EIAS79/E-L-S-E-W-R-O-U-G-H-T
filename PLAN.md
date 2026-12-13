@@ -38,7 +38,7 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-003 | Art | Serious stylized fantasy; optimized 3D; elevated/isometric camera | Proposed baseline; visual approval pending |
 | D-004 | Technology | TypeScript, React, Babylon.js, Colyseus, PostgreSQL | Proposed baseline; validate versions and compatibility |
 | D-005 | World topology | Central world connected to numerous dimensions, shared zones, private solo/invited-squad story instances | Director approved; geography/details open |
-| D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns | Director direction; detailed rules open |
+| D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns; [Combat system](docs/COMBAT_SYSTEM.md) | Director direction; draft Knight kit and timing rules, approval/tests pending |
 | D-007 | Controls | First/third-person switching and rotation long-term; elevated third-person slice proposed | Director camera direction; input and slice view open |
 | D-008 | Classes | Eight foundational classes with branching class evolution and advanced skills; [Class Ascension](docs/CLASS_ASCENSION.md) | Director direction; slice subset, branches and balance open |
 | D-018 | Character progression | Earn and distribute attribute points; evolution linked to level, guild rank, skills, attributes and resource capacity; [Character Progression](docs/CHARACTER_PROGRESSION.md) | Director direction; stat roster, formulas and thresholds open |
@@ -82,6 +82,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [ ] Approve specific entry backstories, guide, first town, forest, guild role and initial quest from the lore draft.
 - [ ] Define initial classes, ability roles, progression/rank and equipment principles.
 - [x] Select real-time action combat and long-term switchable camera direction.
+- [x] Draft [COMBAT_SYSTEM.md](docs/COMBAT_SYSTEM.md) with eight class identities, initial Knight kit, controls and encounter acceptance; tuning and G0 pending.
 - [ ] Specify movement/aim, initial camera, death, respawn and failure behavior.
 - [x] Establish six-member squad cap and private solo/squad story boundary.
 - [ ] Define zone rules, story eligibility/replay, trading boundaries and first dragon role.
@@ -147,6 +148,7 @@ E-L-S-E-W-R-O-U-G-H-T/
     CHARACTER_CREATION.md
     MAGIC_SYSTEM.md
     CIVILIZATION_SYSTEMS.md
+    COMBAT_SYSTEM.md
     TDD.md
     ART_DIRECTION.md
     ASSET_REGISTER.md
@@ -245,7 +247,7 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 
 - README and PLAN verified on the default branch (complete).
 - Review repository visibility; confirm budget and target devices.
-- Review [WORLD_LORE.md](docs/WORLD_LORE.md) proposals; review character creation and magic drafts, then specify starting class kit, first quest and combat rules while retaining the approved universe foundations.
+- Review [WORLD_LORE.md](docs/WORLD_LORE.md) proposals; review character creation, magic and combat drafts, then specify first quest and guild proof/rank rules while retaining the approved universe foundations.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
 
