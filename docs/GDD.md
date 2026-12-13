@@ -1,135 +1,88 @@
 # Elsewrought — Game Design Document
 
-Version: 0.1.0-draft | 2026-12-13 | Stage: P1 — Product identity and GDD
-Status: PROPOSED — awaiting Director review. No gameplay implemented.
+Version 0.2.0-draft | 2026-12-13 | P1 — Product identity and GDD
+Status: Director's expanded vision recorded; detailed rules and creative proposals awaiting approval. No gameplay implemented.
 
-[Master plan](../PLAN.md) | [Project overview](../README.md)
-
-This public-facing draft records the design foundation and decisions still needed. Specific unpublished lore, names, art and commercially sensitive details should be kept out of this public repository until the owner chooses a suitable visibility policy. The master plan remains the scope and engineering gate authority.
+[Master plan](../PLAN.md) · [Expanded game systems](GAME_SYSTEMS.md) · [Project overview](../README.md)
 
 ## 1. Product identity
 
-Elsewrought is a browser-first persistent multiplayer fantasy adventure RPG inspired by anime and Isekai. Players arrive in an unfamiliar world, explore connected 3D regions, undertake adventures, develop abilities and cooperate with other adventurers. Dragons and creature bonds are intended to be significant gameplay systems.
+Elsewrought is a browser-first persistent multiplayer Isekai fantasy action RPG spanning multiple dimensional worlds. Players cross into a new existence, meet a celestial guide, select a class, explore living fantasy regions, advance through guild ranks, undertake quests, form squads, discover rare dragons and experience a personal or cooperative story. Shared worlds allow meaningful social interaction, sanctioned competition and a future law/crime system.
 
 Tagline: Another world. Another you.
 
-- Player fantasy: become an adventurer whose identity is shaped by the journey.
-- Visual baseline: serious stylized 3D fantasy, elevated/isometric camera, coherent reusable assets.
-- World baseline: shared towns, bounded outdoor regions and optional instanced encounters.
-- Audience hypothesis: players who enjoy fantasy progression, cooperative PvE and discovery in shorter browser sessions. Age rating, languages, accessibility and device support remain open.
-- No required Discord installation. Integration may be considered later.
+Visual baseline: serious stylized 3D fantasy. Elevated third-person/isometric view for initial development; long-term switchable first-person and third-person perspectives with rotation.
+World baseline: shared interconnected zones, private solo or invited-squad story instances, dimensional gates. No promise of seamless MMO-scale concurrency.
 
-## 2. Proposed differentiator — identity through discovery
+## 2. Director requirements vs design proposals
 
-Rather than permanently fixing character identity at creation, allow actions and meaningful discoveries to open new progression options. Starting archetypes provide a readable foundation. Later specializations can reflect learned abilities, completed trials and creature bonds. A sword user who studies magic could discover a hybrid path; a dragon bond could enable a different play style.
+The following decisions supersede conflicting options in GDD v0.1.0. They are long-term product requirements, not implementation commitments for the vertical slice.
 
-This is a hypothesis, not a claim of market uniqueness. The design must demonstrate meaningful decisions rather than grinding invisible counters.
-
-Guardrails:
-- Show actionable hints and prerequisites, even when some rewards are mysterious.
-- Avoid irreversible early mistakes and excessive hidden grinding.
-- Keep initial roles understandable and balanced.
-- Offer at least one path to recover from a poor choice; exact respec rules are TBD.
-- Prototype only one discoverable milestone in the slice if approved. Branching class trees, rare classes, procedural discoveries and dragon-based classes are later candidates, not promises.
-
-## 3. Design pillars and core loop
-
-| Pillar | Player benefit | Design test |
+| Topic | Director direction | Still to define |
 |---|---|---|
-| Discovery | Curiosity is rewarded | Exploring an optional route produces a meaningful clue, encounter or reward |
-| Identity | Progress reflects choices | Two archetypes play differently, not just with different numbers |
-| Cooperation | Friends create opportunities | A pair can help each other without mandatory solo-blocking |
-| Creature bonds | Dragons matter | A creature interaction changes a decision or encounter |
-| Accessible immersion | Easy entry, clear controls | New player can enter and understand the loop without external instructions |
+| Origin | Isekai arrival/rebirth/summoning and celestial guide | Exact premise, lore and guide identity |
+| Class system | Select a class at arrival; class weapons and skills; personal abilities | Specializations, switching/respec and acquisition |
+| Combat | Real-time action, aim, attack, dodge, defense; cooldowns and cast times | Input bindings, hit rules, resources and balance |
+| Dragons | Rare mythical creatures; quests, tameable young companions, support and combat variants | Acquisition, growth, first asset/encounter |
+| World | Multiple dimensions, open-world regions, towns, empire, wilderness, gates | Geography, lore, travel and streaming |
+| Story | Play solo or with invited squad only, no unrelated players in story | Checkpoints, branch decisions, replay credit |
+| Squads | Maximum six; leader, strategist, supporter, attacker, defender roles | Role overlap, permissions, membership and loot |
+| Guild | Ranks H through SSS with subgrades, proof, symbols, tags and medals | Exact subgrade coverage and promotion rules |
+| Quests | Story, open-world, daily, static/limited, rewards and punishments | Objective/proof schemas, penalties and reset policy |
+| Camera | First-person and third-person switch, rotation | First-slice view and controls; camera fairness |
+| PvP and law | Friendly interaction, friendly fire, player/NPC combat, legal solo/squad tournaments, illegal PK | Safe zones, consent, consequences, retaliation and moderation |
 
-Core loop: discover quest -> explore -> encounter -> reward -> improve -> unlock new opportunities -> repeat. Towns provide a safe hub for quests and social interaction. Adventures should include a meaningful decision and clear outcome. Long-term retention must come from satisfying play, not compulsory daily streaks or pay-to-win pressure.
+Assistant proposal: use reincarnation through a dimensional threshold with a celestial guide and gradually reveal the cause of the crossing. Use discovery-driven advanced class paths, transparent prerequisites, balanced personal skills, distinct worlds and player conduct as potential differentiators. These are not approved lore or demonstrated market uniqueness. The repository is public; detailed unpublished plot and final names should remain private until the owner sets a visibility policy.
 
-## 4. Decision workshop A — creative foundations
+## 3. Design pillars
 
-All choices below are open unless explicitly marked. Recommendations are starting hypotheses, not approvals.
+- Discovery: new quests, creatures, equipment, secrets and dimensions reward exploration.
+- Identity: class, skill, rank, badges and choices create a recognizable adventurer.
+- Action mastery: aiming, dodging, defending and ability timing influence encounters.
+- Cooperation: complementary classes and flexible six-member squads; solo story remains viable.
+- Creature bonds: rare dragons are meaningful, not merely common cosmetics.
+- Consequence and society: lawful competition and criminal conduct have distinct rules, with protections against griefing.
+- Accessible immersion: coherent stylized graphics, responsive controls and reliable browser performance.
 
-| ID | Topic | Options | Recommended draft |
-|---|---|---|---|
-| G01 | Player origin | A: summoned from another world; B: mysterious arrival with fragmented memories; C: native of the world | B — preserves Isekai mystery and player identity |
-| G02 | Class identity | A: fixed class; B: starter archetype with discoverable branches; C: fully classless skills | B — readable roles with a progression hook |
-| G03 | Combat | A: real-time action; B: real-time cooldown/target-based hybrid; C: tactical turn-based | B — readable co-op with manageable animation/network scope |
-| G04 | Dragons | A: companions; B: legendary bosses; C: companions and bosses | C long-term; one encounter or companion only in the slice |
-| G05 | Multiplayer | A: shared zones with optional cooperative parties; B: private party-only worlds; C: seamless massive world | A — shared identity without requiring MMO-scale simulation |
-| G06 | Tone | A: hopeful anime adventure with mystery; B: dark fantasy; C: whimsical/cartoon adventure | A with occasional serious danger |
-| G07 | Controls | A: WASD + mouse abilities; B: click-to-move; C: both | A for desktop slice; evaluate alternatives after playtest |
-| G08 | Camera | A: fixed elevated angle + zoom; B: freely rotating camera; C: third-person chase | A — readability and lower content burden |
-| G09 | Social | A: PvE and opt-in parties first; B: PvP as a major pillar | A — defer PvP and public chat |
-| G10 | Audience / devices / budget | Owner to specify | Desktop-first prototype; no paid assets or infrastructure without approval |
+Core loop: arrive/learn -> discover quest -> explore -> encounter -> obtain proof -> claim rewards -> develop class/rank -> unlock story, regions and new opportunities. Optional social and competitive loops should complement, not block, narrative progression.
 
-For G03, cooldown/target-based real-time means movement and encounters occur continuously, with readable windups, range checks and skill cooldowns. It is not a turn-based or purely action-dodge system. Avoid promising both modes for the slice. Technical and visual suitability must still be verified.
+## 4. Proposed first-player journey
 
-## 5. Proposed first-player journey
+1. Player crosses a dimensional threshold; guide introduces world, class selection and controls.
+2. Enter a shared starting town; register with adventurer guild and receive initial rank/quest.
+3. Travel to forest, learn real-time combat, obtain evidence of completed objective.
+4. Cooperate with one other player when desired; private story encounters admit only solo player or invited squad.
+5. Turn proof in at guild, receive experience and item; save progression.
+6. Reconnect and verify rewards; optional discovery clue or dragon encounter within slice ceiling.
 
-This is a functional outline, not final story or public marketing copy.
-1. Open browser; establish a test identity and enter the world.
-2. Arrive in the starting town; learn movement and interaction through a short task.
-3. Meet the guild quest giver and choose a starter archetype (if approved).
-4. Accept one quest and travel to an adjacent forest.
-5. Learn attack and one distinctive skill against a readable enemy.
-6. Complete the objective alone or with a second player.
-7. Claim XP and one item; optionally encounter one discovery clue or dragon-related milestone.
-8. Return to the guild, inspect progress and reconnect later with the earned state intact.
+Proposed 10–15 minute first-adventure test, subject to playtesting. Full onboarding cinematic, eight-class roster, all ranks, all dimensions and public PvP are explicitly later scope.
 
-Target: a short complete adventure, initially 10–15 minutes as a playtest hypothesis. Do not write full lore until G01 and tone are approved.
+## 5. Systems index
 
-## 6. Initial gameplay systems — provisional
+See [GAME_SYSTEMS.md](GAME_SYSTEMS.md) for the expanded specification: origin, realms, classes (Warrior, Tank, Healer, Summoner, Mage, Knight, Assassin, Archer), ability taxonomy, real-time combat, camera, adventurer rank and credentials, quests and proof, squads, dragons, social/PvP law, progression and release boundaries.
 
-### Characters and progression
-- Three candidate archetypes: Warrior (durability/melee), Mage (ranged magic), Assassin (mobility/burst). Use one compatible rig and start implementation with one class before expanding within the scope ceiling.
-- Minimum prototype attributes: health, damage and one relevant resource/cooldown system. Exact formulas, XP curve, level cap and equipment slots require balancing.
-- Distinguish character level, class mastery and guild rank conceptually; avoid implementing three redundant XP bars. Slice uses one progression measure.
-- Death/respawn, respec, loot distribution and scaling rules must be approved and tested before coding their systems.
-
-### World and exploration
-- One starting town and adjacent forest for the slice.
-- Safe town, clear travel boundaries, predictable spawns and optional discovery point.
-- Separate zone capacity and world continuity: persistent character identity across zones, not necessarily every player in a single simulation.
-- Larger geography, kingdoms, dungeon types, lore and named NPCs belong in later world design.
-
-### Combat and encounters
-- One basic attack, one class-specific skill, one initial enemy with a readable attack cue.
-- Clear target feedback, range, cooldowns, health, damage and failure/respawn feedback.
-- No PvP in the slice. Avoid mandatory long grind and unfair level gaps.
-- Choose one combat model after G03; co-op reward ownership and enemy behavior must be specified.
-
-### Dragons
-- Long-term candidate: both companions with meaningful abilities and rare hostile dragon encounters.
-- Slice: one appropriately licensed animated dragon as an encounter OR companion, depending on approved scope and asset feasibility. Do not implement both at once.
-- No breeding, large creature collections, flight or evolutionary trees until core loop is proven.
-- Original creature identity; no copied Dragon Mania Legends art or names.
-
-### Multiplayer and social
-- Two independent players in a shared town and forest, party invite/accept/leave, cooperative objective and reconnect.
-- Party rewards must be understandable and resistant to duplicate claims. Exact rules TBD.
-- Public chat, player trading, guild management, moderation systems and competitive features deferred until justified.
-
-## 7. Vertical slice acceptance
+## 6. Vertical slice acceptance
 
 | Criterion | Evidence |
 |---|---|
-| Onboarding | New tester reaches quest giver and can move without external instructions |
-| Combat | Tester can identify attack, cooldown, hit feedback and failure state |
-| Differentiation | If two archetypes are implemented, their skills change a meaningful decision |
-| Cooperation | Two independent clients complete one objective and receive correct rewards |
-| Persistence | Reconnect preserves earned progression and inventory; no duplicate reward |
-| Visual direction | Director approves one representative scene with compatible assets |
-| Discovery | If approved, one optional clue or milestone opens a clear progression opportunity |
-| Performance | Measure against master plan targets on a named reference device; document deviations |
+| Onboarding | Tester enters, understands controls and reaches quest giver |
+| Combat | Tester can aim, attack, use one skill and understand defensive feedback |
+| Cooperation | Two independent clients complete a shared objective with correct rewards |
+| Quest proof | Server issues valid proof; guild hand-in works once; repeat/duplicate behavior tested |
+| Persistence | Reconnect preserves earned progression and inventory |
+| Story isolation | If included in slice, unrelated client cannot join private story instance; otherwise a separate milestone |
+| Visual direction | Director approves one representative scene with compatible licensed assets |
+| Performance | Record frame-time/network behavior against master plan on named devices |
 
-Scope ceilings and exclusions in PLAN.md remain binding. If the optional discovery milestone threatens the baseline multiplayer loop, defer it and record why. No coding before G0 approval.
+Keep PLAN scope ceiling: one town/forest, one initial enemy, one quest, two players, one animated dragon as encounter OR companion, minimal progression, no public PvP, no full camera suite. Additional classes and private story instancing added only within approved milestone boundaries. No game code until G0 approval.
 
-## 8. Open decisions and next deliverables
+## 7. Next deliverables and open questions
 
-- Director reviews G01–G10 and confirms or edits the differentiator, pillars and core loop.
-- Record approved choices and rationale in the GDD / decisions register; reconcile D-005 through D-014 in PLAN.md.
-- Workshop B: world premise, starting region, guild role, first quest, class abilities and progression rules.
-- Workshop C: art direction, asset compatibility and UI wireframes.
-- Technical design and test plan after foundational gameplay choices.
-- Gate G0 remains closed: no application code, final art, tests or deployment have been produced.
+- Approve origin/guide concept, tone, differentiator and core loop.
+- Workshop B: world structure, starting town, first quest, class abilities and rank promotion rules.
+- Specify combat input/aim/camera, story instance lifecycle, proof/reward and penalty rules.
+- Establish visual direction, asset compatibility and UI wireframes.
+- Technical design and test plan, budget, target hardware, audience and release boundary.
+- Define PvP law/friendly fire and competitive modes before their later implementation, not as a blocker to the initial PvE slice.
 
-Revision rule: proposals must be clearly marked; do not convert recommendations into approved canon without Director confirmation.
+Director requirements are recorded; named lore, sample abilities, exact rank subgrades, law rules and gameplay numbers remain draft. Do not mark proposals as approved without Director confirmation.
