@@ -5,7 +5,7 @@ Version 0.1.0-draft | 2026-12-13 | Pre-production
 
 ## 1. Director requirement
 
-Every foundational class has branching evolutions. The player chooses a foundational class during celestial onboarding, and advanced classes arise through evolution of that class, not as independent late character creation choices. Explicit examples: Knight -> Paladin, Death Knight or Dragon Knight; Healer -> Necromancer (a possible branch among others). Advanced abilities accompany evolution. The term Class Ascension, remaining branch names, progression requirements and precise mechanics are proposals awaiting approval.
+Every foundational class has branching evolutions. The player chooses a foundational class during celestial onboarding, and advanced classes arise through evolution of that class, not as independent late character creation choices. Explicit examples: Knight -> Paladin, Death Knight or Dragon Knight; Healer -> Necromancer (a possible branch among others). Advanced abilities accompany evolution. The class assessment is advisory; ordinary evolution paths are previewable at creation while rare and secret branches remain hidden until discovery. Racial evolution is a distinct progression axis; see [Character Creation](CHARACTER_CREATION.md). The term Class Ascension, remaining branch names, progression requirements and precise mechanics are proposals awaiting approval.
 
 The Director also requires evolution eligibility to connect character level, guild rank, skills, attributes and health/mana capacity. See [Character Progression](CHARACTER_PROGRESSION.md) for the attribute-point model, resource rules and example prerequisites. Permanent maximum capacities, rather than current HP/MP or temporary buffs, are proposed as the eligibility basis.
 
