@@ -5,7 +5,7 @@ Version 0.2.0-draft | 2026-12-13 | Pre-production
 
 ## Status and scope
 
-Director-stated requirements: Isekai arrival with celestial guide, player class selection, multiple dimensional worlds, real-time combat including aim/dodge/attack/defense, class and personal skills, open world interaction and NPC/player combat, guild ranks H through SSS with subgrades, quest proof and penalties, six-member squads with operational roles, rare dragons with companion/support/combat variants, private solo/squad story quests, open-world and repeatable quests, camera switching from first to third person with rotation, sanctioned tournaments and illegal player killing.
+Director-stated requirements: Isekai arrival with celestial guide, player class selection, multiple dimensional worlds, real-time combat including aim/dodge/attack/defense, class and personal skills, branching class evolution, open world interaction and NPC/player combat, guild ranks H through SSS with subgrades, quest proof and penalties, six-member squads with operational roles, rare dragons with companion/support/combat variants, private solo/squad story quests, open-world and repeatable quests, camera switching from first to third person with rotation, sanctioned tournaments and illegal player killing.
 
 All named lore, formulas, interface details, balancing and rules below are assistant proposals pending approval. This is the long-term target, NOT the first build. Public repository: retain only high-level lore and mechanics here; do not commit secret plot twists, private assets or credentials. No implementation or validation has occurred.
 
@@ -38,7 +38,7 @@ Director roster includes at least eight archetypes; more classes may be designed
 | Assassin | Daggers, short blades | Mobility, burst | Shadow step |
 | Archer | Bow, crossbow | Precision ranged | Piercing shot |
 
-Differentiate Knight (balanced frontline/support) from Tank (dedicated protection) and Warrior (damage). Avoid class labels that become identical mechanically. Weapon restrictions, armor rules, specialization, hybrid classes, respec and progression paths require explicit balancing. Candidate advanced paths may be unlocked through discoveries/quests; not a mandatory launch feature. No need for eight classes to prove the first slice.
+Differentiate Knight (balanced frontline/support) from Tank (dedicated protection) and Warrior (damage). Avoid class labels that become identical mechanically. Weapon restrictions, armor rules, specialization, hybrid classes, respec and progression paths require explicit balancing. Every foundational class has branching evolutions (Director requirement), with advanced abilities granted or transformed by evolution rather than independent late class selection. Knight branches include Paladin, Death Knight and Dragon Knight; Healer includes a Necromancer branch. See [Class Ascension](CLASS_ASCENSION.md) for the lineage model, proposed trees and scope gates. No need for eight classes to prove the first slice.
 
 ### Ability types
 - Core class actions: basic attack, defensive action and equipped class skills.
