@@ -17,6 +17,7 @@ Pre-production. No playable game or source implementation exists yet. The select
 - [Character Progression](docs/CHARACTER_PROGRESSION.md) — attributes, point allocation, resources and evolution requirements.
 - [Worldbuilding & Mythology](docs/WORLD_LORE.md) — eight approved universe foundations and draft setting, history, races, magic, politics and story.
 - [Character Creation](docs/CHARACTER_CREATION.md) — origin, race evolution, customization, advisory class assessment, starting powers and class-specific tutorials.
+- [Magic System](docs/MAGIC_SYSTEM.md) — power sources, schools, learning, mastery, casting, resistance and skill interactions.
 
 ## Proposed technology
 
