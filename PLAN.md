@@ -1,6 +1,6 @@
 # Elsewrought — Master Development Plan
 
-**Version:** 0.2.0-draft | **Date:** 2026-12-13 | **Status:** Pre-production (no game code)
+**Version:** 0.3.0-draft | **Date:** 2026-12-13 | **Status:** Pre-production (no game code)
 
 **Working tagline:** Another world. Another you.
 
@@ -37,7 +37,7 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-002 | Platform | Browser-first | Agreed direction |
 | D-003 | Art | Serious stylized fantasy; optimized 3D; elevated/isometric camera | Proposed baseline; visual approval pending |
 | D-004 | Technology | TypeScript, React, Babylon.js, Colyseus, PostgreSQL | Proposed baseline; validate versions and compatibility |
-| D-005 | World topology | Multiple dimensions, shared zones, private solo/invited-squad story instances | Director direction; topology details open |
+| D-005 | World topology | Central world connected to numerous dimensions, shared zones, private solo/invited-squad story instances | Director approved; geography/details open |
 | D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns | Director direction; detailed rules open |
 | D-007 | Controls | First/third-person switching and rotation long-term; elevated third-person slice proposed | Director camera direction; input and slice view open |
 | D-008 | Classes | Eight foundational classes with branching class evolution and advanced skills; [Class Ascension](docs/CLASS_ASCENSION.md) | Director direction; slice subset, branches and balance open |
@@ -51,6 +51,7 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-015 | Squad | Six members maximum; coordination roles | Director direction; permissions and roles open |
 | D-016 | Guild and quests | H–SSS with subgrades, proof, rewards, penalties; story, daily and limited quests | Director direction; detailed rules open |
 | D-017 | PvP/law | Legal solo/squad tournaments; illegal player killing and friendly fire | Director direction; zone and law rules open; deferred beyond slice |
+| D-019 | Universe foundation | Multiple origins, ancient celestial entities, selectable races, three magic sources, diverse political entities, reincarnation/catastrophe story and dragon species from animals to primordial divine beings; [World lore](docs/WORLD_LORE.md) | Director approved eight foundations; specific lore and mechanics draft |
 
 Document alternatives, rationale, consequences and status in architecture decision records (ADRs). Decisions requiring owner approval remain open until recorded.
 
@@ -71,7 +72,8 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Create and verify initial [GDD draft](docs/GDD.md).
 - [x] Record Director's expanded vision in [GAME_SYSTEMS.md](docs/GAME_SYSTEMS.md); reconcile core design decisions. Detailed rules and proposed lore remain open.
 - [ ] Decide player fantasy, intended audience, primary gameplay loop and distinguishing feature.
-- [ ] Define Isekai entry premise, one kingdom, first town, one forest and guild purpose.
+- [x] Record eight approved worldbuilding foundations in [WORLD_LORE.md](docs/WORLD_LORE.md).
+- [ ] Approve specific entry backstories, guide, first town, forest, guild role and initial quest from the lore draft.
 - [ ] Define initial classes, ability roles, progression/rank and equipment principles.
 - [x] Select real-time action combat and long-term switchable camera direction.
 - [ ] Specify movement/aim, initial camera, death, respawn and failure behavior.
@@ -135,6 +137,7 @@ E-L-S-E-W-R-O-U-G-H-T/
     GAME_SYSTEMS.md
     CLASS_ASCENSION.md
     CHARACTER_PROGRESSION.md
+    WORLD_LORE.md
     TDD.md
     ART_DIRECTION.md
     ASSET_REGISTER.md
@@ -233,7 +236,7 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 
 - README and PLAN verified on the default branch (complete).
 - Review repository visibility; confirm budget and target devices.
-- Review the revised [GDD](docs/GDD.md) and [expanded game systems](docs/GAME_SYSTEMS.md); approve or revise origin and detailed design proposals.
+- Review [WORLD_LORE.md](docs/WORLD_LORE.md) proposals; next specify character creation, starting quest and combat rules while retaining the approved universe foundations.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
 
