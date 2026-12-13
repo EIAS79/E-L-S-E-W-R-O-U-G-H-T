@@ -1,0 +1,239 @@
+# Elsewrought — Master Development Plan
+
+**Version:** 0.1.0-draft | **Date:** 2026-12-13 | **Status:** Pre-production (no game code)
+
+**Working tagline:** Another world. Another you.
+
+This is the controlling roadmap, not a finished game design document (GDD). Proposed decisions remain reversible until the Game Director approves them. Do not mark an implementation complete without test evidence.
+
+## 1. Vision and responsibility
+
+Elsewrought is a browser-first, persistent multiplayer fantasy adventure RPG inspired by anime and Isekai storytelling. Players explore interconnected regions, develop classes and abilities, accept guild quests, form parties, encounter monsters, and eventually bond with dragons. The desired experience is a living fantasy world with meaningful progression and cooperative adventures, not a static collection of menus.
+
+- **Game Director (project owner):** creative direction, lore, mechanic approvals, priorities, asset budget, playtesting and release decisions.
+- **AI development assistant:** research, specifications, architecture, implementation, tests, debugging and documentation when invoked with appropriate tools and repository access. No autonomous development between sessions is assumed.
+- **Constraints:** no dedicated artist currently; budget, hardware and availability unconfirmed; browser is the primary target; all original or third-party assets must have documented rights.
+- **Not a launch promise:** a massively multiplayer world, simultaneous thousands of users, final art and a commercial release are not guaranteed. Prove a small multiplayer game first.
+
+### Design pillars (proposed)
+
+1. Adventure and discovery: exploration offers meaningful decisions and rewards.
+2. Identity and mastery: class choices change actual play, not just numerical stats.
+3. Cooperative play: parties benefit from complementary abilities without making solo play impossible.
+4. Creature bonds: dragons should eventually influence play rather than exist only as decorative collectibles.
+5. Accessible immersion: coherent stylized graphics, responsive controls and reliable browser performance.
+
+### Proposed core loop
+
+Town/guild → select adventure → explore zone → fight or solve encounter → collect rewards → improve character → return to guild or explore further. The Director must approve this loop and the combat model before implementation.
+
+## 2. Decisions register
+
+| ID | Topic | Current direction | State |
+|---|---|---|---|
+| D-001 | Title | Elsewrought; repo `EIAS79/E-L-S-E-W-R-O-U-G-H-T` | Selected; trademark/store/domain review pending |
+| D-002 | Platform | Browser-first | Agreed direction |
+| D-003 | Art | Serious stylized fantasy; optimized 3D; elevated/isometric camera | Proposed baseline; visual approval pending |
+| D-004 | Technology | TypeScript, React, Babylon.js, Colyseus, PostgreSQL | Proposed baseline; validate versions and compatibility |
+| D-005 | World topology | Shared towns and bounded interconnected zones, instanced encounters as needed | Proposed |
+| D-006 | Combat | Real-time vs tactical/turn-based | Open; must decide before movement/combat specification |
+| D-007 | Controls | Click-to-move vs WASD; camera lock, zoom and rotation | Open |
+| D-008 | Classes | Warrior, Mage, Assassin as initial candidates | Proposed |
+| D-009 | Dragons | Companion or boss in slice; long-term taming/bonding | Open |
+| D-010 | Devices | Desktop first for slice; mobile support after profiling | Proposed |
+| D-011 | Business model | No monetization in slice; commercial model later | Proposed |
+| D-012 | Repository | EIAS79; main branch; documentation first | Created; currently public, private recommended |
+| D-013 | Budget | Asset, hosting and tool spending ceilings | Open; no paid purchase without owner approval |
+| D-014 | Audience | Age rating, regions, languages and accessibility | Open |
+
+Document alternatives, rationale, consequences and status in architecture decision records (ADRs). Decisions requiring owner approval remain open until recorded.
+
+## 3. Pre-production: before writing game code
+
+### P0 — Project governance and repository
+- [x] Propose working title and project roadmap.
+- [x] Select title and GitHub owner/account; create repository.
+- [x] Commit project README.
+- [ ] Verify master plan is available on main.
+- [ ] Owner reviews public visibility; private recommended. Keep confidential content out of public commits.
+- [ ] Define source/IP ownership, asset rights and contribution policy; do not apply an open-source license by default.
+- [ ] Establish issue labels (design, art, gameplay, network, UI, bug, test, docs), milestones and review rules.
+- [ ] Agree available hours, budget ceiling, devices and project expectations.
+- [ ] Record decisions in docs; keep secrets and personal data out of repository.
+
+### P1 — Product identity and GDD
+- [ ] Decide player fantasy, intended audience, primary gameplay loop and distinguishing feature.
+- [ ] Define Isekai entry premise, one kingdom, first town, one forest and guild purpose.
+- [ ] Define initial classes, ability roles, progression/rank and equipment principles.
+- [ ] Choose combat style, movement and camera controls; map death, respawn and failure behavior.
+- [ ] Decide party size, zone rules, trading boundaries and first dragon role.
+- [ ] Write the first quest from acceptance through encounter, reward and persistence.
+- [ ] Record non-goals and measurable success criteria; obtain Director approval.
+
+### P2 — Visual design and asset feasibility
+- [ ] Approve a moodboard and visual style sheet: proportions, palette, materials, lighting, environment modularity, camera and UI.
+- [ ] Design HUD, inventory, quest journal, party panel and loading/error states as wireframes.
+- [ ] Identify compatible rigged adventurer and dragon assets and modular environment packs. Verify each license, redistribution constraints, attribution and permitted modifications.
+- [ ] Record source, author, license, proof of purchase if any, version, path and modifications in asset register.
+- [ ] Define GLB export conventions (scale, axes, names, animation clips, skeletons, texture sizes, LODs, collider proxies).
+- [ ] Define initial graphics budgets and device test matrix; establish visual approval sample before mass asset production.
+- [ ] Use placeholders only where necessary. Do not reuse Dragon Mania Legends models, illustrations, names or other protected assets without permission.
+
+### P3 — Technical design and acceptance plan (documentation only)
+- [ ] Write technical design document (TDD) describing client/server responsibility and architecture.
+- [ ] Verify supported versions, licenses, Node LTS, Babylon.js rendering/loader APIs, Colyseus client/server compatibility and hosting capabilities against official docs.
+- [ ] Specify room/zone lifecycle, authoritative actions, movement snapshots, interpolation, reconnect and session ownership.
+- [ ] Draft domain model for account, character, class, skills, inventory, quest progress, party, zone and creature.
+- [ ] Specify authentication/session security, permissions, server-side validation, abuse prevention, privacy and logging.
+- [ ] Specify data-driven content schemas, persistence transactions, migrations, backup and recovery.
+- [ ] Define test matrix, performance budgets and a minimal vertical-slice backlog with acceptance criteria.
+- [ ] Approve release boundaries, hosting spend and deployment environment.
+
+**Gate G0 — Permission to begin coding:** Director approves the core loop, combat and controls, camera, initial asset direction and legal feasibility, vertical slice scope, budget, technical design, and test plan. Open long-term lore details may remain unresolved. Do not wait for a complete encyclopedia of the world.
+
+## 4. Proposed architecture
+
+| Layer | Baseline | Notes |
+|---|---|---|
+| Language | TypeScript (strict) | Shared types; pin versions and lockfile |
+| Client shell | React + TSX + Vite | Accessible DOM-based menus, HUD and overlays |
+| Game renderer | Babylon.js | WebGL2 baseline; WebGPU optional after compatibility tests |
+| UI state | Zustand | Presentation state only; avoid per-frame React updates |
+| Multiplayer | Colyseus | Server-authoritative zone rooms and state sync |
+| Services | Node.js LTS + Fastify | Verify integration with Colyseus before scaffolding |
+| Data | PostgreSQL + Drizzle | Durable character data; migrations and transactions |
+| Validation | Zod and protocol schemas | Validate messages at trust boundaries |
+| Assets | Blender, glTF/GLB | Reusable rigged assets, compressed textures as supported |
+| Tests | Vitest + Playwright | Unit, integration, two-client end-to-end testing |
+| Tooling | pnpm workspaces, GitHub Actions | Reproducible install; build/typecheck/test in CI |
+| Deployment | Static web CDN + persistent Node service + managed PostgreSQL | Provider not selected; long-lived WebSockets required |
+
+Do not adopt Redis, Kubernetes, microservices, physics middleware, advanced shaders or a custom engine until evidence justifies them. Use a simple modular backend and one server instance initially. Consider Havok only if collision requirements exceed simpler movement/collision methods.
+
+### Trust boundaries
+
+The browser sends player intent. Server validates session, zone membership, position constraints, cooldowns, resources, target/range, inventory and rewards. Server owns authoritative outcomes; client displays/interpolates state. Persist durable progression and reward changes transactionally; do not persist every position update. Never trust client-provided XP, damage or currency. No secrets in the browser bundle. Use HTTPS/WSS, rate limits, secure sessions and non-sensitive operational logs.
+
+### Proposed repository layout
+
+```text
+E-L-S-E-W-R-O-U-G-H-T/
+  README.md
+  PLAN.md
+  docs/
+    GDD.md
+    TDD.md
+    ART_DIRECTION.md
+    ASSET_REGISTER.md
+    TEST_PLAN.md
+    decisions/
+  apps/
+    web/               # React + Babylon.js (after G0)
+    server/            # Colyseus + services (after G0)
+  packages/
+    shared/            # Types and protocol schemas
+    game-rules/        # Pure rules where appropriate
+    content/           # Validated data-driven definitions
+  assets/              # Only distributable assets or manifests
+  .github/workflows/   # CI (after G0)
+```
+
+This layout is proposed; only README and PLAN belong to the initial documentation package. Restricted purchased source assets should stay in approved private storage when their licenses prohibit repository redistribution. Git LFS or object storage may be introduced based on file size and license terms.
+
+## 5. Vertical slice (first playable target)
+
+**Goal:** two players can enter one shared town, take a quest, travel to a forest, fight a monster together, receive a reward and reconnect with their progression saved. An animated dragon encounter demonstrates creature integration. This is not a public alpha.
+
+| Feature | Scope ceiling |
+|---|---|
+| World | One town, one forest; no seamless continent |
+| Characters | One compatible humanoid rig; three starter class candidates |
+| Combat | One basic attack and one distinctive skill per implemented class |
+| Creatures | One initial enemy; up to three types only after core is stable |
+| Dragon | One licensed animated creature, boss or companion as approved |
+| NPCs | One guild quest giver; merchant only if necessary |
+| Quest | One complete repeat-testable adventure |
+| Social | Two simultaneous players and one small party; no public chat initially |
+| Progression | Minimal XP, level and one loot reward; basic inventory |
+| Persistence | Save character, quest and inventory; reconnect safely |
+| UI | HUD, quest panel, inventory, party status, loading/disconnect feedback |
+
+**Explicit exclusions:** PvP, auction house, player-to-player trading, breeding, large-scale raids, guild wars, procedurally infinite world, multiple continents, voice chat, cash shop, mobile app, mandatory Discord integration, dozens of classes and custom cinematic production.
+
+## 6. Implementation roadmap after G0
+
+| Milestone | Work | Exit evidence |
+|---|---|---|
+| M1 — Foundation | Scaffold monorepo, pinned dependencies, dev setup, CI, minimal scene and server health check | Clean checkout builds and tests; reproducible run instructions; no secrets |
+| M2 — Visual prototype | Town scene, camera, one animated character, movement and collisions, asset pipeline | Director approves visual sample; movement and camera pass; performance recorded |
+| M3 — Shared world | Join/leave, authoritative movement, remote interpolation, zone transitions and reconnect | Two independent browser sessions see consistent movement; invalid actions rejected; reconnect tested |
+| M4 — Adventure | Class, combat rules, monster AI, quest, XP, reward, inventory and party | Two players complete full quest; duplicates and invalid rewards rejected; deterministic rule tests |
+| M5 — Persistence | Identity/session, database migrations, durable character data, save/reload and backups | Reconnect and server restart preserve progression; backup restore demonstrated; session isolation checked |
+| M6 — Dragon and polish | One approved dragon, animation, effects, accessibility, feedback, basic audio | Playable end-to-end demo; art approval; no critical defects; browser/device profiling |
+| M7 — Closed alpha readiness | Hosting, monitoring, rate limits, privacy, moderation policy if chat enabled, load tests, player feedback | Owner approves controlled playtest; recovery/rollback tested; capacity and cost recorded |
+
+The order is dependency-driven, not a calendar promise. A minimal identity/session approach is required before persistent public accounts, and multiplayer rooms should be tested locally with controlled identities before exposure to the public internet. If a milestone fails its gate, fix or reduce scope before adding features.
+
+## 7. Quality and release criteria
+
+Initial targets are hypotheses to validate, not measured results:
+
+- Desktop: target 60 FPS (16.7 ms/frame) with a 30 FPS lower-quality mode on a named reference device; capture frame-time percentiles, not just averages.
+- Browser support: current desktop Chrome, Edge and Firefox; test Safari before claiming support; mobile browsers evaluated separately.
+- Initial download: propose 20 MB compressed maximum for critical first-zone assets, with nonessential content streamed/lazy-loaded; measure cold-cache load and revise based on art needs.
+- Network: propose 10–20 Hz state snapshots where appropriate, test under 100–150 ms simulated RTT plus loss/jitter; tune responsiveness and bandwidth based on actual measurements.
+- Capacity: two real clients for slice; test 10 and 20 simulated or actual clients progressively before promising a room capacity. Track CPU, memory, bandwidth and database load.
+- Automated tests: pure game rules, protocol validation, integration persistence, two-client quest flow, reconnect, failure handling and duplicate reward prevention.
+- Accessibility: keyboard-operable menus, readable contrast and text sizes, reduced motion option where practical, avoid color-only status cues.
+- Release: no known critical progression loss or authentication/authorization defect; asset licenses recorded; deploy/rollback and database restore documented.
+
+### Definition of done for any task
+
+Acceptance criteria met; implementation reviewed; typecheck/build/tests pass or exact unrun checks recorded; manual evidence for visual/interactive changes; documentation updated; no new secrets; dependencies and asset rights recorded. A feature is not complete just because code was generated.
+
+## 8. Production risks and mitigations
+
+| Risk | Mitigation |
+|---|---|
+| Artwork mismatch or unavailable dragons | One art direction; select compatible assets first; simplify models; no mass generation before visual approval |
+| AI-generated code defects and context loss | Small changes, shared repo, decision log, automated checks, exact reproduction instructions |
+| Browser 3D performance | Profile an early scene, use instancing/LOD and compressed assets, cap visible objects and shadow cost |
+| Multiplayer complexity and cheating | Authoritative rules, small zones, bounded messages, controlled testing and incremental load tests |
+| Scope creep | Explicit exclusions; one milestone at a time; Director approves scope changes |
+| Intellectual property | Original lore; asset register; verify licenses and name/trademark clearance before release |
+| Costs | Local testing first; cost ceilings and explicit approval before paid resources |
+| Persistent data loss | Transactions, migrations, backups, restore drills and idempotent rewards |
+| Dependency changes | Pin versions, update intentionally, document compatibility and keep CI green |
+
+## 9. Development workflow
+
+1. Director describes desired outcome or design change.
+2. Assistant records specification, alternatives, constraints and acceptance criteria; Director approves consequential design decisions.
+3. Create a small GitHub issue; implement on a feature branch after G0.
+4. Run relevant checks and capture screenshots or videos for visual changes.
+5. Review implementation and report failures, assumptions and unverified checks.
+6. Merge approved changes; update docs and milestone status; keep main runnable.
+
+Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/decisions/` for significant changes. Never put tokens, passwords or connection strings in commits. Avoid large unreviewed changes and premature production deployment.
+
+## 10. Immediate next action
+
+- Verify README and PLAN on the default branch.
+- Review repository visibility; confirm budget and target devices.
+- Start GDD with game identity, first-player experience, core loop, combat options, world and dragons.
+- Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
+- Complete G0 checklist before creating application code.
+
+**Current status:** repository established, project name selected, initial documentation in progress; no engine compatibility, assets, deployment, tests or gameplay implemented yet. Update this status once actual evidence exists.
+
+## Official technical references (verify versions at G0)
+
+- Babylon.js: https://doc.babylonjs.com/
+- Colyseus: https://docs.colyseus.io/
+- React: https://react.dev/
+- Vite: https://vite.dev/
+- PostgreSQL: https://www.postgresql.org/docs/
+- Fastify: https://fastify.dev/docs/latest/
+- Drizzle: https://orm.drizzle.team/docs/overview
+- Playwright: https://playwright.dev/docs/intro
+- glTF: https://www.khronos.org/gltf/
