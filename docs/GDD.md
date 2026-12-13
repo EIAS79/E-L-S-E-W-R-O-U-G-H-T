@@ -3,7 +3,7 @@
 Version 0.3.0-draft | 2026-12-13 | P1 — Product identity and GDD
 Status: Director's expanded vision recorded; detailed rules and creative proposals awaiting approval. No gameplay implemented.
 
-[Master plan](../PLAN.md) · [Expanded game systems](GAME_SYSTEMS.md) · [World lore](WORLD_LORE.md) · [Project overview](../README.md)
+[Master plan](../PLAN.md) · [Expanded game systems](GAME_SYSTEMS.md) · [World lore](WORLD_LORE.md) · [Character creation](CHARACTER_CREATION.md) · [Project overview](../README.md)
 
 ## 1. Product identity
 
@@ -25,7 +25,9 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 | Combat | Real-time action, aim, attack, dodge, defense; cooldowns and cast times | Input bindings, hit rules, resources and balance |
 | Dragons | Multiple species from animal-like drakes to primordial divine beings; rare quests, companions, support and combat variants | Taxonomy details, acquisition, growth, first asset/encounter |
 | World | Central world connected to numerous dimensions; empires, kingdoms, independent cities and guilds | Specific geography, travel and streaming |
-| Races | Numerous races, selectable at creation | Roster, appearance, traits, asset feasibility |
+| Races | Selectable races with unique abilities, attributes and evolution paths | Roster, traits, branches, asset feasibility |
+| Character creation | Extensive customization, advisory class assessment with free choice, one personal skill, chosen blessing, optional class-specific tutorial | Five-slot cap provisional; exact starter kit, assessment and customization rules open |
+| Defeat | Context-dependent balanced respawn penalties | Checkpoints, recovery and penalties open |
 | Magic | Natural mana, divine power and dimensional energy | Schools, costs, rules and balancing |
 | Narrative | Investigate truth behind reincarnation and escalating dimensional catastrophe | Chapters, characters and private revelations |
 | Story | Play solo or with invited squad only, no unrelated players in story | Checkpoints, branch decisions, replay credit |
@@ -53,7 +55,7 @@ Core loop: arrive/learn -> discover quest -> explore -> encounter -> obtain proo
 
 ## 4. Proposed first-player journey
 
-1. Player chooses origin and race at a dimensional threshold; guide introduces world, class selection and controls (slice may use one rig and limited choices).
+1. Player chooses origin, race and appearance at the Threshold; advisory assessment recommends a class but player chooses freely, allocates points, receives a personal skill, chooses a blessing and can take class-specific training (slice uses a limited kit). See [CHARACTER_CREATION.md](CHARACTER_CREATION.md).
 2. Enter a shared starting town; register with adventurer guild and receive initial rank/quest.
 3. Travel to forest, learn real-time combat, obtain evidence of completed objective.
 4. Cooperate with one other player when desired; private story encounters admit only solo player or invited squad.
@@ -86,7 +88,7 @@ Keep PLAN scope ceiling: one town/forest, one initial enemy, one quest, two play
 ## 7. Next deliverables and open questions
 
 - Eight universe foundations approved; review proposed lore, guide concept, tone, differentiator and core loop.
-- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; next draft character creation, class abilities and rank promotion rules.
+- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; review [character creation](CHARACTER_CREATION.md) draft; next specify first class kit, magic, combat and rank promotion rules.
 - Specify combat input/aim/camera, story instance lifecycle, proof/reward and penalty rules.
 - Establish visual direction, asset compatibility and UI wireframes.
 - Technical design and test plan, budget, target hardware, audience and release boundary.
