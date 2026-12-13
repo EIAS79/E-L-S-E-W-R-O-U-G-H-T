@@ -5,7 +5,7 @@ Version 0.2.0-draft | 2026-12-13 | Pre-production
 
 ## Status and scope
 
-Director-stated requirements: Isekai arrival with celestial guide, player class selection, multiple dimensional worlds, real-time combat including aim/dodge/attack/defense, class and personal skills, branching class evolution, open world interaction and NPC/player combat, guild ranks H through SSS with subgrades, quest proof and penalties, six-member squads with operational roles, rare dragons with companion/support/combat variants, private solo/squad story quests, open-world and repeatable quests, camera switching from first to third person with rotation, sanctioned tournaments and illegal player killing.
+Director-stated requirements: Isekai arrival with celestial guide, player class selection, multiple dimensional worlds, real-time combat including aim/dodge/attack/defense, class and personal skills, branching class evolution, earned and allocated attribute points, evolution linked to level/rank/skills/attributes and resources, open world interaction and NPC/player combat, guild ranks H through SSS with subgrades, quest proof and penalties, six-member squads with operational roles, rare dragons with companion/support/combat variants, private solo/squad story quests, open-world and repeatable quests, camera switching from first to third person with rotation, sanctioned tournaments and illegal player killing.
 
 All named lore, formulas, interface details, balancing and rules below are assistant proposals pending approval. This is the long-term target, NOT the first build. Public repository: retain only high-level lore and mechanics here; do not commit secret plot twists, private assets or credentials. No implementation or validation has occurred.
 
@@ -59,6 +59,8 @@ Server authoritative combat outcomes, movement constraints, projectile/hit resol
 Long-term first-person and third-person selectable perspectives plus rotate and zoom; elevated/isometric view can remain an optional third-person preset. First-person needs camera collision, suitable weapon/hand assets, animations, UI/aim and accessibility testing. First slice proposes one elevated third-person camera with movement/aim; add rotation and first-person in separate gates. Camera must not create unfair PvP visibility; competitive modes may constrain camera settings.
 
 ## 5. Guilds, adventurer credentials and progression
+
+The Director requires connected character progression: earned attribute points, player-selected stat allocation and evolution eligibility tied to character level, guild rank, skills and resource capacity. See [Character Progression](CHARACTER_PROGRESSION.md) for the proposed eight attributes, HP/MP/SP and ascension checks.
 
 Separate character level (growth), class mastery (skill access, proposed), adventurer rank (verified guild standing), and reputation/law status (conduct). Do not require four grinding tracks; use transparent promotion milestones.
 
