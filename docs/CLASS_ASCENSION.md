@@ -7,9 +7,11 @@ Version 0.1.0-draft | 2026-12-13 | Pre-production
 
 Every foundational class has branching evolutions. The player chooses a foundational class during celestial onboarding, and advanced classes arise through evolution of that class, not as independent late character creation choices. Explicit examples: Knight -> Paladin, Death Knight or Dragon Knight; Healer -> Necromancer (a possible branch among others). Advanced abilities accompany evolution. The term Class Ascension, remaining branch names, progression requirements and precise mechanics are proposals awaiting approval.
 
+The Director also requires evolution eligibility to connect character level, guild rank, skills, attributes and health/mana capacity. See [Character Progression](CHARACTER_PROGRESSION.md) for the attribute-point model, resource rules and example prerequisites. Permanent maximum capacities, rather than current HP/MP or temporary buffs, are proposed as the eligibility basis.
+
 ## 2. Proposed evolution model
 
-Foundational class -> qualifying mastery and discovery -> branch trial/quest -> explicit player choice -> evolved class -> advanced abilities and future higher ascensions.
+Foundational class -> qualifying level, rank, skills, attributes, resources and discovery -> branch trial/quest -> explicit player choice -> evolved class -> advanced abilities and future higher ascensions.
 
 Preserve character identity, narrative progression, inventory ownership, guild rank, medals, squad membership and lawful/criminal status. Compatible foundational skills remain available; evolved branches add or transform skills, weapon options, passives, resources and gameplay. Incompatible equipment remains owned but cannot necessarily be equipped. Evolution changes playstyle rather than merely multiplying damage. Personal skills remain distinct, subject to compatibility and balance.
 
