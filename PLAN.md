@@ -54,7 +54,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Propose working title and project roadmap.
 - [x] Select title and GitHub owner/account; create repository.
 - [x] Commit project README.
-- [ ] Verify master plan is available on main.
+- [x] Verify master plan is available on main.
 - [ ] Owner reviews public visibility; private recommended. Keep confidential content out of public commits.
 - [ ] Define source/IP ownership, asset rights and contribution policy; do not apply an open-source license by default.
 - [ ] Establish issue labels (design, art, gameplay, network, UI, bug, test, docs), milestones and review rules.
@@ -218,13 +218,13 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 
 ## 10. Immediate next action
 
-- Verify README and PLAN on the default branch.
+- README and PLAN verified on the default branch (complete).
 - Review repository visibility; confirm budget and target devices.
 - Start GDD with game identity, first-player experience, core loop, combat options, world and dragons.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
 
-**Current status:** repository established, project name selected, initial documentation in progress; no engine compatibility, assets, deployment, tests or gameplay implemented yet. Update this status once actual evidence exists.
+**Current status:** repository established, project name selected, initial README and PLAN committed and verified on main; no engine compatibility, assets, deployment, tests or gameplay implemented yet. Update this status once actual evidence exists.
 
 ## Official technical references (verify versions at G0)
 
