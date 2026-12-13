@@ -28,7 +28,7 @@ The following decisions supersede conflicting options in GDD v0.1.0. They are lo
 | Races | Selectable races with unique abilities, attributes and evolution paths | Roster, traits, branches, asset feasibility |
 | Character creation | Extensive customization, advisory class assessment with free choice, one personal skill, chosen blessing, optional class-specific tutorial | Five-slot cap provisional; exact starter kit, assessment and customization rules open |
 | Defeat | Context-dependent balanced respawn penalties | Checkpoints, recovery and penalties open |
-| Magic | Natural mana, divine power and dimensional energy | Schools, costs, rules and balancing |
+| Magic | Natural mana, divine power and dimensional energy | [Magic system](MAGIC_SYSTEM.md) drafted; exact costs, combat rules and balance open |
 | Narrative | Investigate truth behind reincarnation and escalating dimensional catastrophe | Chapters, characters and private revelations |
 | Story | Play solo or with invited squad only, no unrelated players in story | Checkpoints, branch decisions, replay credit |
 | Squads | Maximum six; leader, strategist, supporter, attacker, defender roles | Role overlap, permissions, membership and loot |
@@ -88,7 +88,7 @@ Keep PLAN scope ceiling: one town/forest, one initial enemy, one quest, two play
 ## 7. Next deliverables and open questions
 
 - Eight universe foundations approved; review proposed lore, guide concept, tone, differentiator and core loop.
-- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; review [character creation](CHARACTER_CREATION.md) draft; next specify first class kit, magic, combat and rank promotion rules.
+- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; review [character creation](CHARACTER_CREATION.md) draft; [Magic system](MAGIC_SYSTEM.md) drafted; next specify first class kit, combat and rank promotion rules.
 - Specify combat input/aim/camera, story instance lifecycle, proof/reward and penalty rules.
 - Establish visual direction, asset compatibility and UI wireframes.
 - Technical design and test plan, budget, target hardware, audience and release boundary.
