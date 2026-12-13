@@ -13,7 +13,7 @@ The Director clarified that gods, divine characters and religiously identified s
 
 ## 2. Separate five concepts
 
-- Source: where magical energy originates (natural mana, divine power, dimensional energy).
+- Source: where magical energy originates (natural mana, aetheric energy, dimensional energy).
 - School: what the technique manipulates (fire, life, spatial, etc.).
 - Damage type: how a particular damage component is mitigated (physical, elemental/magical or explicitly defined special type). Healing, movement, buffs and control need not deal damage.
 - Skill ownership/category: weapon/class, racial, personal, companion, enhancement-derived or encounter/NPC ability.
