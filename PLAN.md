@@ -62,6 +62,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [ ] Record decisions in docs; keep secrets and personal data out of repository.
 
 ### P1 — Product identity and GDD
+- [x] Create and verify initial [GDD draft](docs/GDD.md); creative decisions remain open pending Director review.
 - [ ] Decide player fantasy, intended audience, primary gameplay loop and distinguishing feature.
 - [ ] Define Isekai entry premise, one kingdom, first town, one forest and guild purpose.
 - [ ] Define initial classes, ability roles, progression/rank and equipment principles.
@@ -220,7 +221,7 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 
 - README and PLAN verified on the default branch (complete).
 - Review repository visibility; confirm budget and target devices.
-- Start GDD with game identity, first-player experience, core loop, combat options, world and dragons.
+- Review the initial [GDD](docs/GDD.md) and approve or revise the creative foundation decisions G01–G10.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
 
