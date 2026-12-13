@@ -2,7 +2,7 @@
 
 *Another world. Another you.*
 
-**Elsewrought** is a planned browser-first, persistent multiplayer fantasy adventure RPG inspired by anime and Isekai worlds. Its proposed visual direction is serious stylized 3D fantasy with an elevated isometric camera. Players will explore interconnected zones, develop classes, undertake guild quests, form parties and discover dragons.
+**Elsewrought** is a planned browser-first, persistent multiplayer fantasy adventure RPG inspired by anime and Isekai worlds. Its proposed visual direction is serious stylized 3D fantasy, with an elevated third-person initial camera and long-term first/third-person switching. Players will explore dimensional worlds, select classes, fight in real time, undertake proof-based guild quests, form squads of up to six, discover rare dragons and experience private solo or squad story adventures. Legal competition and a future law/player-killer system are planned beyond the first slice.
 
 ## Status
 
@@ -11,7 +11,8 @@ Pre-production. No playable game or source implementation exists yet. The select
 ## Documentation
 
 - [Master development plan](PLAN.md) — project scope, decisions, pre-production gates, technical direction, milestones, quality and risks.
-- [Game Design Document](docs/GDD.md) — draft creative foundation and design decisions awaiting Director review.
+- [Game Design Document](docs/GDD.md) — updated creative foundation and design decisions.
+- [Expanded game systems](docs/GAME_SYSTEMS.md) — long-term Director requirements, proposed mechanics and scope boundaries.
 
 ## Proposed technology
 
