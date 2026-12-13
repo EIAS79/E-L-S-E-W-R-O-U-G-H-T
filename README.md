@@ -16,6 +16,7 @@ Pre-production. No playable game or source implementation exists yet. The select
 - [Class Ascension](docs/CLASS_ASCENSION.md) — branching class evolution and advanced skills.
 - [Character Progression](docs/CHARACTER_PROGRESSION.md) — attributes, point allocation, resources and evolution requirements.
 - [Worldbuilding & Mythology](docs/WORLD_LORE.md) — eight approved universe foundations and draft setting, history, races, magic, politics and story.
+- [Character Creation](docs/CHARACTER_CREATION.md) — origin, race evolution, customization, advisory class assessment, starting powers and class-specific tutorials.
 
 ## Proposed technology
 
