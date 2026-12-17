@@ -45,11 +45,13 @@ Testing layers: pure rule unit -> protocol and validation -> DB transaction inte
 | P-04 | Performance | 2 real users then 10/20 load | Room simulation frame time, bandwidth, CPU/memory, error rate captured |
 | A-01 | Accessibility | Keyboard navigation, contrast, scale, reduced motion | Menus usable; no reliance on color alone for enemy/objective |
 | A-02 | Accessibility | Audio cues not sole information | Warning/proof also visible through text/shape |
-| L-01 | Legal/creative | All candidate models, textures, symbols, dialogue | License proof recorded; no depicted gods/divine characters or religiously identified buildings/symbols |
+| L-01 | Legal/creative | All candidate models, textures, symbols, dialogue | License proof recorded; no depicted gods/divine characters, religiously identified buildings/symbols or unlicensed exact anime character/real-person likeness |
 | O-01 | Operations | Deploy, reboot, migrate and restore staged DB | Documented safe restore, sessions recover or fail with honest message |
 | O-02 | Operations | Asset/provider outage, server disconnect | Useful error, no unbounded retry or data corruption |
 
 IDs are proposed inventory, not tickets or test files. Precise formulas and quality thresholds remain provisional. Do not remove tests without noting changed scope.
+
+New visual feasibility check (NOT RUN): compare an original humanlike face preset and anime-influenced preset on the same permitted humanoid rig or explicitly defer full facial customization beyond slice; visually confirm armor/animation fit, consistent camera and material style. Do not mistake a free low-poly placeholder for target visual approval. 0 PLN initial spending limit requires all test assets and tools to be free/authorized.
 
 ## 3. Test environments and datasets
 - Unit rules use fixed fixtures: Knight HP 100/SP 100, physical power 20/armor 20; enemy HP 60/armor 10/raw attack 18, as described in COMBAT_SYSTEM. No RNG in reference.
