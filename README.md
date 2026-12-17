@@ -6,7 +6,7 @@
 
 ## Status
 
-Pre-production. No playable game or source implementation exists yet. The selected project name is Elsewrought; commercial trademark clearance remains pending.
+Pre-production (specifications expanding). No playable game or source implementation exists yet. The selected project name is Elsewrought; commercial trademark clearance remains pending.
 
 ## Documentation
 
