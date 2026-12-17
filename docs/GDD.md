@@ -1,6 +1,6 @@
 # Elsewrought — Game Design Document
 
-Version 0.3.0-draft | 2026-12-13 | P1 — Product identity and GDD
+Version 0.4.0-draft | 2026-12-18 | P1 — Product identity and GDD
 Status: Director's expanded vision recorded; detailed rules and creative proposals awaiting approval. No gameplay implemented.
 
 [Master plan](../PLAN.md) · [Expanded game systems](GAME_SYSTEMS.md) · [World lore](WORLD_LORE.md) · [Character creation](CHARACTER_CREATION.md) · [Project overview](../README.md)
@@ -12,6 +12,7 @@ Elsewrought is a browser-first persistent multiplayer Isekai fantasy action RPG 
 Tagline: Another world. Another you.
 
 Director-confirmed visual target (2026-12-18): **semi-realistic stylized 3D fantasy** accommodating original anime-influenced and natural humanlike character appearances, with a compatible character creator/rig. **Knight** is the first implemented class. Camera starts **elevated rotatable third-person**; long-term first/third-perspective switching remains. Exact character/look samples and character pack fit are unverified. Initial development spending budget **0 PLN**. See [Character Art Pipeline](CHARACTER_ART_PIPELINE.md) and [G0 Review](G0_REVIEW.md).
+**Director-confirmed distribution (2026-12-18):** play through a desktop Web Browser **or** install the Windows PC application, with one shared character account, progression, skills and server world. The common browser game client is packaged in a Windows shell only after browser gameplay proves stable; no native-only game engine and no currently built installer. Mac/Linux/mobile not yet committed. See [Platform Architecture](PLATFORM_ARCHITECTURE.md).
 World baseline: shared interconnected zones, private solo or invited-squad story instances, dimensional gates. No promise of seamless MMO-scale concurrency.
 
 ## 2. Director requirements vs design proposals
@@ -95,7 +96,7 @@ Keep PLAN scope ceiling: one town/forest, one initial enemy, one quest, two play
 
 ## 7. Extended specification package
 
-Detailed long-term designs are now drafted in [Guilds & Quests](GUILDS_QUESTS.md), [First Adventure](FIRST_ADVENTURE.md), [Economy & Equipment](ECONOMY_EQUIPMENT.md), [Creatures & Dragons](CREATURES_DRAGONS.md) and [Social & Multiplayer](SOCIAL_MULTIPLAYER.md). The pre-code package contains [Art Direction](ART_DIRECTION.md), [Asset Register](ASSET_REGISTER.md), [UI Wireframes](UI_WIREFRAMES.md), [TDD](TDD.md), [Test Plan](TEST_PLAN.md), [Backlog](VERTICAL_SLICE_BACKLOG.md) and [G0 Review](G0_REVIEW.md). These are not game implementation or owner approval.
+Detailed long-term designs are now drafted in [Guilds & Quests](GUILDS_QUESTS.md), [First Adventure](FIRST_ADVENTURE.md), [Economy & Equipment](ECONOMY_EQUIPMENT.md), [Creatures & Dragons](CREATURES_DRAGONS.md) and [Social & Multiplayer](SOCIAL_MULTIPLAYER.md). Dual-target pre-code package also includes [Platform Architecture](PLATFORM_ARCHITECTURE.md), [Build & Release](BUILD_AND_RELEASE.md), [Cross-platform QA](CROSS_PLATFORM_QA.md), [Shared Runtime Contracts](SHARED_RUNTIME_CONTRACTS.md), [Wave 1](IMPLEMENTATION_WAVE_1.md) and [ADR-0001](decisions/ADR-0001-WEB-WINDOWS.md). The pre-code package contains [Art Direction](ART_DIRECTION.md), [Asset Register](ASSET_REGISTER.md), [UI Wireframes](UI_WIREFRAMES.md), [TDD](TDD.md), [Test Plan](TEST_PLAN.md), [Backlog](VERTICAL_SLICE_BACKLOG.md) and [G0 Review](G0_REVIEW.md). These are not game implementation or owner approval.
 
 ## 8. Next deliverables and open questions
 
