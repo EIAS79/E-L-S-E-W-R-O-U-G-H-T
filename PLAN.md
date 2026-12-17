@@ -52,6 +52,8 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-016 | Guild and quests | H–SSS with subgrades, proof, rewards, penalties; story, daily and limited quests | Director direction; detailed rules open |
 | D-017 | PvP/law | Legal solo/squad tournaments; illegal player killing and friendly fire | Director direction; zone and law rules open; deferred beyond slice |
 | D-022 | Civilization and creative boundary | NPC-populated settlements, shops/forge/healing/advancement, multi-floor dungeons, clans distinct from guild/squad; no gods/divine characters or religiously identified buildings/symbols; fantasy magic remains | Director direction; [Civilization Systems](docs/CIVILIZATION_SYSTEMS.md), detailed rules open |
+| D-023 | Quest/economy/creature/social systems | [Guild/Quests](docs/GUILDS_QUESTS.md), [First Adventure](docs/FIRST_ADVENTURE.md), [Economy](docs/ECONOMY_EQUIPMENT.md), [Dragons](docs/CREATURES_DRAGONS.md), [Multiplayer](docs/SOCIAL_MULTIPLAYER.md) | Drafted, not approved/implemented |
+| D-024 | Art, architecture, tests | [Art](docs/ART_DIRECTION.md), [Asset Register](docs/ASSET_REGISTER.md), [TDD](docs/TDD.md), [Test Plan](docs/TEST_PLAN.md), [Backlog](docs/VERTICAL_SLICE_BACKLOG.md), [G0 review](docs/G0_REVIEW.md) | Drafts; G0 pending |
 | D-021 | Magic and abilities | Three approved sources; proposed schools, affinities, acquisition/mastery, cast lifecycle and bounded resistance; [Magic System](docs/MAGIC_SYSTEM.md) | Draft design; numerical balance and combat rules open |
 | D-020 | Character creation | Advisory assessment/free class choice, race abilities and evolution, extensive customization, starter personal skill, chosen starting enhancement, race/class base attributes + points, hidden rare class branches, optional class-specific training, contextual respawn; [Character Creation](docs/CHARACTER_CREATION.md) | Director direction; five slots provisional; detailed rules open |
 | D-019 | Universe foundation | Multiple origins, ancient finite celestial entities (no gods), selectable races, three magic sources, diverse political entities, reincarnation/catastrophe story and dragon species from animals to powerful primordial dragons; [World lore](docs/WORLD_LORE.md) | Director approved eight foundations; specific lore and mechanics draft |
@@ -80,35 +82,35 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Draft [CIVILIZATION_SYSTEMS.md](docs/CIVILIZATION_SYSTEMS.md); record populated settlements, dungeons, clans and clarified creative boundary.
 - [x] Draft [MAGIC_SYSTEM.md](docs/MAGIC_SYSTEM.md) with power sources, spell schools, ability lifecycle, mastery and scope gates; numerical combat rules pending.
 - [ ] Approve specific entry backstories, guide, first town, forest, guild role and initial quest from the lore draft.
-- [ ] Define initial classes, ability roles, progression/rank and equipment principles.
+- [x] Draft class, rank and equipment principles in COMBAT, GUILDS_QUESTS and ECONOMY_EQUIPMENT; approval pending.
 - [x] Select real-time action combat and long-term switchable camera direction.
 - [x] Draft [COMBAT_SYSTEM.md](docs/COMBAT_SYSTEM.md) with eight class identities, initial Knight kit, controls and encounter acceptance; tuning and G0 pending.
 - [ ] Specify movement/aim, initial camera, death, respawn and failure behavior.
 - [x] Establish six-member squad cap and private solo/squad story boundary.
 - [ ] Define zone rules, story eligibility/replay, trading boundaries and first dragon role.
-- [ ] Write the first quest from acceptance through encounter, reward and persistence.
+- [x] Draft first quest, verified hand-in and persistence in [FIRST_ADVENTURE.md](docs/FIRST_ADVENTURE.md); unimplemented.
 - [ ] Record non-goals and measurable success criteria; obtain Director approval.
 
 ### P2 — Visual design and asset feasibility
 - [ ] Approve a moodboard and visual style sheet: proportions, palette, materials, lighting, environment modularity, camera and UI.
-- [ ] Design HUD, inventory, quest journal, party panel and loading/error states as wireframes.
+- [x] Draft text [UI wireframes](docs/UI_WIREFRAMES.md); render and approve visuals later.
 - [ ] Identify compatible rigged adventurer and dragon assets and modular environment packs. Verify each license, redistribution constraints, attribution and permitted modifications.
-- [ ] Record source, author, license, proof of purchase if any, version, path and modifications in asset register.
+- [x] List researched packs/licensing claims in [Asset Register](docs/ASSET_REGISTER.md); file-by-file audit/import still open.
 - [ ] Define GLB export conventions (scale, axes, names, animation clips, skeletons, texture sizes, LODs, collider proxies).
 - [ ] Define initial graphics budgets and device test matrix; establish visual approval sample before mass asset production.
 - [ ] Use placeholders only where necessary. Do not reuse Dragon Mania Legends models, illustrations, names or other protected assets without permission.
 
 ### P3 — Technical design and acceptance plan (documentation only)
-- [ ] Write technical design document (TDD) describing client/server responsibility and architecture.
+- [x] Draft [TDD](docs/TDD.md) covering client/server boundaries, persistence and security; G0 review pending.
 - [ ] Verify supported versions, licenses, Node LTS, Babylon.js rendering/loader APIs, Colyseus client/server compatibility and hosting capabilities against official docs.
 - [ ] Specify room/zone lifecycle, authoritative actions, movement snapshots, interpolation, reconnect and session ownership.
 - [ ] Draft domain model for account, character, class, skills, inventory, quest progress, party, zone and creature.
 - [ ] Specify authentication/session security, permissions, server-side validation, abuse prevention, privacy and logging.
 - [ ] Specify data-driven content schemas, persistence transactions, migrations, backup and recovery.
-- [ ] Define test matrix, performance budgets and a minimal vertical-slice backlog with acceptance criteria.
+- [x] Draft [Test Plan](docs/TEST_PLAN.md) and [Backlog](docs/VERTICAL_SLICE_BACKLOG.md); tests NOT RUN.
 - [ ] Approve release boundaries, hosting spend and deployment environment.
 
-**Gate G0 — Permission to begin coding:** Director approves the core loop, combat and controls, camera, initial asset direction and legal feasibility, vertical slice scope, budget, technical design, and test plan. Open long-term lore details may remain unresolved. Do not wait for a complete encyclopedia of the world.
+**Gate G0 — Permission to begin coding (NOT APPROVED):** Director approves the core loop, combat and controls, camera, initial asset direction and legal feasibility, vertical slice scope, budget, technical design, and test plan. Open long-term lore details may remain unresolved. Do not wait for a complete encyclopedia of the world.
 
 ## 4. Proposed architecture
 
@@ -247,11 +249,11 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 
 - README and PLAN verified on the default branch (complete).
 - Review repository visibility; confirm budget and target devices.
-- Review [WORLD_LORE.md](docs/WORLD_LORE.md) proposals; review character creation, magic and combat drafts, then specify first quest and guild proof/rank rules while retaining the approved universe foundations.
+- Consolidated owner review: [G0_REVIEW.md](docs/G0_REVIEW.md). Guilds, first quest, economy, dragons, clans, art, TDD and tests are drafted; obtain creative, asset, device/budget and scope approval before code.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
 
-**Current status:** repository established, project name selected, initial README and PLAN committed and verified on main; no engine compatibility, assets, deployment, tests or gameplay implemented yet. Update this status once actual evidence exists.
+**Current status:** expanded pre-production drafts committed; no game code, assets imported, deployments, tests or proven client/server compatibility. G0 pending.
 
 ## Official technical references (verify versions at G0)
 
