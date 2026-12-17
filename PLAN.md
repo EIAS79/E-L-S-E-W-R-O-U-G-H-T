@@ -1,6 +1,6 @@
 # Elsewrought — Master Development Plan
 
-**Version:** 0.5.0-draft | **Date:** 2026-12-18 | **Status:** Pre-production (no game code)
+**Version:** 0.6.0-draft | **Date:** 2026-12-18 | **Status:** Pre-production (no game code)
 
 **Working tagline:** Another world. Another you.
 
@@ -34,16 +34,16 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | ID | Topic | Current direction | State |
 |---|---|---|---|
 | D-001 | Title | Elsewrought; repo `EIAS79/E-L-S-E-W-R-O-U-G-H-T` | Selected; trademark/store/domain review pending |
-| D-002 | Platform | Browser-first | Agreed direction |
+| D-002 | Platform | **Playable Web Browser + installable Windows PC application** using a shared gameplay/client and online backend; web implementation first, desktop packaging once stable | **Director approved 2026-12-18**; macOS/Linux not committed |
 | D-003 | Art | **Director selected semi-realistic stylized 3D**, anime-influenced and natural humanlooking characters with shared compatible rig; [Character Art Pipeline](docs/CHARACTER_ART_PIPELINE.md) | Style intent confirmed 2026-12-18; actual preview/rig/asset quality still pending |
-| D-004 | Technology | TypeScript, React, Babylon.js, Colyseus, PostgreSQL | Proposed baseline; validate versions and compatibility |
+| D-004 | Technology | TypeScript, React/Vite, Babylon.js, Colyseus, PostgreSQL; **Tauri v2 + WebView2 as first Windows wrapper candidate** ([Platform Architecture](docs/PLATFORM_ARCHITECTURE.md)) | Candidate implementation, validate versions and rendering on Windows |
 | D-005 | World topology | Central world connected to numerous dimensions, shared zones, private solo/invited-squad story instances | Director approved; geography/details open |
 | D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns; **Knight confirmed as first class**; [Combat system](docs/COMBAT_SYSTEM.md) | First class approved 2026-12-18; exact abilities/timing/input tests open |
 | D-007 | Controls | **Elevated rotatable third-person first; first/third-person switching later** | Initial perspective approved 2026-12-18; aiming and camera keybind tests open |
 | D-008 | Classes | Eight foundational classes with branching class evolution and advanced skills; [Class Ascension](docs/CLASS_ASCENSION.md) | Director direction; slice subset, branches and balance open |
 | D-018 | Character progression | Earn and distribute attribute points; evolution linked to level, guild rank, skills, attributes and resource capacity; [Character Progression](docs/CHARACTER_PROGRESSION.md) | Director direction; stat roster, formulas and thresholds open |
 | D-009 | Dragons | Rare mythic quests, tameable young companions, support and combat; one encounter OR companion in slice | Director direction; first creature open |
-| D-010 | Devices | Desktop first for slice; mobile support after profiling | Proposed |
+| D-010 | Devices | Windows PC installed app + desktop web browsers first; mobile/macOS/Linux later only if approved | Windows + Web selected; exact OS/hardware and browser support must be tested |
 | D-011 | Business model | **Director wants optional purchases in the future game**, including **officially licensed anime characters when feasible**; no monetization in first slice; [Character Styles & Monetization](docs/CHARACTER_STYLES_MONETIZATION.md) | Direction approved 2026-12-18; business model, rights, prices and store rules open |
 | D-012 | Repository | EIAS79; main branch; documentation first; **private preferred by Director** | As of 2026-12-18 repository remains PUBLIC; owner expressly withheld authorization for visibility change |
 | D-013 | Budget | **0 PLN initial development spend** | Director approved 2026-12-18; free legal assets/local test only; future hosting spending separate approval |
@@ -56,6 +56,8 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-030 | Avatar styles & paid characters | **Semi-Realistic or Anime style route**, original character creation in both; official anime character purchases only with full IP rights and as **cosmetic playable appearances applied to existing characters, using ordinary Elsewrought class/skills**; future optional monetization | Director confirmed 2026-12-18; exact style switch timing, franchise licenses, actual SKUs remain open |
 | D-031 | Purchased anime avatar behavior | Officially licensed anime characters are **appearance-only selections** on an existing character, without special skills, stats, progression, or extra character slot; [Styles & Monetization](docs/CHARACTER_STYLES_MONETIZATION.md) | Director approved 2026-12-18; commerce/licensing later, 0 PLN first slice unaffected |
 | D-029 | Semi-realistic character art and IP | [Character Art Pipeline](docs/CHARACTER_ART_PIPELINE.md): anime-influenced and natural-looking originals, one rig, zero-cost placeholder, licensed crossovers only | Director visual direction approved; exact existing-anime characters not approved/rights not verified |
+| D-032 | Dual-target delivery | [ADR-0001](docs/decisions/ADR-0001-WEB-WINDOWS.md): shared Web + Windows client, common server/characters/quests, web first and desktop wrapper after working scene | **Director approved Windows + Web**; Windows installer not built, platform QA unrun |
+| D-033 | Dual-target technical package | [Platform Architecture](docs/PLATFORM_ARCHITECTURE.md), [Build & Release](docs/BUILD_AND_RELEASE.md), [Runtime Contracts](docs/SHARED_RUNTIME_CONTRACTS.md), [Cross-platform QA](docs/CROSS_PLATFORM_QA.md), [Wave 1](docs/IMPLEMENTATION_WAVE_1.md) | Detailed drafts committed; G0 and implementation pending |
 | D-024 | Art, architecture, tests | [Art](docs/ART_DIRECTION.md), [Asset Register](docs/ASSET_REGISTER.md), [TDD](docs/TDD.md), [Test Plan](docs/TEST_PLAN.md), [Backlog](docs/VERTICAL_SLICE_BACKLOG.md), [G0 review](docs/G0_REVIEW.md) | Drafts; G0 pending |
 | D-021 | Magic and abilities | Three approved sources; proposed schools, affinities, acquisition/mastery, cast lifecycle and bounded resistance; [Magic System](docs/MAGIC_SYSTEM.md) | Draft design; numerical balance and combat rules open |
 | D-020 | Character creation | Advisory assessment/free class choice, race abilities and evolution, extensive customization, starter personal skill, chosen starting enhancement, race/class base attributes + points, hidden rare class branches, optional class-specific training, contextual respawn; [Character Creation](docs/CHARACTER_CREATION.md) | Director direction; five slots provisional; detailed rules open |
@@ -73,6 +75,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Director selected **private** as preference on 2026-12-18; **did not authorize action**. GitHub remains public.
 - [ ] Obtain explicit separate authorization before changing visibility; keep confidential content out of public commits.
 - [ ] Define source/IP ownership, asset rights and contribution policy; do not apply an open-source license by default.
+- [x] Create [10 GitHub implementation issues](https://github.com/EIAS79/E-L-S-E-W-R-O-U-G-H-T/issues) with concrete outcomes/dependencies, including the G0 gate and Windows/Web work.
 - [ ] Establish issue labels (design, art, gameplay, network, UI, bug, test, docs), milestones and review rules.
 - [x] Set initial development cash budget to **0 PLN**; no paid assets, providers or subscriptions.
 - [ ] Record hardware CPU/GPU/RAM, weekly availability and first target performance device; later hosting limits still open.
@@ -110,6 +113,9 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [ ] Use placeholders only where necessary. Do not reuse Dragon Mania Legends models, illustrations, names or other protected assets without permission.
 
 ### P3 — Technical design and acceptance plan (documentation only)
+- [x] Director selected Web + Windows installable game as intended targets; record [ADR-0001](docs/decisions/ADR-0001-WEB-WINDOWS.md); no macOS/Linux or public installer commitment.
+- [x] Draft [Platform Architecture](docs/PLATFORM_ARCHITECTURE.md), [Build & Release](docs/BUILD_AND_RELEASE.md) and [Shared Runtime Contracts](docs/SHARED_RUNTIME_CONTRACTS.md) for one client, one backend, transport-safe identity and authoritative rewards.
+- [x] Define [25 proposed Windows/Web acceptance tests](docs/CROSS_PLATFORM_QA.md), [Wave 1 implementation sequence](docs/IMPLEMENTATION_WAVE_1.md) and GitHub [implementation issues](https://github.com/EIAS79/E-L-S-E-W-R-O-U-G-H-T/issues); all tests NOT RUN.
 - [x] Draft [TDD](docs/TDD.md) covering client/server boundaries, persistence and security; G0 review pending.
 - [ ] Verify supported versions, licenses, Node LTS, Babylon.js rendering/loader APIs, Colyseus client/server compatibility and hosting capabilities against official docs.
 - [ ] Specify room/zone lifecycle, authoritative actions, movement snapshots, interpolation, reconnect and session ownership.
@@ -126,7 +132,8 @@ Document alternatives, rationale, consequences and status in architecture decisi
 | Layer | Baseline | Notes |
 |---|---|---|
 | Language | TypeScript (strict) | Shared types; pin versions and lockfile |
-| Client shell | React + TSX + Vite | Accessible DOM-based menus, HUD and overlays |
+| Client shell | React + TSX + Vite | One shared Web game UI and Babylon client code for browser/Windows packaging |
+| Windows desktop shell | Tauri v2 + Windows WebView2 (candidate) | Package same web build into app; verify input/rendering and installer before dependency lock |
 | Game renderer | Babylon.js | WebGL2 baseline; WebGPU optional after compatibility tests |
 | UI state | Zustand | Presentation state only; avoid per-frame React updates |
 | Multiplayer | Colyseus | Server-authoritative zone rooms and state sync |
@@ -163,12 +170,19 @@ E-L-S-E-W-R-O-U-G-H-T/
     CIVILIZATION_SYSTEMS.md
     COMBAT_SYSTEM.md
     TDD.md
+    PLATFORM_ARCHITECTURE.md
+    BUILD_AND_RELEASE.md
+    CROSS_PLATFORM_QA.md
+    SHARED_RUNTIME_CONTRACTS.md
+    IMPLEMENTATION_WAVE_1.md
+    decisions/ADR-0001-WEB-WINDOWS.md
     ART_DIRECTION.md
     ASSET_REGISTER.md
     TEST_PLAN.md
     decisions/
   apps/
     web/               # React + Babylon.js (after G0)
+    desktop/           # Tauri v2 Windows shell (after G0 and stable web scene)
     server/            # Colyseus + services (after G0)
   packages/
     shared/            # Types and protocol schemas
@@ -197,6 +211,7 @@ This layout is proposed; README, PLAN, GDD and GAME_SYSTEMS are the current docu
 | Progression | Minimal XP, level and one loot reward; basic inventory |
 | Persistence | Save character, quest and inventory; reconnect safely |
 | UI | HUD, quest panel, inventory, party status, loading/disconnect feedback |
+| Platforms | Same gameplay/quests on Web and Windows; local Windows installer after stable browser scene; cross-platform play tested separately |
 
 **Explicit exclusions:** PvP, auction house, player-to-player trading, breeding, large-scale raids, guild wars, procedurally infinite world, multiple continents, voice chat, cash shop, mobile app, mandatory Discord integration, dozens of classes and custom cinematic production.
 
@@ -214,12 +229,14 @@ This layout is proposed; README, PLAN, GDD and GAME_SYSTEMS are the current docu
 
 The order is dependency-driven, not a calendar promise. A minimal identity/session approach is required before persistent public accounts, and multiplayer rooms should be tested locally with controlled identities before exposure to the public internet. If a milestone fails its gate, fix or reduce scope before adding features.
 
+**Dual-platform integration:** After M2's stable shared browser scene, build a local Tauri Windows wrapper and perform WebView2 camera/renderer/input smoke tests. After M4/M5 prove full quest/reward persistence, execute browser–Windows cross-play and character-switch tests. See [Wave 1](docs/IMPLEMENTATION_WAVE_1.md), [Cross-platform QA](docs/CROSS_PLATFORM_QA.md) and [Issue #8](https://github.com/EIAS79/E-L-S-E-W-R-O-U-G-H-T/issues/8). No public signed installer or updater under 0 PLN gate.
+
 ## 7. Quality and release criteria
 
 Initial targets are hypotheses to validate, not measured results:
 
 - Desktop: target 60 FPS (16.7 ms/frame) with a 30 FPS lower-quality mode on a named reference device; capture frame-time percentiles, not just averages.
-- Browser support: current desktop Chrome, Edge and Firefox; test Safari before claiming support; mobile browsers evaluated separately.
+- Browser support: current desktop Chrome, Edge and Firefox; test Safari before claiming support; mobile browsers evaluated separately. **Windows app additionally needs packaged WebView2 tests** and cross-platform parity evidence (not run).
 - Initial download: propose 20 MB compressed maximum for critical first-zone assets, with nonessential content streamed/lazy-loaded; measure cold-cache load and revise based on art needs.
 - Network: propose 10–20 Hz state snapshots where appropriate, test under 100–150 ms simulated RTT plus loss/jitter; tune responsiveness and bandwidth based on actual measurements.
 - Capacity: two real clients for slice; test 10 and 20 simulated or actual clients progressively before promising a room capacity. Track CPU, memory, bandwidth and database load.
@@ -260,11 +277,12 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 
 - README and PLAN verified on the default branch (complete).
 - Private repository preference and 0 PLN initial budget recorded; **do not change GitHub visibility** until explicit separate authorization. Hardware target still needed.
-- Consolidated owner review: [G0_REVIEW.md](docs/G0_REVIEW.md). Guilds, first quest, economy, dragons, clans, art, TDD and tests are drafted; obtain creative, asset, device/budget and scope approval before code.
+- Consolidated owner review: [G0_REVIEW.md](docs/G0_REVIEW.md) and tracking [Issue #1](https://github.com/EIAS79/E-L-S-E-W-R-O-U-G-H-T/issues/1). Guilds, first quest, economy, dragons, clans, art, TDD and tests are drafted; obtain remaining first-quest/aim controls, actual Windows PC hardware, asset feasibility and test scope acceptance before code.
+- Windows + Web target approved, six technical specifications/ADR and ten implementation issues committed; [Wave 1](docs/IMPLEMENTATION_WAVE_1.md) is the immediate next executable phase **after G0**.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
 
-**Current status:** expanded pre-production drafts committed; no game code, assets imported, deployments, tests or proven client/server compatibility. G0 pending.
+**Current status (2026-12-18):** Windows + Web product target documented and tracked in 10 GitHub issues; pre-code platform architecture, release plan, shared contracts and QA drafted. **No game code, web app, Windows binary, imported assets, deployments, tests or verified client/server compatibility**. G0 pending.
 
 ## Official technical references (verify versions at G0)
 
@@ -272,6 +290,7 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 - Colyseus: https://docs.colyseus.io/
 - React: https://react.dev/
 - Vite: https://vite.dev/
+- Tauri v2/Windows: https://v2.tauri.app/start/frontend/vite/ and https://v2.tauri.app/distribute/windows-installer/
 - PostgreSQL: https://www.postgresql.org/docs/
 - Fastify: https://fastify.dev/docs/latest/
 - Drizzle: https://orm.drizzle.team/docs/overview
