@@ -196,7 +196,7 @@ This layout is proposed; README, PLAN, GDD and GAME_SYSTEMS are the current docu
 
 ## 5. Vertical slice (first playable target)
 
-**Goal:** two players can enter one shared town, take a quest, travel to a forest, fight a monster together, receive a reward and reconnect with their progression saved. An animated dragon encounter demonstrates creature integration. This is not a public alpha.
+**Goal:** two players can enter one shared town, take a quest, travel to a forest, fight a monster together, receive a reward and reconnect with their progression saved. An animated dragon encounter OR companion demonstration is optional after the core quest and persistence loop passes; it is not required for the first playable. This is not a public alpha.
 
 | Feature | Scope ceiling |
 |---|---|
