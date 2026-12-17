@@ -1,10 +1,12 @@
 # Elsewrought — Consolidated G0 Director Review
 
-Version 0.2.0-draft | 2026-12-18 | **Partially decided — G0 NOT approved**
-[Character Art Pipeline](CHARACTER_ART_PIPELINE.md) · [Master Plan](../PLAN.md) · [First Adventure](FIRST_ADVENTURE.md) · [Combat](COMBAT_SYSTEM.md) · [Art Direction](ART_DIRECTION.md) · [TDD](TDD.md) · [Test Plan](TEST_PLAN.md) · [Backlog](VERTICAL_SLICE_BACKLOG.md)
+Version 0.3.0-draft | 2026-12-18 | **Partially decided — G0 NOT approved**
+[Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md) · [Character Art Pipeline](CHARACTER_ART_PIPELINE.md) · [Master Plan](../PLAN.md) · [First Adventure](FIRST_ADVENTURE.md) · [Combat](COMBAT_SYSTEM.md) · [Art Direction](ART_DIRECTION.md) · [TDD](TDD.md) · [Test Plan](TEST_PLAN.md) · [Backlog](VERTICAL_SLICE_BACKLOG.md)
 
 ## 1. Purpose
 This is **one review package**, not repeated questionnaires. The Director already provided rich long-term creative requirements; delegated systems have been expanded into documentation. The only necessary questions before writing game code concern **first-playable creative priorities, technical constraints and spend**. Director can approve a consolidated proposed default or request edits; silence, “continue” or a previous general design direction is **not** automatic G0 sign-off.
+
+**New Director clarification (2026-12-18):** the eventual creator has both **Semi-Realistic and Anime** character appearance styles; players can create originals in either, and may purchase real existing anime characters in the Anime section **only after official commercial licensing**. The future game may offer other optional purchases; none belong in the 0 PLN first prototype. Style-switch timing and whether licensed characters are visual presets or unique gameplay identities remain open. No copyright assets or payment tools authorized.
 
 ## 2. Proposed slice for sign-off
 - Director approved: **Knight first**, initial **elevated rotatable third-person** camera, eventual first/third-person switching, and **semi-realistic stylized 3D fantasy with anime-influenced and natural human-looking character appearances**. Cursor-ground aiming and camera-control keybindings remain proposals to test; not yet approved.
@@ -45,7 +47,7 @@ Documentation and technical research, asset-license screening and acceptance pla
 
 ## 6. Director decisions actually received on 2026-12-18
 
-Confirmed by Director: Knight first; elevated third-person first with later camera switching; semi-realistic stylized 3D with anime-influenced customization and natural-looking human avatars; 0 PLN initially; **private repository preferred but do not change visibility without explicit separate authorization**. Hardware specifications not provided. The Director mentioned possible real characters from existing anime; that is **not** a licensed-content authorization and is deferred pending clarification and rights. First quest route, exact targeting controls, actual visual sample/asset compatibility and TDD/test acceptance remain outstanding. G0 **not cleared**.
+Confirmed by Director: Knight first; elevated third-person first with later camera switching; semi-realistic stylized 3D with anime-influenced customization and natural-looking human avatars; 0 PLN initially; **private repository preferred but do not change visibility without explicit separate authorization**. Hardware specifications not provided. The Director now confirms conditional purchasable existing-anime characters and optional future purchases, but **no specific franchise license exists or is authorized**, and a player purchase is not a rights grant to the studio. Both visual style routes and original creation are confirmed; exact switch UX and licensed character gameplay scope remain proposed. First quest route, exact targeting controls, actual visual sample/asset compatibility and TDD/test acceptance remain outstanding. G0 **not cleared**.
 
 ## 7. Decision record and handoff
 Record approval date, explicit Director words, changes, affected docs, decision register ID, named asset pack and required tests in PLAN; review G0 checkbox only when all required items are resolved. Future design variations need not trigger another questionnaire unless they materially alter approved creative direction. Next action after G0: implement ENG-01/02/03 and test legal asset imports before claiming M2/M3 progress.
