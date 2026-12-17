@@ -53,6 +53,8 @@ IDs are proposed inventory, not tickets or test files. Precise formulas and qual
 
 New visual feasibility check (NOT RUN): compare an original humanlike face preset and anime-influenced preset on the same permitted humanoid rig or explicitly defer full facial customization beyond slice; visually confirm armor/animation fit, consistent camera and material style. Do not mistake a free low-poly placeholder for target visual approval. 0 PLN initial spending limit requires all test assets and tools to be free/authorized.
 
+**Future commerce/cosmetic acceptance (NOT RUN; excluded from first slice):** licensed anime appearance selection does not change underlying Knight ability effects, cooldowns, HP/MP/SP, stats, class, level, quest flags, guild rank or item ownership; purchase/grant idempotent and server-verified; unowned skin rejected; cross-region licenses/compatibility enforced; licensed skin reverts without progress loss after unequip or contract-compliant entitlement change. Use non-infringing original placeholder skins for early cosmetic separation tests if needed, never unlicensed existing-anime assets.
+
 ## 3. Test environments and datasets
 - Unit rules use fixed fixtures: Knight HP 100/SP 100, physical power 20/armor 20; enemy HP 60/armor 10/raw attack 18, as described in COMBAT_SYSTEM. No RNG in reference.
 - Integration DB uses isolated ephemeral/test PostgreSQL and migrations; never production account. Two fixtures own separate characters and quest states; one completed and one partially completed case, one unauthorized account and stale session.
