@@ -10,11 +10,11 @@ Priority P0 = gate-critical, P1 = first playable, P2 = optional polish/post-slic
 ## 1. G0 / pre-code activities
 | ID | P | Task | Acceptance |
 |---|---|---|---|
-| PRE-01 | P0 | Director consolidated visual/gameplay approval | Records chosen camera, first class, fantasy tone, first quest, art approach, scope and non-goals |
-| PRE-02 | P0 | Budget and hardware baseline | Max spend/month, development device CPU/GPU/RAM, target browsers and at least one test device recorded |
-| PRE-03 | P0 | Asset/rig license and import evaluation plan | Exact candidate packs, license text, target animation/weapon set identified; no premature purchase |
+| PRE-01 | P0 | Director consolidated visual/gameplay approval | **Knight and initial elevated third-person approved**; original semi-real/anime target selected; exact quest, aim controls and first visual sample still pending |
+| PRE-02 | P0 | Budget and hardware baseline | **0 PLN initial spend approved**; CPU/GPU/RAM, target browsers/device still missing; no paid services or assets |
+| PRE-03 | P0 | Asset/rig license and import evaluation plan | Semi-real/anime compatible rig or declared mechanical placeholder identified; legal rights and face/animation feasibility checked; no copied anime characters |
 | PRE-04 | P0 | Approve TDD and TEST_PLAN | Security/DB/server responsibilities and minimum acceptance agreed |
-| PRE-05 | P0 | Repo governance | Public/private reviewed, IP ownership, issue labels, branch/review protocol; no sensitive lore in public |
+| PRE-05 | P0 | Repo governance | **Private preference recorded**; repo stays public without explicit separate authorization; IP ownership and workflow policy still pending |
 
 ## 2. After G0 — implementation order
 | ID | P | Milestone | Work item | Exit acceptance |
@@ -35,7 +35,7 @@ Priority P0 = gate-critical, P1 = first playable, P2 = optional polish/post-slic
 | ENG-14 | P2 | M6 Expansion | Optional one-floor private dungeon or second class | Only if first quest solid and separately scoped/tested |
 | ENG-15 | P2 | M7 Alpha prep | Report/mute and player safety, operational monitoring | Required before opening public chat/PvP or broader testing |
 
-Any ticket blocked by missing art should use a temporary explicitly permitted placeholder and still record asset provenance; do not mark visual acceptance complete without compatible real rig. No backlog ticket implies immediate permission to code, spend money or expose the project publicly.
+Any ticket blocked by missing art should use a temporary explicitly permitted **mechanical placeholder** and record asset provenance. A low-poly placeholder does not satisfy the Director's final semi-realistic/anime visual direction. No anime character replica, face-photo import or paid assets in first slice; see [Character Art Pipeline](CHARACTER_ART_PIPELINE.md). Do not mark visual acceptance complete without an approved coherent rig/look. No backlog ticket implies immediate permission to code, spend money or expose the project publicly.
 
 ## 3. Dependencies and staged vertical path
 PRE-01..05 -> G0. ENG-01/02/03 set development foundation; ENG-04/05 depend on approved asset sample and ENG-01; ENG-06 depends on ENG-02/04; ENG-07/08 depend on ENG-06 plus combat baseline; ENG-09 depends on ENG-03/06; ENG-10 depends on ENG-05/07/09; ENG-11 depends on ENG-03/09; ENG-12 after critical path; ENG-13/14/15 deferred. Parallelizable after G0: artist/license verification, pure rule tests, UI shell and server DB schemas, provided integration contracts match.
