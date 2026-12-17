@@ -1,7 +1,7 @@
 # Elsewrought — Character Creation & Reincarnation
 
 Version 0.1.0-draft | 2026-12-13 | P1 — Character identity
-[GDD](GDD.md) · [World lore](WORLD_LORE.md) · [Character progression](CHARACTER_PROGRESSION.md) · [Class ascension](CLASS_ASCENSION.md) · [Master plan](../PLAN.md)
+[Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md) · [GDD](GDD.md) · [World lore](WORLD_LORE.md) · [Character progression](CHARACTER_PROGRESSION.md) · [Class ascension](CLASS_ASCENSION.md) · [Master plan](../PLAN.md)
 
 ## 1. Director decisions and authority
 
@@ -63,6 +63,8 @@ Illustrative roster, traits and paths; names and mechanics not final:
 Racial branches may use level, racial quest, permanent attributes and lineage-specific achievements; exact thresholds, rank/skill requirements, hidden racial paths, respec and switching policy TBD. Racial progression is not class ascension and does not require choosing a specific class. Racial abilities have costs/cooldowns as appropriate; no permanent mandatory meta race. Proposed equal starting attribute budget with different distributions, no mandatory racial stat superiority. Validate all race/class combinations, especially stacking mobility, damage and regeneration. Distinguish lore powers from balanced player powers; no automatic flight, immunity, deity-like status or ownership of a dragon by ancestry. Race changes preserve story/account identity; evolved body changes require compatible equipment, animation, collision and accessibility. Prototype one rig and limited race options; full roster and racial branches later.
 
 ## 5. Appearance customization
+
+**Director update 2026-12-18:** choose a **Semi-Realistic / Anime appearance route**. Both routes can make original customized avatars. A future **Licensed Characters** section in the Anime route may offer real characters from existing anime through purchases only where Elsewrought has obtained a commercial IP license. This is separate from original customization and not a promise of any particular franchise. The exact style switch UX (creation-only, later appearance editor or live toggle) and whether a licensed avatar consumes a slot or is an appearance preset are open design choices. In all cases character level, class, XP, attributes, hitboxes and quests remain gameplay identity independent of rendering style by default. No copying recognizable existing anime designs via user-made unlicensed models or photos. See [Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md).
 
 Visual goal: enable natural human faces **and** anime-influenced face/eye/hair presets without splitting into incompatible animation systems. A semi-realistic shared rig and limited modular/morph targets are the long-term approach; **no guarantee** of arbitrary mixing of existing models. Users can construct broadly realistic faces, not a feature promising exact reproduction of an identifiable person. Official anime characters or recognizable likenesses require rights verification; fan-made models and freely accessible images do not constitute permission. No real-person photo/voice import or exact character copying in initial playable. Appearance morph range cannot change collision or class balance. See [Character Art Pipeline](CHARACTER_ART_PIPELINE.md) for milestones and legal gates.
 
