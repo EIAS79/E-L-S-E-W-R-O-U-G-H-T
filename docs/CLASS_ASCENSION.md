@@ -51,6 +51,8 @@ Candidate higher ascensions for Knight: Paladin -> Celestial Sentinel; Death Kni
 
 ## 5. Scope and gates
 
+Draconic bond/evolution prerequisites and rarity caveats are expanded in [Creatures & Dragons](CREATURES_DRAGONS.md); advancement service location and gear compatibility in [Economy & Equipment](ECONOMY_EQUIPMENT.md).
+
 [Combat system](COMBAT_SYSTEM.md) proposes the initial Knight kit and candidate class identities; it does not implement or finalize ascension.
 
 Long-term design requirement: all foundational classes have evolutionary branches. First playable slice remains one initial class (up to three under PLAN scope ceiling), one basic attack and one distinctive skill. Do not implement all eight trees or higher ascensions initially. After combat and persistence prove stable, prototype one lineage with two branches and one evolution quest before scaling; test eligibility, skill replacement, equipment compatibility, reconnect, failed/duplicate requests, respec if approved and balance. No code before G0.
