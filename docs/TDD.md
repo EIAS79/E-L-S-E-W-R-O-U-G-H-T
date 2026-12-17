@@ -15,7 +15,7 @@ No subscription/service purchase, DNS setup or hosting vendor selected. Director
 - packages/client-core: optional shared game presentation and platform adapter to avoid Web/Windows code duplication; extract only where necessary.
 - apps/server: persistent Node host, Colyseus rooms, game simulation, validated commands, authoritative quest/combat state.
 - packages/protocol: versioned allowed client commands, schema and snapshot types.
-- packages/rules: pure deterministic combat/resource/rank/quest calculations shared for tests; server uses rules, client may use read-only previews.
+- packages/game-rules: pure deterministic combat/resource/rank/quest calculations shared for tests; server uses rules, client may use read-only previews.
 - packages/content: versioned declarative item, NPC, class, skills, quests, zone and creature definitions, public vs server-only variants.
 - packages/db: SQL schema, migrations, typed repository/transactions.
 - assets: only rights-cleared converted assets with provenance; raw source and private asset evidence stored appropriately. A free low-poly rig can be a mechanical placeholder but not proof of final semi-real anime-character art; no copyrighted anime/real-person likenesses without authorization.
@@ -77,3 +77,13 @@ Design acceptance: precisely identify authoritative fields/commands, data flow, 
 - Vite [current guide and supported Node versions](https://vite.dev/guide/).
 - Node.js [supported release lines](https://nodejs.org/en/about/previous-releases).
 Exact npm package compatibility, API names, browser quirks, deployment constraints and security releases must be verified again when implementing and versions pinned; documentation review is not an integration test.
+
+
+## G0 dependency preflight — 2026-12-18
+Documentary compatibility screening only; not a lockfile, install or runtime test.
+- Prefer Node 24 LTS as conservative initial W1 candidate; Node 26 LTS is an alternative if package engines and clean smoke tests support it. [Node releases](https://nodejs.org/en/about/previous-releases), [Vite 8](https://vite.dev/blog/announcing-vite8.html) (requires Node 20.19+/22.12+; select supported LTS, not EOL minimum). Use pnpm workspaces; freeze exact versions at implementation.
+- Evaluate Colyseus 0.18.x and matching @colyseus/sdk 0.18.x plus @colyseus/schema 5.x as documented in [migration guide](https://docs.colyseus.io/migrating/0.18). Prefer fixed timestep or current setTimestep API; do not combine 0.17 examples and 0.18 packages. Keep initial prediction/interpolation simple and independently test authority/reconnection. SessionId is transport identity, not durable character identity.
+- Use matching @babylonjs/core and @babylonjs/loaders versions, WebGL2 baseline, glTF 2.0 loader; [Babylon WebGL2](https://doc.babylonjs.com/setup/support/webGL2/), [loader](https://doc.babylonjs.com/features/featuresDeepDive/importers/glTF/). No WebGPU dependency.
+- PostgreSQL 18 supported as a candidate ([version policy](https://www.postgresql.org/support/versioning/)); local installation, no cloud expense. Keep migrations and DB code in packages/db. The M1 workspace issue should include DB migration smoke or explicitly track it separately before quest work.
+- Tauri 2 prerequisites: Rust, Windows MSVC/C++ Build Tools, Edge WebView2 ([official guide](https://v2.tauri.app/start/prerequisites/)); defer installation/package test until web scene stable. Do not assume Linux CI proves Windows rendering.
+- Canonical proposed folder name packages/game-rules (aligns PLAN, Wave 1, issue #3). Verify package engines, peer dependencies, licenses and current security updates at W1; record actual lockfile and clean install/build/typecheck/test outputs. All integrations NOT RUN. No extra services or dependency install before G0.
