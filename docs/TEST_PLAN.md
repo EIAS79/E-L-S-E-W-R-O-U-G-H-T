@@ -1,12 +1,14 @@
 # Elsewrought — Test Strategy & Acceptance Matrix
 
-Version 0.1.0-draft | 2026-12-17 | P3 — Planned checks, **NONE EXECUTED**
-[First Adventure](FIRST_ADVENTURE.md) · [Combat](COMBAT_SYSTEM.md) · [Guilds/Quests](GUILDS_QUESTS.md) · [TDD](TDD.md) · [Asset Register](ASSET_REGISTER.md) · [Backlog](VERTICAL_SLICE_BACKLOG.md) · [Master plan](../PLAN.md)
+Version 0.2.0-draft | 2026-12-18 | P3 — Planned checks, **NONE EXECUTED**
+[Cross-platform QA](CROSS_PLATFORM_QA.md) · [First Adventure](FIRST_ADVENTURE.md) · [Combat](COMBAT_SYSTEM.md) · [Guilds/Quests](GUILDS_QUESTS.md) · [TDD](TDD.md) · [Asset Register](ASSET_REGISTER.md) · [Backlog](VERTICAL_SLICE_BACKLOG.md) · [Master plan](../PLAN.md)
 
 ## 1. Quality contract and evidence
 Test objective: verify that a person can enter the town, understand combat, play with a second real client, finish a guild contract, receive verified reward and reconnect without loss, duplication or an unauthorized state change. Every test below is planned, not a result; the project currently has no implementation, tests, builds, playable scenes, runtime measurements or staging service. No performance number may be reported as achieved without specifying device, browser, scenario, instrument and observation.
 
 Testing layers: pure rule unit -> protocol and validation -> DB transaction integration -> isolated Colyseus room simulation -> browser end-to-end -> **two real clients** -> performance/network conditions -> safe staging validation. Fake/mock room tests do not replace real two-client evidence. Defects labeled critical when they lose progress, create duplicate rewards, authorize other character's data, bypass private instance boundaries or allow client to grant power.
+
+**New Director platform requirement:** same account, classes, quest progression and inventory in Web Browser and installable Windows PC app; browser–Windows two-client gameplay and local Tauri WebView2/installer must be tested separately. The [WP-01–25 matrix](CROSS_PLATFORM_QA.md) expands these checks. All WP and existing tests are NOT RUN, no installer exists.
 
 ## 2. Functional test matrix
 | ID | Level | Scenario | Expected pass |
@@ -76,6 +78,7 @@ Track GLB import failures, animation clip consistency, feet sliding, weapon sock
 ## 7. Definition of done and release gates
 For a feature: testable acceptance criteria, reviewer/design rationale, approved assets/license provenance, deterministic rules where applicable, typecheck/lint/tests run and reported, error states, manual screenshots/video for visual changes, no secrets and regression tests on affected systems. One file added or a green unit test alone does **not** mean feature complete.
 G0 is **pre-code permission**: Director accepts core loop, combat/controls/camera, minimal assets/legal fit, budget, TDD, test plan and vertical-slice scope. It does not imply tests passed.
+Web+Windows later milestone exit also requires WP-02/03/04/06/09/10/11/13 and security parity; do not announce two-platform game merely because one codebase compiles. Desktop public distribution and signed updater are separate future gates.
 Vertical slice exit: E-01/02/03, critical security tests, two real clients and persistent rewards all pass; actual perf/accessibility/license evidence recorded; no critical bugs. Staged deployment and restore check before exposing any external testers. Additional M6 dragon work only after that baseline and asset proof.
 
 ## 8. Reporting template
