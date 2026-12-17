@@ -2,7 +2,7 @@
 
 *Another world. Another you.*
 
-**Elsewrought** is a planned browser-first, persistent multiplayer fantasy adventure RPG inspired by anime and Isekai worlds. The Director-selected visual target is **semi-realistic stylized 3D fantasy** with two character appearance routes: **Semi-Realistic** and **Anime**. Both support original custom creations; officially licensed existing-anime characters may be sold in the future only after acquiring the necessary rights. The **Knight** is the first prototype class; an **elevated third-person camera** comes first, with first/third-person switching later. Players will choose their origin, race and class, explore a central world connected to numerous dimensions, fight in real time, undertake proof-based guild quests, form squads of up to six, discover rare dragons and experience private solo or squad story adventures. Legal competition and a future law/player-killer system are planned beyond the first slice.
+**Elsewrought** is a planned browser-first, persistent multiplayer fantasy adventure RPG inspired by anime and Isekai worlds. The Director-selected visual target is **semi-realistic stylized 3D fantasy** with two character appearance routes: **Semi-Realistic** and **Anime**. Both support original custom creations; officially licensed existing-anime characters may be sold in the future only after acquiring the necessary rights; **each would be a playable appearance on an existing Elsewrought character using its normal class, skills and progression**, not a separate power/class. The **Knight** is the first prototype class; an **elevated third-person camera** comes first, with first/third-person switching later. Players will choose their origin, race and class, explore a central world connected to numerous dimensions, fight in real time, undertake proof-based guild quests, form squads of up to six, discover rare dragons and experience private solo or squad story adventures. Legal competition and a future law/player-killer system are planned beyond the first slice.
 
 ## Status
 
@@ -37,7 +37,7 @@ TypeScript, React, Vite, Babylon.js, Colyseus, Node.js, PostgreSQL. All versions
 
 ## Confirmed first-build constraints
 
-Future optional in-game purchases are part of the Director's vision; **no store, real-money payment or paid anime license is included in the initial prototype**. See [Character Styles & Monetization](docs/CHARACTER_STYLES_MONETIZATION.md).
+Future optional in-game purchases are part of the Director's vision; licensed anime characters, if rights-cleared, are **cosmetic appearances only**, with no unique paid skills or class; **no store, real-money payment or paid anime license is included in the initial prototype**. See [Character Styles & Monetization](docs/CHARACTER_STYLES_MONETIZATION.md).
 
 Knight first; elevated third-person first with perspective switching later; semi-realistic stylized characters supporting original anime-inspired and natural-looking appearances; **0 PLN initial spend**. Development PC specifications are still unknown. Director prefers a **private** GitHub repository, but **no visibility change has been authorized**, and the repository remains **public**. Exact existing anime characters or identifiable real people are not approved for inclusion without appropriate rights.
 
