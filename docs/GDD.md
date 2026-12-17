@@ -16,7 +16,7 @@ World baseline: shared interconnected zones, private solo or invited-squad story
 
 ## 2. Director requirements vs design proposals
 
-The Director mentioned potential appearances resembling existing anime characters or real people. Original anime-inspired avatars are within the visual target; exact recognizable protected anime characters are **not cleared for use** without suitable rights. Identifiable real-person likenesses require separate rights and privacy assessment; no photo-based avatar import for the first playable. Public GitHub remains unchanged despite the Director's preference for privacy.
+The Director mentioned potential appearances resembling existing anime characters or real people. Original anime-inspired avatars are within the visual target; exact recognizable protected anime characters are **not cleared for use** without suitable rights. **Director confirmed (2026-12-18) that any officially licensed purchased anime character functions as a playable appearance using the owning Elsewrought character's normal class, skills, stats and progression—not a standalone class or gameplay identity.** This remains a future optional commercial feature outside the 0 PLN first slice. Identifiable real-person likenesses require separate rights and privacy assessment; no photo-based avatar import for the first playable. Public GitHub remains unchanged despite the Director's preference for privacy.
 
 The following decisions supersede conflicting options in GDD v0.1.0. They are long-term product requirements, not implementation commitments for the vertical slice.
 
