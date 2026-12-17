@@ -1,6 +1,6 @@
 # Elsewrought — Master Development Plan
 
-**Version:** 0.4.0-draft | **Date:** 2026-12-17 | **Status:** Pre-production (no game code)
+**Version:** 0.5.0-draft | **Date:** 2026-12-18 | **Status:** Pre-production (no game code)
 
 **Working tagline:** Another world. Another you.
 
@@ -12,7 +12,7 @@ Elsewrought is a browser-first, persistent multiplayer fantasy adventure RPG ins
 
 - **Game Director (project owner):** creative direction, lore, mechanic approvals, priorities, asset budget, playtesting and release decisions.
 - **AI development assistant:** research, specifications, architecture, implementation, tests, debugging and documentation when invoked with appropriate tools and repository access. No autonomous development between sessions is assumed.
-- **Constraints:** no dedicated artist currently; budget, hardware and availability unconfirmed; browser is the primary target; all original or third-party assets must have documented rights.
+- **Constraints:** no dedicated artist currently; **Director selected an initial 0 PLN spending budget**; development hardware and available hours remain unknown. Browser is the primary target; assets must be original or legally permitted, and recognizable anime characters / identifiable human likenesses need separate rights and privacy review.
 - **Not a launch promise:** a massively multiplayer world, simultaneous thousands of users, final art and a commercial release are not guaranteed. Prove a small multiplayer game first.
 
 ### Design pillars (proposed)
@@ -35,24 +35,25 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 |---|---|---|---|
 | D-001 | Title | Elsewrought; repo `EIAS79/E-L-S-E-W-R-O-U-G-H-T` | Selected; trademark/store/domain review pending |
 | D-002 | Platform | Browser-first | Agreed direction |
-| D-003 | Art | Serious stylized fantasy; optimized 3D; elevated/isometric camera | Proposed baseline; visual approval pending |
+| D-003 | Art | **Director selected semi-realistic stylized 3D**, anime-influenced and natural humanlooking characters with shared compatible rig; [Character Art Pipeline](docs/CHARACTER_ART_PIPELINE.md) | Style intent confirmed 2026-12-18; actual preview/rig/asset quality still pending |
 | D-004 | Technology | TypeScript, React, Babylon.js, Colyseus, PostgreSQL | Proposed baseline; validate versions and compatibility |
 | D-005 | World topology | Central world connected to numerous dimensions, shared zones, private solo/invited-squad story instances | Director approved; geography/details open |
-| D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns; [Combat system](docs/COMBAT_SYSTEM.md) | Director direction; draft Knight kit and timing rules, approval/tests pending |
-| D-007 | Controls | First/third-person switching and rotation long-term; elevated third-person slice proposed | Director camera direction; input and slice view open |
+| D-006 | Combat | Real-time action, aim, attack, dodge, defense, casting and cooldowns; **Knight confirmed as first class**; [Combat system](docs/COMBAT_SYSTEM.md) | First class approved 2026-12-18; exact abilities/timing/input tests open |
+| D-007 | Controls | **Elevated rotatable third-person first; first/third-person switching later** | Initial perspective approved 2026-12-18; aiming and camera keybind tests open |
 | D-008 | Classes | Eight foundational classes with branching class evolution and advanced skills; [Class Ascension](docs/CLASS_ASCENSION.md) | Director direction; slice subset, branches and balance open |
 | D-018 | Character progression | Earn and distribute attribute points; evolution linked to level, guild rank, skills, attributes and resource capacity; [Character Progression](docs/CHARACTER_PROGRESSION.md) | Director direction; stat roster, formulas and thresholds open |
 | D-009 | Dragons | Rare mythic quests, tameable young companions, support and combat; one encounter OR companion in slice | Director direction; first creature open |
 | D-010 | Devices | Desktop first for slice; mobile support after profiling | Proposed |
 | D-011 | Business model | No monetization in slice; commercial model later | Proposed |
-| D-012 | Repository | EIAS79; main branch; documentation first | Created; currently public, private recommended |
-| D-013 | Budget | Asset, hosting and tool spending ceilings | Open; no paid purchase without owner approval |
+| D-012 | Repository | EIAS79; main branch; documentation first; **private preferred by Director** | As of 2026-12-18 repository remains PUBLIC; owner expressly withheld authorization for visibility change |
+| D-013 | Budget | **0 PLN initial development spend** | Director approved 2026-12-18; free legal assets/local test only; future hosting spending separate approval |
 | D-014 | Audience | Age rating, regions, languages and accessibility | Open |
 | D-015 | Squad | Six members maximum; coordination roles | Director direction; permissions and roles open |
 | D-016 | Guild and quests | H–SSS with subgrades, proof, rewards, penalties; story, daily and limited quests | Director direction; detailed rules open |
 | D-017 | PvP/law | Legal solo/squad tournaments; illegal player killing and friendly fire | Director direction; zone and law rules open; deferred beyond slice |
 | D-022 | Civilization and creative boundary | NPC-populated settlements, shops/forge/healing/advancement, multi-floor dungeons, clans distinct from guild/squad; no gods/divine characters or religiously identified buildings/symbols; fantasy magic remains | Director direction; [Civilization Systems](docs/CIVILIZATION_SYSTEMS.md), detailed rules open |
 | D-023 | Quest/economy/creature/social systems | [Guild/Quests](docs/GUILDS_QUESTS.md), [First Adventure](docs/FIRST_ADVENTURE.md), [Economy](docs/ECONOMY_EQUIPMENT.md), [Dragons](docs/CREATURES_DRAGONS.md), [Multiplayer](docs/SOCIAL_MULTIPLAYER.md) | Drafted, not approved/implemented |
+| D-029 | Semi-realistic character art and IP | [Character Art Pipeline](docs/CHARACTER_ART_PIPELINE.md): anime-influenced and natural-looking originals, one rig, zero-cost placeholder, licensed crossovers only | Director visual direction approved; exact existing-anime characters not approved/rights not verified |
 | D-024 | Art, architecture, tests | [Art](docs/ART_DIRECTION.md), [Asset Register](docs/ASSET_REGISTER.md), [TDD](docs/TDD.md), [Test Plan](docs/TEST_PLAN.md), [Backlog](docs/VERTICAL_SLICE_BACKLOG.md), [G0 review](docs/G0_REVIEW.md) | Drafts; G0 pending |
 | D-021 | Magic and abilities | Three approved sources; proposed schools, affinities, acquisition/mastery, cast lifecycle and bounded resistance; [Magic System](docs/MAGIC_SYSTEM.md) | Draft design; numerical balance and combat rules open |
 | D-020 | Character creation | Advisory assessment/free class choice, race abilities and evolution, extensive customization, starter personal skill, chosen starting enhancement, race/class base attributes + points, hidden rare class branches, optional class-specific training, contextual respawn; [Character Creation](docs/CHARACTER_CREATION.md) | Director direction; five slots provisional; detailed rules open |
@@ -67,10 +68,12 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Select title and GitHub owner/account; create repository.
 - [x] Commit project README.
 - [x] Verify master plan is available on main.
-- [ ] Owner reviews public visibility; private recommended. Keep confidential content out of public commits.
+- [x] Director selected **private** as preference on 2026-12-18; **did not authorize action**. GitHub remains public.
+- [ ] Obtain explicit separate authorization before changing visibility; keep confidential content out of public commits.
 - [ ] Define source/IP ownership, asset rights and contribution policy; do not apply an open-source license by default.
 - [ ] Establish issue labels (design, art, gameplay, network, UI, bug, test, docs), milestones and review rules.
-- [ ] Agree available hours, budget ceiling, devices and project expectations.
+- [x] Set initial development cash budget to **0 PLN**; no paid assets, providers or subscriptions.
+- [ ] Record hardware CPU/GPU/RAM, weekly availability and first target performance device; later hosting limits still open.
 - [ ] Record decisions in docs; keep secrets and personal data out of repository.
 
 ### P1 — Product identity and GDD
@@ -80,6 +83,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Record eight approved worldbuilding foundations in [WORLD_LORE.md](docs/WORLD_LORE.md).
 - [x] Record character creation decisions and tutorial design in [CHARACTER_CREATION.md](docs/CHARACTER_CREATION.md); slot count provisional, detailed rules pending.
 - [x] Draft [CIVILIZATION_SYSTEMS.md](docs/CIVILIZATION_SYSTEMS.md); record populated settlements, dungeons, clans and clarified creative boundary.
+- [x] Record 2026-12-18 Knight, camera, semi-real visual direction, zero-spend limit and private preference in [G0 review](docs/G0_REVIEW.md) and [Character Art Pipeline](docs/CHARACTER_ART_PIPELINE.md); other G0 conditions pending.
 - [x] Draft [MAGIC_SYSTEM.md](docs/MAGIC_SYSTEM.md) with power sources, spell schools, ability lifecycle, mastery and scope gates; numerical combat rules pending.
 - [ ] Approve specific entry backstories, guide, first town, forest, guild role and initial quest from the lore draft.
 - [x] Draft class, rank and equipment principles in COMBAT, GUILDS_QUESTS and ECONOMY_EQUIPMENT; approval pending.
@@ -92,7 +96,8 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [ ] Record non-goals and measurable success criteria; obtain Director approval.
 
 ### P2 — Visual design and asset feasibility
-- [ ] Approve a moodboard and visual style sheet: proportions, palette, materials, lighting, environment modularity, camera and UI.
+- [x] Director selected a **semi-realistic stylized 3D, anime-influenced / natural humanlike** target; old low-poly-only final direction superseded.
+- [ ] Approve a concrete moodboard/visual sample, rig candidate, palette, shader/material style and UI; selected direction is not an art asset approval.
 - [x] Draft text [UI wireframes](docs/UI_WIREFRAMES.md); render and approve visuals later.
 - [ ] Identify compatible rigged adventurer and dragon assets and modular environment packs. Verify each license, redistribution constraints, attribution and permitted modifications.
 - [x] List researched packs/licensing claims in [Asset Register](docs/ASSET_REGISTER.md); file-by-file audit/import still open.
@@ -148,6 +153,7 @@ E-L-S-E-W-R-O-U-G-H-T/
     CHARACTER_PROGRESSION.md
     WORLD_LORE.md
     CHARACTER_CREATION.md
+    CHARACTER_ART_PIPELINE.md
     MAGIC_SYSTEM.md
     CIVILIZATION_SYSTEMS.md
     COMBAT_SYSTEM.md
@@ -248,7 +254,7 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 ## 10. Immediate next action
 
 - README and PLAN verified on the default branch (complete).
-- Review repository visibility; confirm budget and target devices.
+- Private repository preference and 0 PLN initial budget recorded; **do not change GitHub visibility** until explicit separate authorization. Hardware target still needed.
 - Consolidated owner review: [G0_REVIEW.md](docs/G0_REVIEW.md). Guilds, first quest, economy, dragons, clans, art, TDD and tests are drafted; obtain creative, asset, device/budget and scope approval before code.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
 - Complete G0 checklist before creating application code.
