@@ -196,8 +196,8 @@ This layout is proposed; README, PLAN, GDD and GAME_SYSTEMS are the current docu
 | M1 — Foundation | Scaffold monorepo, pinned dependencies, dev setup, CI, minimal scene and server health check | Clean checkout builds and tests; reproducible run instructions; no secrets |
 | M2 — Visual prototype | Town scene, camera, one animated character, movement and collisions, asset pipeline | Director approves visual sample; movement and camera pass; performance recorded |
 | M3 — Shared world | Join/leave, authoritative movement, remote interpolation, zone transitions and reconnect | Two independent browser sessions see consistent movement; invalid actions rejected; reconnect tested |
-| M4 — Adventure | Class, combat rules, monster AI, quest, XP, reward, inventory and party | Two players complete full quest; duplicates and invalid rewards rejected; deterministic rule tests |
-| M5 — Persistence | Identity/session, database migrations, durable character data, save/reload and backups | Reconnect and server restart preserve progression; backup restore demonstrated; session isolation checked |
+| M4 — Combat | Initial Knight kit, authoritative attacks/defense, monster AI and action feedback | Two players see consistent combat outcomes; invalid attacks denied; deterministic rule tests |
+| M5 — First adventure & persistence | Guild NPC/quest, proof/rewards, XP/inventory, character DB, migrations, reconnect and backup | Two players complete full adventure, earn distinct nonduplicate rewards, reconnect and restore progression |
 | M6 — Dragon and polish | One approved dragon, animation, effects, accessibility, feedback, basic audio | Playable end-to-end demo; art approval; no critical defects; browser/device profiling |
 | M7 — Closed alpha readiness | Hosting, monitoring, rate limits, privacy, moderation policy if chat enabled, load tests, player feedback | Owner approves controlled playtest; recovery/rollback tested; capacity and cost recorded |
 
