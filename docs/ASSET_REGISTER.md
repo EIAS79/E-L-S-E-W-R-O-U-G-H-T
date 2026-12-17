@@ -47,3 +47,18 @@ Avoid AI-generated third-party character likenesses, illegal copies and protecte
 
 ## 5. Immediate asset test to perform after G0
 Download A-002 and A-003 or A-004; create one neutral character with one sword/shield and verify idle/walk/attack/guard in a minimal Babylon scene; separately test A-001 town module and A-006 one animated enemy. Log FPS, mesh/texture stats, animation joints, foot sliding, collision and ownership. If combinations fail, switch to a single compatible ecosystem rather than endlessly retargeting disparate assets. Do not purchase or merge assets before visual approval.
+
+
+## 6. G0 follow-up screening — 2026-12-18
+Publisher-page evidence reviewed; **no binaries downloaded, per-file audit or engine test performed**. Zero-cost tiers only. Candidates remain provisional, not approved final art.
+
+| Candidate | Verified publisher evidence | Practical disposition |
+|---|---|---|
+| A-004 Animated Knight | [Publisher](https://quaternius.com/packs/knightcharacter.html): CC0, FBX/OBJ/Blend, animated Knight and accessories | Fallback; requires conversion/export of animated rig to glTF; exact guard/dodge and shield attachment unknown. OBJ does not preserve skeletal animation. |
+| A-010 KayKit Adventurers 1.0 | [Creator repository](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0): CC0 1.0 with LICENSE.txt, rigged animated characters, sword/shield accessories, glTF and 75 animations | Preferred first mechanical Knight candidate for fewer conversion/retarget steps. Pin the exact source revision; check individual mesh/animation files, actual Knight silhouette, guard/dodge clips and sockets. Low-poly only. Do not mix v1 assets with v2 animation assumptions. |
+| A-001 Village | [Publisher](https://quaternius.com/packs/medievalvillagemegakit.html): CC0, glTF; only a portion is free | Select only free wall/roof/door modules; do not assume all 300+ pieces or source collisions are included. |
+| A-006 Monsters | [Publisher](https://quaternius.com/packs/ultimatemonsters.html): CC0; format listing includes glTF, descriptive text lists FBX/OBJ/Blend | One non-divine creature as Mossfang stand-in; verify actual archive format and attack clip before choosing; do not assume glTF availability. |
+| A-008 Animation Library 2 | [Publisher](https://quaternius.com/packs/universalanimationlibrary2.html): CC0, separate root-motion/in-place exports; only a subset free | Fallback only; exact free combat clips and retargeting must be verified. |
+| A-013 Forest | [Quaternius Ultimate Nature](https://quaternius.com/packs/ultimatenature.html): CC0, FBX/OBJ/Blend; [KayKit Forest Nature](https://kaylousberg.com/game-assets/forest-nature-pack): free CC0 subset, glTF | Prefer KayKit free subset with A-010; use a few trees, rocks, shrubs; inspect actual download and visual fit. |
+
+Recommendation: first mechanical test uses A-010, A-013 free KayKit subset, simple original graybox town/colliders and one rights-screened A-006 creature (or original geometric stand-in if clip/format unavailable). A-001 may replace graybox after fit check. No final art downgrade, no purchase, no crossover assets. The Director must accept temporary placeholder quality. Per-file license, checksum, rig/clip list, iconography, equipment attachment and Babylon import remain open. No runtime tests before G0 authorization.
