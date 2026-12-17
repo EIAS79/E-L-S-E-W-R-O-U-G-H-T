@@ -91,10 +91,14 @@ The Director requires branching evolution of each foundational class, not standa
 
 Keep PLAN scope ceiling: one town/forest, one initial enemy, one quest, two players, one animated dragon as encounter OR companion, minimal progression, no public PvP, no full camera suite. Additional classes and private story instancing added only within approved milestone boundaries. No game code until G0 approval.
 
-## 7. Next deliverables and open questions
+## 7. Extended specification package
+
+Detailed long-term designs are now drafted in [Guilds & Quests](GUILDS_QUESTS.md), [First Adventure](FIRST_ADVENTURE.md), [Economy & Equipment](ECONOMY_EQUIPMENT.md), [Creatures & Dragons](CREATURES_DRAGONS.md) and [Social & Multiplayer](SOCIAL_MULTIPLAYER.md). The pre-code package contains [Art Direction](ART_DIRECTION.md), [Asset Register](ASSET_REGISTER.md), [UI Wireframes](UI_WIREFRAMES.md), [TDD](TDD.md), [Test Plan](TEST_PLAN.md), [Backlog](VERTICAL_SLICE_BACKLOG.md) and [G0 Review](G0_REVIEW.md). These are not game implementation or owner approval.
+
+## 8. Next deliverables and open questions
 
 - Eight universe foundations approved; review proposed lore, guide concept, tone, differentiator and core loop.
-- Review [WORLD_LORE.md](WORLD_LORE.md) starting-region and first-quest proposals; review [character creation](CHARACTER_CREATION.md) draft; [Magic system](MAGIC_SYSTEM.md) drafted; [Combat system](COMBAT_SYSTEM.md) drafted; next specify first quest, proof and rank promotion rules.
+- First quest, proof, ranks and economy are now drafted. Review [G0](G0_REVIEW.md) together rather than approving every future system; then test first licensed asset imports and begin programming only after permission.
 - Specify combat input/aim/camera, story instance lifecycle, proof/reward and penalty rules.
 - Establish visual direction, asset compatibility and UI wireframes.
 - Technical design and test plan, budget, target hardware, audience and release boundary.
