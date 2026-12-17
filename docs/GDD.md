@@ -11,10 +11,12 @@ Elsewrought is a browser-first persistent multiplayer Isekai fantasy action RPG 
 
 Tagline: Another world. Another you.
 
-Visual baseline: serious stylized 3D fantasy. Elevated third-person/isometric view for initial development; long-term switchable first-person and third-person perspectives with rotation.
+Director-confirmed visual target (2026-12-18): **semi-realistic stylized 3D fantasy** accommodating original anime-influenced and natural humanlike character appearances, with a compatible character creator/rig. **Knight** is the first implemented class. Camera starts **elevated rotatable third-person**; long-term first/third-perspective switching remains. Exact character/look samples and character pack fit are unverified. Initial development spending budget **0 PLN**. See [Character Art Pipeline](CHARACTER_ART_PIPELINE.md) and [G0 Review](G0_REVIEW.md).
 World baseline: shared interconnected zones, private solo or invited-squad story instances, dimensional gates. No promise of seamless MMO-scale concurrency.
 
 ## 2. Director requirements vs design proposals
+
+The Director mentioned potential appearances resembling existing anime characters or real people. Original anime-inspired avatars are within the visual target; exact recognizable protected anime characters are **not cleared for use** without suitable rights. Identifiable real-person likenesses require separate rights and privacy assessment; no photo-based avatar import for the first playable. Public GitHub remains unchanged despite the Director's preference for privacy.
 
 The following decisions supersede conflicting options in GDD v0.1.0. They are long-term product requirements, not implementation commitments for the vertical slice.
 
