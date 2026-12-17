@@ -1,7 +1,7 @@
 # ELSEWROUGHT — Semi-Realistic Character Art & Customization Pipeline
 
 Version 0.1.0-draft | 2026-12-18 | Character art architecture
-[Art direction](ART_DIRECTION.md) · [Character creation](CHARACTER_CREATION.md) · [Asset register](ASSET_REGISTER.md) · [G0 review](G0_REVIEW.md) · [Master plan](../PLAN.md)
+[Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md) · [Art direction](ART_DIRECTION.md) · [Character creation](CHARACTER_CREATION.md) · [Asset register](ASSET_REGISTER.md) · [G0 review](G0_REVIEW.md) · [Master plan](../PLAN.md)
 
 ## 1. Director's clarified visual direction
 Approved: semi-realistic **stylized 3D fantasy**, with anime-influenced character appearances and the ability to make natural-looking human avatars as well as fantasy races. Characters need not be fully realistic or fully anime; a consistent middle ground is the project's **target aesthetic**. Knight is the first prototyped class; elevated rotatable third-person is first camera, with first/third switching later. Initial spend ceiling **0 PLN**. Reference development PC unknown. The final look depends on tested asset/rig compatibility and a Director-approved visual sample.
@@ -13,6 +13,8 @@ Relevant external references (verify at release):
 - EUIPO on required rights for commercial game projects: https://www.euipo.europa.eu/en/news/game-on-navigating-intellectual-property-in-esports
 - Blender morph/shape-key fundamentals: https://docs.blender.org/manual/en/5.2/animation/shape_keys/introduction.html
 - EDPB personal-data processing basics: https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_en
+
+**Director clarification 2026-12-18:** two explicit player-facing visual style routes, **Semi-Realistic** and **Anime**, not merely one fixed blend. Both offer original custom characters. An eventual Anime catalog can sell real characters from existing series only via official rights-holder licenses. A creator tab or later style editor is a proposal; actual immediate style switch and licensed character gameplay identity are not finalized. See [Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md) for product, IP, technical and optional-purchases boundaries.
 
 ## 2. Visual identity, not two incompatible games
 **Character surfaces**: readable semi-real anatomical body proportions, appealing but not photoreal skin, moderate eye/iris stylization, believable hair masses, controlled highlights, consistent armor and cloth detailing, readable expressions and consistent face lighting.
