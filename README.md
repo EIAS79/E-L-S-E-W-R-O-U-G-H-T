@@ -20,6 +20,14 @@ Pre-production (specifications expanding). No playable game or source implementa
 - [Magic System](docs/MAGIC_SYSTEM.md) — power sources, schools, learning, mastery, casting, resistance and skill interactions.
 - [Civilization Systems](docs/CIVILIZATION_SYSTEMS.md) — NPC settlements, services, multi-floor dungeons, clans and the no-deity/religious-symbolism design boundary.
 - [Combat System](docs/COMBAT_SYSTEM.md) — class identities, first Knight kit, controls, action resolution and encounter tests.
+- [Guilds & Quests](docs/GUILDS_QUESTS.md) — H–SSS, evidence, ranks, story/dungeon contracts and rewards.
+- [First Adventure](docs/FIRST_ADVENTURE.md) — the initial two-player town-to-forest quest and verified reward loop.
+- [Economy & Equipment](docs/ECONOMY_EQUIPMENT.md) — vendors, gear, blacksmiths, crafting and anti-duplication.
+- [Creatures & Dragons](docs/CREATURES_DRAGONS.md) — habitats, bonds, companions and progression.
+- [Social & Multiplayer](docs/SOCIAL_MULTIPLAYER.md) — squads, clans, story privacy and later PvP law.
+- [Art Direction](docs/ART_DIRECTION.md), [Asset Register](docs/ASSET_REGISTER.md), [UI Wireframes](docs/UI_WIREFRAMES.md) — visual goals, rights-screened asset candidates and interface proposals.
+- [TDD](docs/TDD.md), [Test Plan](docs/TEST_PLAN.md), [Vertical Slice Backlog](docs/VERTICAL_SLICE_BACKLOG.md) — technical contracts, planned tests and implementation dependencies.
+- [G0 Director Review](docs/G0_REVIEW.md) — consolidated pre-code decisions and missing approvals.
 
 ## Proposed technology
 
