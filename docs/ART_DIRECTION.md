@@ -1,12 +1,14 @@
 # Elsewrought — Art Direction, Camera & Asset Feasibility
 
 Version 0.2.0-draft | 2026-12-18 | P2 — Style direction selected, practical art approval pending
-[Character Art Pipeline](CHARACTER_ART_PIPELINE.md) · [Asset register](ASSET_REGISTER.md) · [UI wireframes](UI_WIREFRAMES.md) · [Combat](COMBAT_SYSTEM.md) · [First Adventure](FIRST_ADVENTURE.md) · [Master plan](../PLAN.md)
+[Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md) · [Character Art Pipeline](CHARACTER_ART_PIPELINE.md) · [Asset register](ASSET_REGISTER.md) · [UI wireframes](UI_WIREFRAMES.md) · [Combat](COMBAT_SYSTEM.md) · [First Adventure](FIRST_ADVENTURE.md) · [Master plan](../PLAN.md)
 
 ## 1. Visual goal and authority
 **Director-selected visual direction (2026-12-18): semi-realistic stylized 3D fantasy**, with anime-influenced character faces/hairstyles alongside more natural-looking human avatars and room for original fantasy races. Characters should share a coherent semi-realistic anatomy/materials/lighting style rather than mixing incompatible cartoon/photoreal meshes. This replaces the earlier assumption that simple low-poly artwork defines the final aesthetic. Low-poly/free packs remain possible **engineering placeholders only**. In the first browser prototype, use an **elevated rotatable third-person** camera; switchable first/third-person is a later Director-approved target. Actual character samples, rig/animation compatibility, aiming scheme and final palette **not yet approved or imported**. See [Character Art Pipeline](CHARACTER_ART_PIPELINE.md).
 
 Creative boundary: no depiction of gods/divine characters and no buildings or symbols representing a specific religion (including Christian church aesthetics). Ordinary fantasy magic, life/death powers, reincarnation, magical creatures, spirits, necromancy and neutral monumental architecture are permitted. Art review checks symbols, altars, religious windows/crosses, NPC character titles and misleading deity-like representation. No blanket prohibition on fantasy ruins or spectacular towers.
+
+**Additional Director direction (2026-12-18):** character selection offers both **Semi-Realistic** and **Anime** presentation routes, each allowing original custom designs. The Anime route may later include **licensed purchasable existing-anime characters**, dependent on separate commercial rights. A style route can use different face meshes, materials/hair and controlled morph ranges, while sharing gameplay collision and as much rig/animation infrastructure as technically possible. Do not equate style switching with an effortless mesh conversion. First Knight asset may be a temporary engineering model; no actual anime crossover models or paid assets in first slice. See [Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md).
 
 ## 2. Pillars and palette
 - Readable action first: attacks, defense, silhouettes and ground targeting immediately understandable.
