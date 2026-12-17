@@ -1,0 +1,51 @@
+# Elsewrought — Actionable Vertical Slice Backlog
+
+Version 0.1.0-draft | 2026-12-17 | Planning only — tickets not yet implemented
+[Master plan](../PLAN.md) · [First Adventure](FIRST_ADVENTURE.md) · [Art](ART_DIRECTION.md) · [TDD](TDD.md) · [Test Plan](TEST_PLAN.md)
+
+## 0. Gates, priority and dependency
+**G0 blocks all game-code tickets.** Director reviews a consolidated brief: Knight first kit, camera/aim, first quest, art sample, budget, supported devices, TDD, test plan. Draft documents exist; this is **not** approval. Blocking infrastructure: one tested legal character+environment+enemy model set and a named reference PC. No need to finalize world encyclopedia, clans, economy, breeding or all dungeon floors first.
+Priority P0 = gate-critical, P1 = first playable, P2 = optional polish/post-slice. Estimates deliberately omitted until assets, hardware and team availability known; false precision would be misleading. A developer/AI-generated patch must be reviewed/tested, not assumed complete.
+
+## 1. G0 / pre-code activities
+| ID | P | Task | Acceptance |
+|---|---|---|---|
+| PRE-01 | P0 | Director consolidated visual/gameplay approval | Records chosen camera, first class, fantasy tone, first quest, art approach, scope and non-goals |
+| PRE-02 | P0 | Budget and hardware baseline | Max spend/month, development device CPU/GPU/RAM, target browsers and at least one test device recorded |
+| PRE-03 | P0 | Asset/rig license and import evaluation plan | Exact candidate packs, license text, target animation/weapon set identified; no premature purchase |
+| PRE-04 | P0 | Approve TDD and TEST_PLAN | Security/DB/server responsibilities and minimum acceptance agreed |
+| PRE-05 | P0 | Repo governance | Public/private reviewed, IP ownership, issue labels, branch/review protocol; no sensitive lore in public |
+
+## 2. After G0 — implementation order
+| ID | P | Milestone | Work item | Exit acceptance |
+|---|---|---|---|---|
+| ENG-01 | P1 | M1 Foundation | Workspace, TypeScript build, lint/typecheck/unit, basic CI | Clean fresh install and build; tests reported |
+| ENG-02 | P1 | M1 Foundation | Protocol schemas and server-authoritative room skeleton | Two authenticated test clients connect; invalid command rejected |
+| ENG-03 | P1 | M1 Foundation | PostgreSQL schema/migrations/secure test identity | Isolated test DB migration & rollback/restore strategy; owner checks |
+| ENG-04 | P1 | M2 Visual | Babylon scene, camera, approved humanoid + environment module | Character moves and camera aims; loaded model rights tracked |
+| ENG-05 | P1 | M2 Visual | Town safe zone + forest test layout and guild NPC interactable | Bounded scene, protected NPC, clear path, usable interaction |
+| ENG-06 | P1 | M3 Multiplayer | Movement inputs, remote interpolation, reconnection | Two real clients move together without ghost actors |
+| ENG-07 | P1 | M4 Combat | Knight basic attack, Guarded Strike, defense, SP and hit validation | U-01..U-06, S-02/S-04 targeted tests, readable enemy damage |
+| ENG-08 | P1 | M4 Combat | One creature enemy AI/animation | Detect/pursue/telegraph/attack/leash, no safe-town damage |
+| ENG-09 | P1 | M5 Quest | Accept/track/proof/turn-in server model, reward ledger transaction | I-01..I-06 incl. concurrent and forged proof cases |
+| ENG-10 | P1 | M5 Quest | First Adventure HUD/journal/dialogue/inventory/status | New player completes whole flow without developer console |
+| ENG-11 | P1 | M5 Persistence | Character XP/item/quest checkpoint save and reconnect | E-01..E-03 on two real clients; no duplicate reward |
+| ENG-12 | P1 | M5 QA | Browser perf, security, accessibility, deployment/staging restore | Measured P/A/O tests, no critical loss/authorization defect |
+| ENG-13 | P2 | M6 Creature | One approved animated dragon encounter **OR** simple companion | Rights/rig/performance confirmed, only after M5 stable |
+| ENG-14 | P2 | M6 Expansion | Optional one-floor private dungeon or second class | Only if first quest solid and separately scoped/tested |
+| ENG-15 | P2 | M7 Alpha prep | Report/mute and player safety, operational monitoring | Required before opening public chat/PvP or broader testing |
+
+Any ticket blocked by missing art should use a temporary explicitly permitted placeholder and still record asset provenance; do not mark visual acceptance complete without compatible real rig. No backlog ticket implies immediate permission to code, spend money or expose the project publicly.
+
+## 3. Dependencies and staged vertical path
+PRE-01..05 -> G0. ENG-01/02/03 set development foundation; ENG-04/05 depend on approved asset sample and ENG-01; ENG-06 depends on ENG-02/04; ENG-07/08 depend on ENG-06 plus combat baseline; ENG-09 depends on ENG-03/06; ENG-10 depends on ENG-05/07/09; ENG-11 depends on ENG-03/09; ENG-12 after critical path; ENG-13/14/15 deferred. Parallelizable after G0: artist/license verification, pure rule tests, UI shell and server DB schemas, provided integration contracts match.
+
+## 4. Excluded and long-term backlog
+- Eight complete classes, every class/racial ascension, five full characters per account, advanced creator voices/scars, mastery encyclopedia.
+- All cities/empires as playable scenes, NPC population simulation, blacksmith economy, crafting/upgrades, clan administration, H–SSS full ranking trials.
+- Multi-floor dungeons, procedural endless worlds, mass PvP/PK, raids, guild/clan wars, auction/trading, dragon breeding, mounts/flying.
+- Full first-person camera and mobile controls, cinematic origin stories, universal AI NPC chat, multilingual launch.
+These are **not canceled**; they are future systems requiring specific milestones and tests. The project fails if everything is treated as a first-playable prerequisite.
+
+## 5. Review and progress tracking
+Use GitHub issues labeled design/art/gameplay/network/persistence/UI/security/test/docs after governance approval; link acceptance IDs in PRs. Each issue records owner, scope, linked spec, dependency, proof, status and actual test result. Avoid auto-marking checkboxes on spec completion as implementation completion. At each milestone produce a working demo and failure list before accepting additional scope.
