@@ -1,6 +1,6 @@
 # Elsewrought — Master Development Plan
 
-**Version:** 0.3.0-draft | **Date:** 2026-12-13 | **Status:** Pre-production (no game code)
+**Version:** 0.4.0-draft | **Date:** 2026-12-17 | **Status:** Pre-production (no game code)
 
 **Working tagline:** Another world. Another you.
 
