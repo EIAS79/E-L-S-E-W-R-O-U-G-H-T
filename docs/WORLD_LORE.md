@@ -137,6 +137,8 @@ Private story instances admit only solo player or invited squad (max six), with 
 
 ## 10. Starting region and first adventure (proposal)
 
+Full objective/proof/reconnect design is in [First Adventure](FIRST_ADVENTURE.md) and [Guilds & Quests](GUILDS_QUESTS.md); creature ecology and possible dragons in [Creatures & Dragons](CREATURES_DRAGONS.md).
+
 Aurevia, border province of Valedran. Brackenford (working name) is a small riverside town at the crossroads of farmland, woodland and old gate ruins. Mossveil Wood (working name) is the nearby forest, with a trail, clearing, stream and ruined stone marker. The town has a guild reception, basic services, residential buildings and a protected hub; use modular assets and avoid a large capital for the slice. Nearby empire capital, lakes and caves are future map entries, not built areas.
 
 First quest: A Disturbance on the Old Road (working name).
