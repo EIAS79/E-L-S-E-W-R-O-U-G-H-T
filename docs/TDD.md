@@ -1,0 +1,72 @@
+# Elsewrought — Technical Design Document (TDD)
+
+Version 0.1.0-draft | 2026-12-17 | P3 — Architecture proposal, not implemented
+[First Adventure](FIRST_ADVENTURE.md) · [Combat](COMBAT_SYSTEM.md) · [Guilds/Quests](GUILDS_QUESTS.md) · [Social](SOCIAL_MULTIPLAYER.md) · [Asset Register](ASSET_REGISTER.md) · [Test Plan](TEST_PLAN.md) · [Master Plan](../PLAN.md)
+
+## 1. Purpose, decision status and platform
+Design the smallest technically honest browser multiplayer vertical slice, then provide scalable seams for future zones/classes/quests. **No code has been written, migrations executed, data created, tests run or deployment provisioned.** Director has selected browser-first; recommends desktop keyboard/mouse initial, initial elevated third-person 3D, TypeScript game stack. Proposed only: React+Vite UI, Babylon.js 3D, Colyseus authoritative rooms on Node.js/TypeScript, PostgreSQL, Drizzle ORM (or comparable migration tool), Zod boundary validation, Zustand UI state, Vitest/Playwright tests. Pin exact compatible dependency versions on day of implementation and record lockfile; current official documentation consulted 2026-12-17 but no integration executed. Node 26 LTS is a candidate if supported across libraries/host; do not select runtime solely from version popularity. Vite public guide requires modern Node and Babylon supports WebGL2/glTF; Colyseus supports room/state synchronization. Official references at end.
+No subscription/service purchase, DNS setup or hosting vendor selected. No open-source license granted by repo.
+
+## 2. Repo topology (proposed, uncreated)
+- apps/web: Vite React shell (auth, UI, accessibility) and Babylon world rendering, thin network client.
+- apps/server: persistent Node host, Colyseus rooms, game simulation, validated commands, authoritative quest/combat state.
+- packages/protocol: versioned allowed client commands, schema and snapshot types.
+- packages/rules: pure deterministic combat/resource/rank/quest calculations shared for tests; server uses rules, client may use read-only previews.
+- packages/content: versioned declarative item, NPC, class, skills, quests, zone and creature definitions, public vs server-only variants.
+- packages/db: SQL schema, migrations, typed repository/transactions.
+- assets: only rights-cleared converted assets with provenance; raw source and private asset evidence stored appropriately.
+- docs and test fixtures/CI workflows.
+Use a package manager workspace with lockfile and consistent Node/TS/formatter; avoid multi-repo services or microservices prematurely. Start with one server process + Postgres. Shared protocol cannot include secrets, undiscovered hidden class unlock criteria or unshipped final plot details.
+
+## 3. Client / server authority
+Client may send desired movement vector, aim direction/ground target, attack/guard/dodge/interact intent, NPC contract choice, equip request and authorized room/session requests. Client can render provisional local movement, animations, UI and particles. **Only server** decides position/collision within tolerances, world state, HP/MP/SP, cooldowns, hit/line-of-sight, quest proof, inventory, XP, rank, skill acquisition, room admission and rewards. Never accept arbitrary damage, teleport, quest_complete, grant_item or rank_set messages from untrusted client.
+Message examples (schemas, not code): input(seq, clientTime, moveX, moveZ, aimAngle, pressedActionIds); interact(entityId, actionId, requestId); questAccept(questId, requestId); proofSubmit(questId, proofId, requestId); equip(itemInstanceId, slot, requestId). All types/ranges and ownership validated; predictable rate limits. Idempotency requestId applies to durable mutations; movement/input sequence uses monotonic per-session numbers. Client clock does not govern cooldown timing. Validation cannot rely on UI gating. Server emits explicit authoritative result + state revision and semantic error codes.
+
+## 4. Room model and movement
+Initial architecture one Colyseus room containing small town and forest, with a safe-zone collision/attack policy; two clients join same room and see each other. This intentionally avoids solving a sharded open world before first quest. Each room owns ephemeral player movement/attack/enemy state and validated local interactions, while database owns durable identities, quest records and items. All room state scoped by session/instance IDs and visibility; use interest-based sync only after proof needed.
+Later room types: public zone, private story, dungeon floor, arena, guild hub; **server-generated admission tickets** carry characterId, authorized instance/quest/party, expiry and nonce; never join arbitrary private room by knowing its ID. Squad roster snapshot controls story participants; clan membership alone does not grant admission. Zone transition modeled as atomic handoff or saga with safe fallback, not direct client transport of all persistent state.
+Simulation: candidate fixed step 30 Hz, state snapshots/patches 10–20 Hz where appropriate, input 20–30 Hz; **not measured**. Fixed-step delta, deterministic rules where possible, server timestamps, bounded lag compensation after profiling. Use local prediction + reconciliation for movement, interpolation for remote positions with buffer, authoritative damage. No hard promise of fast combat at 150ms RTT until end-to-end testing. Explicit handling for packet loss, input spikes, browser focus loss, delayed actions and stale messages. Ping/latency display optional.
+
+## 5. Game state and domain model
+Canonical prototype relational entities (schemas to implement and review before migrations):
+- Account(id, loginIdentifier/providerReference, createdAt, status); Session(id, accountId, expiry, revokedAt, device/session metadata minimal).
+- Character(id, accountId, slotIndex, name, origin/race/class IDs, level, xp, HP/SP/MP derived inputs, lastCheckpoint, version); unique(accountId,slotIndex). Exact five-slot cap provisional.
+- CharacterAttribute(characterId, statId, allocatedPoints), CharacterSkill(characterId, skillId, mastery), EquipSlot(characterId, slot, itemInstanceId), CharacterInventoryItem(id, ownerCharacterId, itemDefId, quantity, bindState).
+- QuestProgress(characterId, questId, questVersion, state, objectives, stateRevision), Proof(id, characterId, questId, encounterId, evidenceType, issuedAt, status); RewardLedger(id, characterId, questId, rewardKind, sourceRevision, requestId, timestamp) with unique grant keys.
+- GuildCredential(characterId, rankTier, subgrade, badges, promotionHistory) **later than minimum quest loop**.
+- Party(id, leaderCharacterId, state), PartyMember(partyId, characterId, joinedAt, role, eligibility); instance room/presence ephemeral or stored as needed.
+- Clan(id, name/tag, leader, state), ClanMembership, audit log **long-term only**.
+- CreatureBond(id, characterId, speciesId, stage, questSource), CompanionLoadout **deferred**.
+- ContentDefinition IDs stored as foreign IDs/version; immutable content versions and migration plan for renamed quests/skills. Timezone UTC for all server timestamps.
+
+Do not store complete high-frequency movement in Postgres. Store safe checkpoint/character durable position periodically and on disconnect/zone change; reconcile crash from checkpoint. Protected assets and privileged tools accessible only on server.
+
+## 6. Atomic quest and economy writes
+Transaction example: lock quest progress row and character revision -> check proof and reward not issued -> validate inventory capacity -> insert reward ledger unique key -> add item instance and XP event -> update quest state -> commit -> return result. All side effects inside transaction; duplicate request returns existing success without duplicate XP. If notification dispatch happens outside DB, use transactional outbox with retry, not duplicate mutation. Server decides proof based on encounter event, not user-uploaded token. Use unique constraints and transaction isolation appropriate to concurrency, plus optimistic character version checks where needed. Retry serialization failure safely, preserving request ID.
+For shop/crafting and upgrade, consume currency/materials and grant output in one DB transaction; no loss on timeout. Character/account ownership checks on every query. Regular backup, tested restore, migration forward/backward compatibility and retention/erasure policy to be specified before production data. Seed deterministic test accounts in isolated environment only; no hardcoded test bypass on public deployment.
+
+## 7. Authentication and lifecycle
+For first slice use a minimal secure auth/session strategy compatible with connected frontend + persistent server, no third-party login required; exact provider TBD. Prefer opaque HttpOnly Secure SameSite cookie for website session, TLS, CSRF defenses for cookie-authenticated mutations and explicit WebSocket handshake authorization/expiry. No credentials or personal data in GitHub or client log. Server verifies account owns selected character, one active character session per account initially; session revocation and reconnection grace policy with single legitimate owner. A stale/revoked connection may not persist changes. Password hashing/auth provider details finalized before exposure to the public; no insecure DIY password implementation. Prototype access limited to developer-controlled accounts until tested.
+Network abuse: schema validation, bounded command rates/payload size, anti-spam, room limits, server-validated proximity/LOS, position/attack speed thresholds, private story access checks, no client-authoritative economy; moderation tools before chat/PvP rollout. Logs redact tokens/email and precise user identifiers where unnecessary. Restrict admin/migration commands to authenticated maintainers with audit. Dependencies scanned and updated; do not promise fully cheat-proof.
+
+## 8. Rendering and game/UI boundaries
+Babylon scene renders terrain, models, camera, animation and effects. React owns forms, HUD, journal, inventory, settings and accessibility. No React rerender on every engine frame; use a constrained event/store bridge. Game simulation remains on server, not tied to browser physics engine discrepancies. Shared client prediction rules pure and display-only; reconcile state on authoritative patches. Dispose meshes/observers/assets on zone reload to avoid GPU leaks. Asset load uses approved GLB pipeline, versioned manifests and fallback placeholders when license permits. Cache immutable assets with revisioned URLs; critical first-zone transfer target 20 MB compressed provisional. WebGL2 is baseline; WebGPU optional when supported, never required. Browser focus/visibility changes should release held inputs and show reconnect hint.
+AI NPCs for towns use authored dialogue and bounded schedules, not generative language model or fake human player accounts. Interactions validated by entity identity/distance on server.
+
+## 9. Hosting, deployment, observability and cost
+Static assets/frontend from HTTPS CDN; single long-running Node server with WebSocket support, graceful shutdown, health/readiness endpoints and managed PostgreSQL with backups. **Avoid ephemeral serverless function-only hosting for authoritative long-lived Colyseus rooms.** Confirm hosting provider idle timeouts, WebSockets, persistent process, database connections, region, TLS and budget before paying. Start with one region near target users (audience unknown), not multi-region simulation. No services created. Secrets in provider-managed environment, DB credentials least privilege, local .env ignored, migrations run with controlled deploy step.
+CI candidate: install from lockfile, typecheck, lint, pure unit tests, server integration tests with isolated test DB, client build, end-to-end browser tests and license/provenance checks; branch protection/review rules later. Server logs include room lifecycle, quest requestId, character IDs as pseudonymous keys, skill validation failures, reward ledger IDs and migration version. Metrics: room players/CPU/memory, snapshots/s bandwidth, average/p95 simulation tick, client frame times, WebSocket disconnect/reconnect, DB query latency, duplicate claim rejection. No open analytics or personal telemetry without policy. Staging vs production separated; rollback requires compatible migration plan.
+
+## 10. Scale model and boundaries
+Not an MMO guarantee: initial capacity **2 real clients**, then synthetic/actual 10 and 20 before selecting room max. Single region server and DB is sufficient for proof. NPC ambient simulation can be client cosmetic; meaningful shared state server. Future horizontal scaling needs presence/discovery, room placement, pub/sub and database consistency; explicitly out-of-scope until throughput evidence. Six-member squads and private dungeon floors are architectural extension points, not delivered features.
+
+## 11. Test dependencies and G0
+G0 requires owner sign-off on core loop, Knight/control/camera, minimal asset direction/rights, slice boundaries, spending, **this** architecture and [Test Plan](TEST_PLAN.md). Also need reference hardware, target browser and first asset import compatibility. This TDD is a draft, not sign-off.
+Design acceptance: precisely identify authoritative fields/commands, data flow, room authorization and scope, repo layout, session validation and transactional quest reward rules; no contradictory duplicate sources of truth. Implement only after G0; first technical ticket monorepo/secure server skeleton then two-client room, then combat, then quest persistence, not all systems simultaneously.
+
+## 12. Official references reviewed for feasibility (2026-12-17)
+- Colyseus [rooms](https://docs.colyseus.io/room), [state synchronization](https://docs.colyseus.io/state), [Babylon tutorial](https://docs.colyseus.io/learn/tutorial/babylonjs/intro), [playground](https://docs.colyseus.io/tools/playground).
+- Babylon.js [WebGL2](https://doc.babylonjs.com/setup/support/webGL2/), [glTF/GLB loader](https://doc.babylonjs.com/features/featuresDeepDive/importers/glTF/), [WebGPU optional](https://doc.babylonjs.com/setup/support/webGPU).
+- Vite [current guide and supported Node versions](https://vite.dev/guide/).
+- Node.js [supported release lines](https://nodejs.org/en/about/previous-releases).
+Exact npm package compatibility, API names, browser quirks, deployment constraints and security releases must be verified again when implementing and versions pinned; documentation review is not an integration test.
