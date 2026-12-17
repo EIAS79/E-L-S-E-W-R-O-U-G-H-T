@@ -1,7 +1,7 @@
 # Elsewrought — Actionable Vertical Slice Backlog
 
 Version 0.1.0-draft | 2026-12-17 | Planning only — tickets not yet implemented
-[Master plan](../PLAN.md) · [First Adventure](FIRST_ADVENTURE.md) · [Art](ART_DIRECTION.md) · [TDD](TDD.md) · [Test Plan](TEST_PLAN.md)
+[Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md) · [Master plan](../PLAN.md) · [First Adventure](FIRST_ADVENTURE.md) · [Art](ART_DIRECTION.md) · [TDD](TDD.md) · [Test Plan](TEST_PLAN.md)
 
 ## 0. Gates, priority and dependency
 **G0 blocks all game-code tickets.** Director reviews a consolidated brief: Knight first kit, camera/aim, first quest, art sample, budget, supported devices, TDD, test plan. Draft documents exist; this is **not** approval. Blocking infrastructure: one tested legal character+environment+enemy model set and a named reference PC. No need to finalize world encyclopedia, clans, economy, breeding or all dungeon floors first.
@@ -41,6 +41,8 @@ Any ticket blocked by missing art should use a temporary explicitly permitted **
 PRE-01..05 -> G0. ENG-01/02/03 set development foundation; ENG-04/05 depend on approved asset sample and ENG-01; ENG-06 depends on ENG-02/04; ENG-07/08 depend on ENG-06 plus combat baseline; ENG-09 depends on ENG-03/06; ENG-10 depends on ENG-05/07/09; ENG-11 depends on ENG-03/09; ENG-12 after critical path; ENG-13/14/15 deferred. Parallelizable after G0: artist/license verification, pure rule tests, UI shell and server DB schemas, provided integration contracts match.
 
 ## 4. Excluded and long-term backlog
+
+Director confirmed two appearance styles (Semi-Realistic and Anime), original avatar creator options in both, and conditional **officially licensed purchased anime characters** plus other optional future sales. Store, payment processor, proprietary anime assets, license negotiations, commercial character entitlements and full appearance switch are **not in the 0 PLN first playable**. See [Character Styles & Monetization](CHARACTER_STYLES_MONETIZATION.md).
 - Eight complete classes, every class/racial ascension, five full characters per account, advanced creator voices/scars, mastery encyclopedia.
 - All cities/empires as playable scenes, NPC population simulation, blacksmith economy, crafting/upgrades, clan administration, H–SSS full ranking trials.
 - Multi-floor dungeons, procedural endless worlds, mass PvP/PK, raids, guild/clan wars, auction/trading, dragon breeding, mounts/flying.
