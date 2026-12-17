@@ -54,3 +54,13 @@ Confirmed by Director: Knight first; elevated third-person first with later came
 
 ## 7. Decision record and handoff
 Record approval date, explicit Director words, changes, affected docs, decision register ID, named asset pack and required tests in PLAN; review G0 checkbox only when all required items are resolved. Future design variations need not trigger another questionnaire unless they materially alter approved creative direction. Next action after G0: implement ENG-01/02/03 and test legal asset imports before claiming M2/M3 progress.
+
+
+## 8. Consolidated closure proposal — 2026-12-18 (awaiting Director)
+Technical and asset preflight in [TDD](TDD.md) and [Asset Register](ASSET_REGISTER.md); no code, asset import or tests performed.
+1. Supply reference Windows CPU, GPU, RAM, Windows version; desktop Chrome/Edge first, Firefox compatibility tested, English first proposed.
+2. Approve Brackenford → guild → Mossveil → Mossfang → anomaly proof → guild reward/reconnect, provisional names, 10–15 minute target hypothesis; dragon encounter OR companion optional after core passes.
+3. Approve initial cursor-ground aim, camera-relative WASD, LMB attack, RMB hold guard, middle-mouse drag orbit (Alt + LMB accessible alternative, suppress attack during orbit), wheel zoom, Space dodge, 1 Guarded Strike, E interact. Release held actions on focus loss; test before declaring feel accepted. Binding/tuning changes after playtest permitted within approved perspective.
+4. Approve low-poly engineering-only placeholder shortlist A-010/A-013, rights-screened enemy A-006, graybox town; do not approve final look by implication. Record exact file/rights/rig evidence before importing third-party assets. If pre-code file inspection cannot resolve rig compatibility, explicitly approve narrow post-G0 import-validation checkpoint (use original primitive geometry until cleared); do not silently waive asset validation.
+5. Approve the local-only TDD/TEST_PLAN and first wave, including two distinct local test accounts, authoritative combat, atomic rewards, reconnect/restart tests, WebGL2 performance targets as hypotheses and Windows parity later. Proposed runtime choices remain conditional on clean W1 verification.
+No need to reapprove existing platform/class/art direction/budget or make a visibility decision. Formal G0 remains open until Director responses and required evidence are recorded. No permission inferred from this proposal.
