@@ -1,13 +1,14 @@
 # Elsewrought — Consolidated G0 Director Review
 
-Version 0.1.0-draft | 2026-12-17 | **Awaiting review — not approved**
-[Master Plan](../PLAN.md) · [First Adventure](FIRST_ADVENTURE.md) · [Combat](COMBAT_SYSTEM.md) · [Art Direction](ART_DIRECTION.md) · [TDD](TDD.md) · [Test Plan](TEST_PLAN.md) · [Backlog](VERTICAL_SLICE_BACKLOG.md)
+Version 0.2.0-draft | 2026-12-18 | **Partially decided — G0 NOT approved**
+[Character Art Pipeline](CHARACTER_ART_PIPELINE.md) · [Master Plan](../PLAN.md) · [First Adventure](FIRST_ADVENTURE.md) · [Combat](COMBAT_SYSTEM.md) · [Art Direction](ART_DIRECTION.md) · [TDD](TDD.md) · [Test Plan](TEST_PLAN.md) · [Backlog](VERTICAL_SLICE_BACKLOG.md)
 
 ## 1. Purpose
 This is **one review package**, not repeated questionnaires. The Director already provided rich long-term creative requirements; delegated systems have been expanded into documentation. The only necessary questions before writing game code concern **first-playable creative priorities, technical constraints and spend**. Director can approve a consolidated proposed default or request edits; silence, “continue” or a previous general design direction is **not** automatic G0 sign-off.
 
 ## 2. Proposed slice for sign-off
-- Browser-first desktop, serious stylized 3D fantasy with cohesive low-poly models, elevated third-person orbit and cursor-ground aiming. Full first-person/third-person switching later.
+- Director approved: **Knight first**, initial **elevated rotatable third-person** camera, eventual first/third-person switching, and **semi-realistic stylized 3D fantasy with anime-influenced and natural human-looking character appearances**. Cursor-ground aiming and camera-control keybindings remain proposals to test; not yet approved.
+- Visual target is more realistic in facial/body anatomy and materials than the original low-poly draft. Free low-poly models may serve as **temporary mechanics placeholders**, never automatically define the final game aesthetic. See [Character Art Pipeline](CHARACTER_ART_PIPELINE.md).
 - First playable class **Knight** with one basic sword strike, one Guarded Strike skill and guard or dodge defensive action; full eight-class roster remains long-term.
 - Working locations **Brackenford** town and **Mossveil Wood** forest; one guild NPC, one enemy and one introductory quest “A Disturbance on the Old Road.” Story names still provisional.
 - Two real players cooperate, share enemy state, receive independently verified quest proof, hand in once, earn XP and item, reconnect with state saved.
@@ -19,27 +20,32 @@ This is **one review package**, not repeated questionnaires. The Director alread
 | Item | Proposed default | Status |
 |---|---|---|
 | A. Core journey | Town -> guild contract -> forest encounter -> investigate proof -> hand-in -> reward/reconnect | **Pending** |
-| B. First class and camera | Knight, elevated third-person cursor-ground aim, mouse orbit on middle drag; one later camera-switch milestone | **Pending** |
-| C. First visual look | Serious stylized low-poly 3D; coherent Quaternius primary asset candidate, no religious imagery; one preview sample required | **Pending** |
-| D. Budget and tools | Prefer free/CC0 assets until proof; no purchase without explicit consent; need ceiling for server/DB/asset spend | **Pending** |
+| B. First class and camera | Knight first; elevated third-person initially; first/third switch later. Cursor-ground aim and middle-mouse orbit are still proposed controls | **Class and view approved; exact control/aim feel pending** |
+| C. First visual look | **Semi-realistic stylized 3D, anime-influenced and natural humanlike faces**; one coherent humanoid rig and preview needed. Free packs may be placeholders | **Art direction approved; actual look/sample/rig pending** |
+| D. Budget and tools | **0 PLN initial development spend**; free permitted tools/assets and local testing; no purchases or paid hosting until separately authorized | **Initial budget approved; eventual recurring hosting undecided** |
 | E. Reference hardware/audience | Need development PC CPU/GPU/RAM and intended first browser/device profile; desktop/English-first proposed, no final age rating | **Pending** |
 | F. Technical & test scope | Single Node/Colyseus authoritative room, Babylon+React+Postgres, two-client/transaction tests and measurable performance targets | **Pending** |
-| G. Repository governance | Repository **public**; needs explicit review of whether to make private and ownership/license policy. No automatic change | **Pending** |
+| G. Repository governance | Director **prefers private**; repo remains **PUBLIC** until the Director explicitly authorizes a visibility change. Ownership and license policy open | **Preference recorded; visibility change NOT authorized** |
 
-The owner need not determine every spell, class branch, dragon species, rank subgrade, dungeon depth or lore noun now. A single “approve A–G with changes ...” can convey direction after reading relevant summaries, but never invent unspoken budget/hardware figures.
+The owner need not determine every spell, class branch, dragon species, rank subgrade, dungeon depth or lore noun now. Director selected appearance direction but has **not** authorized the inclusion of any recognizable copyrighted anime character or identifiable real-person likeness without appropriate rights. Original anime-inspired avatars are the base plan. A single “approve A–G with changes ...” can convey direction after reading relevant summaries, but never invent unspoken budget/hardware figures.
 
 ## 4. What can continue without approval
 Documentation and technical research, asset-license screening and acceptance planning. We may prepare code-free scene layouts, test fixtures and structured content schemas. **No game code or paid services, asset purchase, repo visibility change or production launch** until necessary approvals and checks. Asset import proof may require limited throwaway test code at G0: if Director wants strict no-code gate, conduct only file/format inspection until G0 and then create executable prototype immediately after approval.
 
 ## 5. Risk register requiring explicit review
-- Art bottleneck: compatible knight, rig, attack/guard, enemy and dragon cannot be assumed from license pages. Full customization and camera switching multiply animation needs.
+- Art bottleneck: compatible semi-realistic/anime-capable humanoid, Knight attack/guard, enemy and dragon cannot be assumed from free license pages. Full customization and camera switching multiply rig/animation needs. The initial free low-poly character pack is a placeholder candidate, not an accepted visual target.
 - Scope explosion: cities, dungeons, clans, economy, evolutions, dragons and multiplayer can stall project if all considered launch minimum.
 - Controls conflict: RMB guard and camera rotation compete; middle-drag orbit may feel awkward and must be playtested.
 - Combat/network latency: fast dodge windows must feel fair under real ping; measure, not promise.
 - Browser performance: large towns and animated NPCs need instancing/LOD and streaming budgets tested on named hardware.
 - Security and persistence: server-authoritative quest rewards and account ownership mandatory; cheating cannot be solved solely with UI.
 - Creative boundary: assets must not contain depicted deities or religiously identified symbols/buildings; supernatural fantasy stays.
-- Public GitHub: unpublished plot and secrets not safe in public documentation, including git history.
+- Public GitHub: preference for privacy has been recorded but visibility was **not changed**; unpublished plot and secrets must stay out of public commits, including git history.
+- Third-party fictional/real characters: anime characters may carry copyright/trademark/design protection and fan 3D models may be unauthorized; real-person likeness/photo/voice require separate rights and privacy review. No such content in the first playable.
 
-## 6. Decision record and handoff
+## 6. Director decisions actually received on 2026-12-18
+
+Confirmed by Director: Knight first; elevated third-person first with later camera switching; semi-realistic stylized 3D with anime-influenced customization and natural-looking human avatars; 0 PLN initially; **private repository preferred but do not change visibility without explicit separate authorization**. Hardware specifications not provided. The Director mentioned possible real characters from existing anime; that is **not** a licensed-content authorization and is deferred pending clarification and rights. First quest route, exact targeting controls, actual visual sample/asset compatibility and TDD/test acceptance remain outstanding. G0 **not cleared**.
+
+## 7. Decision record and handoff
 Record approval date, explicit Director words, changes, affected docs, decision register ID, named asset pack and required tests in PLAN; review G0 checkbox only when all required items are resolved. Future design variations need not trigger another questionnaire unless they materially alter approved creative direction. Next action after G0: implement ENG-01/02/03 and test legal asset imports before claiming M2/M3 progress.
