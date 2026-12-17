@@ -44,7 +44,7 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-018 | Character progression | Earn and distribute attribute points; evolution linked to level, guild rank, skills, attributes and resource capacity; [Character Progression](docs/CHARACTER_PROGRESSION.md) | Director direction; stat roster, formulas and thresholds open |
 | D-009 | Dragons | Rare mythic quests, tameable young companions, support and combat; one encounter OR companion in slice | Director direction; first creature open |
 | D-010 | Devices | Desktop first for slice; mobile support after profiling | Proposed |
-| D-011 | Business model | No monetization in slice; commercial model later | Proposed |
+| D-011 | Business model | **Director wants optional purchases in the future game**, including **officially licensed anime characters when feasible**; no monetization in first slice; [Character Styles & Monetization](docs/CHARACTER_STYLES_MONETIZATION.md) | Direction approved 2026-12-18; business model, rights, prices and store rules open |
 | D-012 | Repository | EIAS79; main branch; documentation first; **private preferred by Director** | As of 2026-12-18 repository remains PUBLIC; owner expressly withheld authorization for visibility change |
 | D-013 | Budget | **0 PLN initial development spend** | Director approved 2026-12-18; free legal assets/local test only; future hosting spending separate approval |
 | D-014 | Audience | Age rating, regions, languages and accessibility | Open |
@@ -53,6 +53,7 @@ The Director's expanded long-term vision is documented in [GDD](docs/GDD.md) and
 | D-017 | PvP/law | Legal solo/squad tournaments; illegal player killing and friendly fire | Director direction; zone and law rules open; deferred beyond slice |
 | D-022 | Civilization and creative boundary | NPC-populated settlements, shops/forge/healing/advancement, multi-floor dungeons, clans distinct from guild/squad; no gods/divine characters or religiously identified buildings/symbols; fantasy magic remains | Director direction; [Civilization Systems](docs/CIVILIZATION_SYSTEMS.md), detailed rules open |
 | D-023 | Quest/economy/creature/social systems | [Guild/Quests](docs/GUILDS_QUESTS.md), [First Adventure](docs/FIRST_ADVENTURE.md), [Economy](docs/ECONOMY_EQUIPMENT.md), [Dragons](docs/CREATURES_DRAGONS.md), [Multiplayer](docs/SOCIAL_MULTIPLAYER.md) | Drafted, not approved/implemented |
+| D-030 | Avatar styles & paid characters | **Semi-Realistic or Anime style route**, original character creation in both, optional official anime character purchases only when studio has correct licenses, future optional monetization | Director confirmed 2026-12-18; style switch timing, crossover contract, actual SKUs remain open |
 | D-029 | Semi-realistic character art and IP | [Character Art Pipeline](docs/CHARACTER_ART_PIPELINE.md): anime-influenced and natural-looking originals, one rig, zero-cost placeholder, licensed crossovers only | Director visual direction approved; exact existing-anime characters not approved/rights not verified |
 | D-024 | Art, architecture, tests | [Art](docs/ART_DIRECTION.md), [Asset Register](docs/ASSET_REGISTER.md), [TDD](docs/TDD.md), [Test Plan](docs/TEST_PLAN.md), [Backlog](docs/VERTICAL_SLICE_BACKLOG.md), [G0 review](docs/G0_REVIEW.md) | Drafts; G0 pending |
 | D-021 | Magic and abilities | Three approved sources; proposed schools, affinities, acquisition/mastery, cast lifecycle and bounded resistance; [Magic System](docs/MAGIC_SYSTEM.md) | Draft design; numerical balance and combat rules open |
@@ -84,6 +85,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Record character creation decisions and tutorial design in [CHARACTER_CREATION.md](docs/CHARACTER_CREATION.md); slot count provisional, detailed rules pending.
 - [x] Draft [CIVILIZATION_SYSTEMS.md](docs/CIVILIZATION_SYSTEMS.md); record populated settlements, dungeons, clans and clarified creative boundary.
 - [x] Record 2026-12-18 Knight, camera, semi-real visual direction, zero-spend limit and private preference in [G0 review](docs/G0_REVIEW.md) and [Character Art Pipeline](docs/CHARACTER_ART_PIPELINE.md); other G0 conditions pending.
+- [x] Record Director's two avatar style routes and conditional purchased official anime crossovers in [Character Styles & Monetization](docs/CHARACTER_STYLES_MONETIZATION.md); **initial 0 PLN budget and no-payment slice unchanged**.
 - [x] Draft [MAGIC_SYSTEM.md](docs/MAGIC_SYSTEM.md) with power sources, spell schools, ability lifecycle, mastery and scope gates; numerical combat rules pending.
 - [ ] Approve specific entry backstories, guide, first town, forest, guild role and initial quest from the lore draft.
 - [x] Draft class, rank and equipment principles in COMBAT, GUILDS_QUESTS and ECONOMY_EQUIPMENT; approval pending.
@@ -154,6 +156,7 @@ E-L-S-E-W-R-O-U-G-H-T/
     WORLD_LORE.md
     CHARACTER_CREATION.md
     CHARACTER_ART_PIPELINE.md
+    CHARACTER_STYLES_MONETIZATION.md
     MAGIC_SYSTEM.md
     CIVILIZATION_SYSTEMS.md
     COMBAT_SYSTEM.md
