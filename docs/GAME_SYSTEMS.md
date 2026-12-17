@@ -66,6 +66,8 @@ Long-term first-person and third-person selectable perspectives plus rotate and 
 
 ## 5. Guilds, adventurer credentials and progression
 
+Detailed design: [Guilds & Quests](GUILDS_QUESTS.md) and [First Adventure](FIRST_ADVENTURE.md); current values/rules are drafts, not tested.
+
 The Director requires connected character progression: earned attribute points, player-selected stat allocation and evolution eligibility tied to character level, guild rank, skills and resource capacity. See [Character Progression](CHARACTER_PROGRESSION.md) for the proposed eight attributes, HP/MP/SP and ascension checks.
 
 Separate character level (growth), class mastery (skill access, proposed), adventurer rank (verified guild standing), and reputation/law status (conduct). Do not require four grinding tracks; use transparent promotion milestones.
@@ -75,6 +77,8 @@ Rank tiers in ascending order: H, G, F, E, D, C, B, A, S, SS, SSS. Proposed minu
 Guild services: registration, quest boards, proof submission, rank exams, rewards and reputation. Player credentials can display guild badge, rank insignia, titles, medals, squad emblem and optional legal status. Distinguish achievements (medals) from moderation/legal flags. Tags may identify squad, affiliation or titles; do not reveal private data. High ranks unlock appropriate contracts, gates and prestige, not guaranteed combat wins.
 
 ## 6. Quests, proof and story
+
+Quest state, proof, dungeon contracts, rewards and replay are expanded in [Guilds & Quests](GUILDS_QUESTS.md).
 
 | Category | Purpose |
 |---|---|
@@ -95,6 +99,8 @@ Quest punishment proposals: no reward on failure, retry cooldown, loss of a disc
 
 ## 7. Squads
 
+Squad/clan separation, room permissions and future law are expanded in [Social & Multiplayer](SOCIAL_MULTIPLAYER.md).
+
 Maximum six players including leader. Persistent squad identity and emblem are long-term proposals; first slice supports a two-player party under this cap. Guild is a separate larger institution (NPC guild system first, player-created clans later).
 
 Management/coordination roles (may overlap with combat roles):
@@ -108,6 +114,8 @@ Management/coordination roles (may overlap with combat roles):
 Squad workflows: invite/accept, leave, kick, leadership transfer, ready checks, shared markers, objectives and permitted loot policies. Proposed safeguards against kick-before-reward and disconnect loss; private stories remain isolated. Squad tournaments, rankings, emblems and rivalries later. No automatic collective criminal penalty for one member's action; accomplice liability only for verified participation, subject to rules.
 
 ## 8. Dragons and mythical companions
+
+Bond and creature design is expanded in [Creatures & Dragons](CREATURES_DRAGONS.md).
 
 Dragons are rare meaningful encounters, not common starter pets or guaranteed paid rewards. Long-term acquisition: rare quest chains, helping a dragon, discovering a hatchling/egg or completing a bond trial. Hostile adult/mythic dragons remain distinct from tameable young companions. No guaranteed taming of every dragon.
 
@@ -137,6 +145,8 @@ Friendly fire is an explicit mode, disabled by default for ordinary co-op and st
 Competitive long-term: consensual 1v1, small-team and up-to-6v6 squad matches, brackets/seasons, medals, ranking separate from guild rank, fair matchmaking and normalized/gear-based modes to be decided. No PvP in initial slice.
 
 ## 10. Progression and content cadence
+
+Shops, equipment and blacksmiths are detailed as future systems in [Economy & Equipment](ECONOMY_EQUIPMENT.md).
 
 Main chapters unlock subsequent quests and dimensional travel; side activities permit exploration without making the main narrative a daily grind. Separate character growth, skill unlocks, equipment and quest reputation. Optional recurring contracts and new authored content are future cadence, not automatic generation or a promised live schedule. Solo and squad story paths must both be viable. Preserve story state per player across private sessions.
 
