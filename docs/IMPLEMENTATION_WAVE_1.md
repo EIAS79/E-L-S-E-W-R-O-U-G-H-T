@@ -1,6 +1,6 @@
 # Elsewrought — Implementation Wave 1: Executable Foundation
 
-Version 0.1.0-draft | 2026-12-18 | Development-ready task specification — no code written, gate G0 remains
+Version 0.1.0-draft | 2026-12-18 | Director-approved development sequence — executable acceptance pending
 [Platform architecture](PLATFORM_ARCHITECTURE.md) · [Build/Release](BUILD_AND_RELEASE.md) · [Cross-platform QA](CROSS_PLATFORM_QA.md) · [TDD](TDD.md) · [First Adventure](FIRST_ADVENTURE.md) · [Backlog](VERTICAL_SLICE_BACKLOG.md) · [Master plan](../PLAN.md)
 
 ## 1. Core objective
@@ -12,7 +12,7 @@ Deliver a small executable **shared** browser + Windows client with minimal Knig
 - Semi-realistic stylized 3D with creator style options Semi-Realistic/Anime; initial asset placeholders are free and original/permissively licensed only.
 - Future officially licensed anime purchases are **cosmetic appearances on normal classes**; not included first slice.
 - 0 PLN initial spend; private GitHub preferred but visibility **unchanged** because no separate authorization.
-- G0 still missing real device profile, specific first-adventure/aiming and final technical/test approvals, actual asset usability and character sample.
+- Director accepted first adventure, controls, gameplay defaults, temporary assets, architecture and conditional implementation. Reference i5-1135G7/Iris Xe/16 GB/Windows 11 x64 recorded. Original geometry first; third-party imports and final look still gated.
 
 ## 2. First five executable milestones after G0
 ### W1 — Reproducible foundation
@@ -20,11 +20,11 @@ Deliver workspace (web/server/shared protocol/content), exact pinned versions an
 **Exit:** fresh install and build succeed; one browser page, one authorized local server and automated smoke test. Logs and exact commit recorded.
 
 ### W2 — Minimal 3D Knight movement
-Add Babylon WebGL2 scene with **original geometry/free legally cleared placeholder** (no obligation to match final semi-real art in mechanics test), bounded terrain, one player, collision, orbit/zoom, camera-relative WASD, shift/sprint if chosen, and safe focus handling. Add screen overlay with class, HP/SP display and connection state; no final character creator.
-**Exit:** movement/camera responds predictably with 60-second manual smoke; screenshot, frame measurements on named hardware. No claim camera bindings are approved if controls haven't been tested.
+Add Babylon WebGL2 scene with **original geometry/free legally cleared placeholder** (no obligation to match final semi-real art in mechanics test), bounded terrain, one player, collision, orbit/zoom, camera-relative WASD, Shift sprint, Space jump and Left Ctrl dodge, and safe focus handling. Add screen overlay with class, HP/SP display and connection state; no final character creator.
+**Exit:** movement/camera responds predictably with 60-second manual smoke; screenshot, frame measurements on named hardware. Approved defaults are not tested feel; report manual evidence.
 
 ### W3 — Two real clients and one enemy
-Colyseus authorized room with bounded server-owned movement/position and remote interpolation. Two real browser clients see one another; server validates inputs and enemy HP. Knight's basic attack and defense consume server authoritative cooldowns/resources. Enemy idles, pursues, telegraphs and resets. Test invalid/out-of-range client actions; capture actual room and tick logs.
+Colyseus authorized room with bounded server-owned movement/position and remote interpolation. Two real browser clients see one another; server validates inputs and enemy HP. Knight basic attack, guard/dodge and one functional skill with five-slot HUD, Q preparation, LMB ready execution, variable timing and server-authoritative resource/cooldown checks. Enemy idles, pursues, telegraphs and resets. Test invalid/out-of-range client actions; capture actual room and tick logs.
 **Exit:** two simultaneous distinct characters move and fight a single monster together, without client-authored rewards, movement cheats or room identity confusion. G0/range/animation tests logged.
 
 ### W4 — First quest and durable rewards
@@ -39,7 +39,7 @@ Prepare Tauri v2 Windows shell **reusing built web client** after W2/W3 proves r
 Automate combat/quest regression tests, verify security/auth boundaries, first content manifest/license provenance, measure Web vs Windows FPS and memory, test version mismatch and basic network impairment, G0/post-G0 acceptance evidence. Apply fixes before expansion to dragon/second class. Publish no external build until privacy, signing, security, moderation and hosting approvals.
 
 ## 3. Dependency ordering and honest stopping points
-- **Before any game-code ticket:** G0 resolved and documented. Owner approved platform direction but not blanket authorization for paid services or repo visibility changes.
+- **Before any game-code ticket:** G0 resolved and documented. Owner approved first-wave direction but not blanket authorization for paid services or repo visibility changes.
 - W1 -> W2 -> W3 -> W4 is core experience critical path; W5 desktop integration begins after W2's stable render, finishes after W4 for full cross-platform proof; W6 after meaningful integration.
 - Windows software packaging does **not** require a second authoritative server. Keep one room implementation and one shared protocol.
 - Source code can be implemented with placeholders **after G0**, even if final semi-real character customizations remain incomplete; tag placeholder explicitly so artistic target is not silently downgraded.
@@ -71,4 +71,4 @@ These are tasks rather than existing implementation claims. After creating GitHu
 - Director-facing choices only when they materially alter gameplay/creative rules or incur real cost. Minor naming, folder placement, validation messages and test structure delegated to implementer.
 
 ## 6. “Move next” definition
-The next phase after this document is **actual W1 implementation**, once G0 has enough approvals. Do not spend another large stage designing all optional MMO systems first. The Director need only supply actual CPU/GPU/RAM and review outstanding gameplay/technical/asset gates, rather than answer repetitive class/world questions. Formal G0 closure remains a real permission boundary; it is not automatically satisfied by agreeing to Windows/Web distribution.
+Next: W1 reproducible foundation after PLAN/G0 closure record. No additional design questionnaire; asset import and compatibility remain evidence checkpoints. No paid services or public release.
