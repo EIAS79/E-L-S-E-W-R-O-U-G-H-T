@@ -12,7 +12,7 @@ Elsewrought is a browser-first, persistent multiplayer fantasy adventure RPG ins
 
 - **Game Director (project owner):** creative direction, lore, mechanic approvals, priorities, asset budget, playtesting and release decisions.
 - **AI development assistant:** research, specifications, architecture, implementation, tests, debugging and documentation when invoked with appropriate tools and repository access. No autonomous development between sessions is assumed.
-- **Constraints:** no dedicated artist currently; **Director selected an initial 0 PLN spending budget**; development hardware and available hours remain unknown. Browser is the primary target; assets must be original or legally permitted, and recognizable anime characters / identifiable human likenesses need separate rights and privacy review.
+- **Constraints:** no dedicated artist currently; **Director selected an initial 0 PLN spending budget**; reference profile recorded (i5-1135G7/Iris Xe/16 GB/Windows 11 x64); available hours remain unknown. Browser is the primary target; assets must be original or legally permitted, and recognizable anime characters / identifiable human likenesses need separate rights and privacy review.
 - **Not a launch promise:** a massively multiplayer world, simultaneous thousands of users, final art and a commercial release are not guaranteed. Prove a small multiplayer game first.
 
 ### Design pillars (proposed)
@@ -78,7 +78,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Create [10 GitHub implementation issues](https://github.com/EIAS79/E-L-S-E-W-R-O-U-G-H-T/issues) with concrete outcomes/dependencies, including the G0 gate and Windows/Web work.
 - [ ] Establish issue labels (design, art, gameplay, network, UI, bug, test, docs), milestones and review rules.
 - [x] Set initial development cash budget to **0 PLN**; no paid assets, providers or subscriptions.
-- [ ] Record hardware CPU/GPU/RAM, weekly availability and first target performance device; later hosting limits still open.
+- [x] Record reference hardware CPU/GPU/RAM/OS (G0 §13); weekly availability and later hosting limits still open.
 - [ ] Record decisions in docs; keep secrets and personal data out of repository.
 
 ### P1 — Product identity and GDD
@@ -125,7 +125,7 @@ Document alternatives, rationale, consequences and status in architecture decisi
 - [x] Draft [Test Plan](docs/TEST_PLAN.md) and [Backlog](docs/VERTICAL_SLICE_BACKLOG.md); tests NOT RUN.
 - [ ] Approve release boundaries, hosting spend and deployment environment.
 
-**Gate G0 — Permission to begin coding (NOT APPROVED):** Director approves the core loop, combat and controls, camera, initial asset direction and legal feasibility, vertical slice scope, budget, technical design, and test plan. Open long-term lore details may remain unresolved. Do not wait for a complete encyclopedia of the world.
+**Gate G0 — Permission to begin coding (APPROVED 2026-12-18 for local W1):** Director approves the core loop, combat and controls, camera, initial asset direction and legal feasibility, vertical slice scope, budget, technical design, and test plan. Open long-term lore details may remain unresolved. Director accepted all six final approval options and directed work ahead; source geometry permitted, third-party import gate AS-01 deferred explicitly until actual use. See G0 §13.
 
 ## 4. Proposed architecture
 
@@ -276,11 +276,11 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 ## 10. Immediate next action
 
 - README and PLAN verified on the default branch (complete).
-- Private repository preference and 0 PLN initial budget recorded; **do not change GitHub visibility** until explicit separate authorization. Hardware target still needed.
-- Consolidated owner review: [G0_REVIEW.md](docs/G0_REVIEW.md) and tracking [Issue #1](https://github.com/EIAS79/E-L-S-E-W-R-O-U-G-H-T/issues/1). Guilds, first quest, economy, dragons, clans, art, TDD and tests are drafted; obtain remaining first-quest/aim controls, actual Windows PC hardware, asset feasibility and test scope acceptance before code.
+- Private repository preference and 0 PLN initial budget recorded; **do not change GitHub visibility** until explicit separate authorization. Reference hardware recorded; actual performance not measured.
+- Consolidated owner review: [G0_REVIEW.md](docs/G0_REVIEW.md) and tracking [Issue #1](https://github.com/EIAS79/E-L-S-E-W-R-O-U-G-H-T/issues/1). Guilds, first quest, economy, dragons, clans, art, TDD and tests are drafted; first-quest, control, architecture and test scope accepted, reference hardware recorded; third-party imports remain individually gated.
 - Windows + Web target approved, six technical specifications/ADR and ten implementation issues committed; [Wave 1](docs/IMPLEMENTATION_WAVE_1.md) is the immediate next executable phase **after G0**.
 - Establish a visual reference sheet and verify first character/environment/dragon asset candidates.
-- Complete G0 checklist before creating application code.
+- G0 permission recorded; start W1 on feature branch. Third-party asset import and final art evidence remain open.
 
 **Current status (2026-12-18):** Windows + Web product target documented and tracked in 10 GitHub issues; pre-code platform architecture, release plan, shared contracts and QA drafted. **No game code, web app, Windows binary, imported assets, deployments, tests or verified client/server compatibility**. G0 pending.
 
@@ -296,3 +296,6 @@ Use descriptive commits (`docs:`, `feat:`, `fix:`, `test:`). Maintain `docs/deci
 - Drizzle: https://orm.drizzle.team/docs/overview
 - Playwright: https://playwright.dev/docs/intro
 - glTF: https://www.khronos.org/gltf/
+
+## 2026-12-18 — G0 closure and W1 handoff
+Director approval recorded in G0_REVIEW §13; canonical combat, TDD, first adventure, test plan, asset register and Wave 1 synchronized. Five skill slots; Q preparation (variable or instant), ready LMB release (otherwise basic attack), independent cooldown/recovery; jump/sprint/dodge first, crouch/prone/climb later. Local-first and 0 PLN. W1 may use original geometry and non-proprietary engineering scaffold; no third-party asset import before AS-01. Public repository remains unchanged, source/IP policy unresolved; no confidential material or public release. Start W1 issue #3 on a feature branch; verify exact versions, reproducible install/build/test before claiming milestone complete. No code or tests at this documentation checkpoint.
