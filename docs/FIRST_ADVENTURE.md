@@ -9,11 +9,11 @@ Prove this end-to-end loop: **two real browser clients** enter the same playable
 Provisional setting/names from WORLD_LORE: Aurevia, Brackenford (riverside Valedran border town), Mossveil Wood and “A Disturbance on the Old Road.” They are draft story nouns, not approved final canon or trademark-cleared. No gods, divine characters or religiously identified structures/symbols. Isekai origins, Warden and dimension catastrophe need only a brief spoiler-light introductory mention; no expensive cutscene. No mandatory first-quest dragon, clan, multi-floor dungeon or shop economy. PLAN allows a separate animated dragon **encounter OR companion** after core stability, not both.
 
 ## 2. Player experience — 10–15 minute target hypothesis
-1. Spawn at town entry/Threshold transition. Short text teaches movement, interaction, UI and a selected starter class (Knight candidate), optional replayable practice. No five-slot editor or full eight-class roster required.
+1. Spawn at town entry/Threshold transition. Short text teaches movement, interaction, UI and a selected starter class (Knight), optional replayable practice. Five-slot HUD with one equipped functional skill; minimal assignment UI, no full skill tree or eight-class roster required.
 2. Enter small safe plaza with visible guild sign/quest indicator. A protected guild NPC offers registration and low-rank contract. Display clear quest objective, rewards, expected risk and any costs (none for starter).
 3. Accept contract once. Journal and waypoint identify forest path. Quest persists if client disconnects.
 4. Traverse a readable road; reveal forest glade, stream and ruined marker. Two players can move together and see movement/animations without visible major desync. One hostile enemy type appears at controlled encounter site.
-5. Enemy notices and telegraphs an attack; player can aim/basic attack/use one class skill and at least one tested defensive action. Both players can fight; eligibility respects support/participation rather than final hit.
+5. Enemy notices and telegraphs an attack; player can aim/basic attack/prepare one class skill with Q then left-click to execute when ready, guard and dodge. Both players can fight; eligibility respects support/participation rather than final hit.
 6. Inspect stone marker (or collect server-issued anomaly proof) after encounter. The authoritative quest state moves to proof-issued; journal explains report-to-guild. Anomaly clue hints at dimensional instability without disclosing major revelation.
 7. Return to guild NPC. Server validates exact proof/eligibility; hand-in commits XP, one bound inventory item, quest completion and guild first-contract flag **in one transaction**. Replay hand-in returns already-completed status, not duplicate rewards.
 8. HUD shows level/XP and new item. Player may view inventory and quest history. Log out, reload, reconnect; progression, item and completed contract remain correct.
@@ -56,7 +56,7 @@ Tables/records conceptually: character, character_session, quest_progress (chara
 Knight kit from COMBAT_SYSTEM: basic slash, Guarded Strike and one defensive action. Candidate Mossfang: 60 HP, armor 10, 18 raw attack, 0.6s telegraph, 0.8s recovery, reach 1.7m, leash 12m. Values illustration only; balance toward a readable 10–20s encounter including approach/defense. Two players shouldn't trivialize the monster entirely; initially do not artificially scale enemy per extra player unless measured. Clarity, hit feedback and learning are more important than dramatic VFX.
 
 ## 7. Screens and acceptance checks
-Screens: sign-in/test access, loading/error/reconnect, spawn/tutorial prompt, HUD HP/SP/one skill, journal/objective tracker, NPC dialogue/contract, party status, inventory/reward, safe logout. Full guild ranks, quest generator, shop/forge, clans, dungeons and rare skill trees excluded.
+Screens: sign-in/test access, loading/error/reconnect, spawn/tutorial prompt, HUD HP/MP/SP and five slots (one functional skill), journal/objective tracker, NPC dialogue/contract, party status, inventory/reward, safe logout. Full guild ranks, quest generator, shop/forge, clans, dungeons and rare skill trees excluded.
 
 Acceptance suite:
 - A fresh test character can start and finish without privileged commands; optional tutorial skips correctly.
@@ -69,9 +69,12 @@ Acceptance suite:
 - Test one genuine two-client session and staged latency 100–150ms RTT; do not confuse mock unit tests with real network acceptance.
 
 ## 8. Feature cut line
-Critical: session and movement, town/forest, guild NPC, accept/proof/turn-in, one enemy, one attack/one skill/defense, two-client visibility, saved character/quest/item, load and reconnect.
+Critical: session and movement, town/forest, guild NPC, accept/proof/turn-in, one enemy, one attack/one skill/guard/dodge, two-client visibility, saved character/quest/item, load and reconnect.
 Optional after critical passes: dragon encounter OR companion, second class sample, background NPC, limited shop, private story demo, extra creature type, deeper character customizer.
 Not in slice: full emperor capital, multi-floor dungeon, clan system, auction/trading, eight classes, mature magic trees, scalable open world, PvP, mobile, live service.
 
 ## 9. Director-facing approvals still needed at G0
 Approve the first 10–15-minute journey and basic quest fantasy, Knight as first implemented class (or nominate another), elevated third-person/cursor aim initial camera, stylized assets, spending ceiling and scope; test/tech specs must also be accepted. All can be reviewed **together** rather than a new questionnaire for every document. Progress to asset/technical drafts without waiting for detailed lore approvals.
+
+## 10. Director acceptance — 2026-12-18
+Approved introductory journey and gameplay defaults, provisional names, 10–15 minute target hypothesis; jump/sprint/dodge, five-slot hotbar and Q preparation/LMB release, one functional skill, basic persistent inventory; no XP/item loss on introductory defeat. Two-client participation and transactional quest rewards remain mandatory. Full backpack yields clear pending hand-in with no partial reward; proof retained separately. Optional dragon only after core proof. No gameplay or runtime evidence yet.
