@@ -60,9 +60,9 @@ New visual feasibility check (NOT RUN): compare an original humanlike face prese
 ## 3. Test environments and datasets
 - Unit rules use fixed fixtures: Knight HP 100/SP 100, physical power 20/armor 20; enemy HP 60/armor 10/raw attack 18, as described in COMBAT_SYSTEM. No RNG in reference.
 - Integration DB uses isolated ephemeral/test PostgreSQL and migrations; never production account. Two fixtures own separate characters and quest states; one completed and one partially completed case, one unauthorized account and stale session.
-- Browser end-to-end requires desktop Chrome/Edge/Firefox versions captured; Safari separate gate before compatibility claim. Windows baseline likely but user hardware unspecified; browser+GPU/driver, resolution, device scaling, WebGL mode, build hash and date recorded.
+- Browser end-to-end requires desktop Chrome/Edge/Firefox versions captured; Safari separate gate before compatibility claim. Windows baseline likely but reference hardware recorded (i5-1135G7/Iris Xe/16 GB/Windows 11 x64); browser+GPU/driver, resolution, device scaling, WebGL mode, build hash and date recorded.
 - Network tests simulate fixed delays and jitter; log measured RTT, reconciliation corrections and interaction failures. Colyseus playground can help room troubleshooting but does not establish product correctness alone.
-- Small/medium device profiles require actual observed GPU/CPU/RAM. User hardware needed for meaningful FPS statements.
+- Small/medium device profiles require actual observed GPU/CPU/RAM. Measure on named reference hardware; no FPS evidence yet.
 - Test data seeding must be authorized and disabled on public deployment. Re-run migrations/restore on a disposable DB.
 
 ## 4. Gameplay metrics and playtest plan
@@ -83,3 +83,17 @@ Vertical slice exit: E-01/02/03, critical security tests, two real clients and p
 
 ## 8. Reporting template
 Test ID, commit/build hash, environment, test data version, preconditions, action, expected, actual, status (PASS/FAIL/BLOCKED/NOT RUN), error or log link, screenshot/video if relevant, owner/retest date. All tests are presently **NOT RUN**.
+
+## 9. Added acceptance cases — approved input lifecycle (all NOT RUN)
+| ID | Case | Expected |
+|---|---|---|
+| SK-01 | Select/prepare/ready/execute | No spend until committed release, exactly one skill per click; zero activation supported |
+| SK-02 | Early click / cancellation / menu focus loss | No queued cast, fallback attack or spend before release; clear ready state |
+| SK-03 | Zero/nonzero independent cooldown and activation | Recovery/action rate respected even at zero cooldown |
+| SK-04 | Change slot, reconnect, restart | Cooldown retained by character+skill; preparation cleared; loadout retained |
+| SK-05 | Invalid target/cost/ownership or combat loadout edit | Rejected, clear feedback, no unintended action |
+| SK-06 | Two clients observe skill state and release | Authoritative timing, one resource debit and shared result |
+| MV-01 | Jump, sprint, dodge, collision, input blur | Grounded launch/landing, capped speed/stamina, no penetration/stuck input |
+| MV-02 | Deferred crouch/prone/climb | Clearance, eligible surfaces, legal transitions before expansion release |
+| INV-01 | Full inventory, retry/reconnect | Explicit pending reward, no item or XP loss/duplication; quest evidence separate |
+| AS-01 | Third-party asset import checkpoint | Rights/provenance, checksum, rig/clips, iconography, import evidence before use; primitive geometry until cleared |
